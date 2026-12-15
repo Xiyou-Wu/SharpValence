@@ -2,7 +2,7 @@
 
 **Ke Feng, Aijin Lin and Longxiang Wu**
 
-This repository contains the Lean 4 formalization of the paper *The sharp valence bound for geometric ideal triangulations* (`CFMP-A-R2-revised-en.tex`). The [result index](docs/Results.md) links all 27 numbered statements to their proofs. [中文说明](README.zh-CN.md)
+This repository contains the Lean 4 formalization of the paper *The sharp valence bound for geometric ideal triangulations* (`CFMP-A-R2-revised-en.tex`). The [result index](docs/Results.md) links all 27 numbered statements to their proofs.
 
 ## Abstract
 
