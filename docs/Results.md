@@ -9,7 +9,7 @@ Section 8 supplies the estimates in Theorem 1.3. See [`CFMPA.Quant.Physical.Towe
 | Result | Subject | TeX lines |
 |---|---|---|
 | [Theorem 1.1](#theorem-11) | Geometric realization and uniqueness of positive lengths | 64–66 |
-| [Corollary 1.2](#corollary-12) | Sharpness with connected boundary and a strict angle structure | 72–77 |
+| [Corollary 1.2](#corollary-12) | Sharpness for orientable manifolds with connected boundary and a strict angle structure | 72–77 |
 | [Theorem 1.3](#theorem-13) | Strict angle bound, two-sided length bounds and uniform expansion | 82–95 |
 | [Theorem 1.4](#theorem-14) | Volume expansion through degree four | 99–114 |
 | [Theorem 1.5](#theorem-15) | Word families, classification, multiplicities and volume gaps | 133–152 |
@@ -41,6 +41,8 @@ Section 8 supplies the estimates in Theorem 1.3. See [`CFMPA.Quant.Physical.Towe
 **Geometric realization and uniqueness of positive lengths**  
 TeX `thm:main`, lines 64–66
 
+In [`MainStatement`](../Showcase.lean#L15), the hypothesis $m \ge 7$ is stated edge by edge. The [`Measured` predicate](../Lean_Code/Interfaces/Expected.lean#L15) requires [nondegeneracy](../Lean_Code/Foundations/Geometry/Block.lean#L466), compact blocks, isometric lateral face pairings and angle sum $2\pi$ at each edge. The [proof](../Showcase_WithProofs.lean#L11) gives uniqueness among positive solutions of the edge equations without assuming orientability.
+
 - [`CFMPA.Review.marked_main`](../Lean_Code/Interfaces/Marked.lean#L41)
 - [`CFMPA.Review.manifold_main`](../Lean_Code/Interfaces/Manifold.lean#L73)
 - [`accepted_topological`](../verification/Tests/Acceptance.lean#L103)
@@ -49,8 +51,11 @@ TeX `thm:main`, lines 64–66
 
 ## Corollary 1.2
 
-**Sharpness with connected boundary and a strict angle structure**  
+**Sharpness for orientable manifolds with connected boundary and a strict angle structure**
+
 TeX `cor:sharp`, lines 72–77
+
+[`Sharpness`](../Showcase.lean#L26) uses `IsLeast` to say that $7$ is the smallest sufficient bound. Theorem 1.1 gives sufficiency. The [175-tetrahedron example](Example175.md) has a strict angle structure and edge valences $6$, $20$ and $83$, yet admits no geometric realization. It rules out every integer bound at most $6$ even under the stated restrictions. See the [showcase proof](../Showcase_WithProofs.lean#L17).
 
 - [`CFMPA.Sharp.sharp_expanded`](../Lean_Code/Proofs/Sharp/Expanded.lean#L13)
 - [`CFMPA.Review.Witness.example_175`](../Lean_Code/Interfaces/Witness175.lean#L16) · [Relation to CFMP-B v3](Example175.md)

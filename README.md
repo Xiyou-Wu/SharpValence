@@ -10,9 +10,13 @@ We prove that an ideal triangulation of a compact connected $3$-manifold with no
 
 ## Main results
 
-**Theorem 1.1.** Let $\mathcal T$ be a finite ideal triangulation of a compact connected $3$-manifold with nonempty boundary. If every edge has valence at least $7$, then $\mathcal T$ admits a geometric realization by compact truncated hyperideal tetrahedra in $\mathbb H^3$. The prescribed face pairings are isometries, and the dihedral angles around each edge sum to $2\pi$. The edge lengths are uniquely determined, even if the manifold is nonorientable.
+Let $\mathcal T$ be an ideal triangulation of a compact connected $3$-manifold $M$ with nonempty boundary. Write $m$ for the minimum edge valence of $\mathcal T$.
 
-**Corollary 1.2.** The bound $7$ is sharp even for orientable manifolds with connected boundary and triangulations admitting a strict angle structure. The [counterexample](docs/Example175.md) has 175 tetrahedra and minimum edge valence $6$.
+**Theorem 1.1.** Suppose that $m \ge 7$. Then $\mathcal T$ is geometric. One can realize its tetrahedra as nondegenerate compact truncated hyperideal tetrahedra in $\mathbb H^3$ so that the prescribed pairings are isometries of the lateral faces and the dihedral angles sum to $2\pi$ at every edge. The resulting edge lengths are uniquely determined, whether or not $M$ is orientable.
+
+**Corollary 1.2.** Even if we restrict to orientable manifolds with connected boundary and triangulations admitting a strict angle structure, $7$ is still the smallest lower bound on all edge valences that guarantees $\mathcal T$ is geometric.
+
+*Proof.* The [175-tetrahedron example](docs/Example175.md) in the companion paper is a nongeometric triangulation of an orientable manifold with connected boundary. It admits a strict angle structure and has edge valences $6$, $20$ and $83$. Thus a lower bound of $6$ does not suffice, while Theorem 1.1 shows that $7$ does. $\square$
 
 ## Where to start
 
