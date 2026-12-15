@@ -2,11 +2,7 @@
 
 **Ke Feng, Aijin Lin and Longxiang Wu**
 
-This repository contains the Lean 4 formalization of the paper *The sharp valence bound for geometric ideal triangulations* (`CFMP-A-R2-revised-en.tex`). The [result index](docs/Results.md) links all 27 numbered statements to their proofs.
-
-## Abstract
-
-We prove that an ideal triangulation of a compact connected $3$-manifold with nonempty boundary is geometric if all its edges have valence at least seven, and that this bound is sharp. To prove geometric realization, we estimate the turn about each lifted edge and determine its sign by computing signed areas on the boundary. We also give a lower bound for the volume in terms of the six valences in each tetrahedron and derive expansions for lengths and volume which, as the minimum valence tends to infinity, are uniform in the triangulation and the valences. For each $n\ge 2$ we construct minimal triangulations with $3n$ tetrahedra whose valence multisets agree tetrahedron by tetrahedron, show that the volumes take $n+1$ values with strictly decreasing successive differences, and determine the number of homeomorphism types at each volume.
+This repository contains the Lean 4 formalization of the paper *The sharp valence bound for geometric ideal triangulations*. The [result index](docs/Results.md) links all 27 numbered statements to their proofs. The Lean project formalizes the main theorem of this paper, which reads as follows.
 
 ## Main results
 
