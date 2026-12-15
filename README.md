@@ -1,5 +1,7 @@
 # The sharp valence bound for geometric ideal triangulations
 
+[![Lean verification](https://github.com/Xiyou-Wu/SharpValence/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/Xiyou-Wu/SharpValence/actions/workflows/lean.yml)
+
 **Ke Feng, Aijin Lin and Longxiang Wu**
 
 This repository contains the Lean 4 formalization of the paper *The sharp valence bound for geometric ideal triangulations*. The [result index](docs/Results.md) links all 27 numbered statements to their proofs.
