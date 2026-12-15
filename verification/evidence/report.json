@@ -1,0 +1,322 @@
+{
+  "started_utc": "2026-12-15T14:50:52Z",
+  "full": true,
+  "commands": {
+    "Build": {
+      "command": [
+        "lake",
+        "build"
+      ],
+      "started_utc": "2026-12-15T14:50:52Z",
+      "exit_code": 0,
+      "sha256": "6b3bf8f5ccdfaa04d5187028c94013faeaa9d98bdb1b734cdf888e8d40cc0732",
+      "seconds": 3.8
+    },
+    "ReplayLibrary": {
+      "command": [
+        "lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Lean_Code"
+      ],
+      "started_utc": "2026-12-15T14:50:56Z",
+      "exit_code": 0,
+      "sha256": "63ac1d53f0209784d23cb843eebb9377478265abcc1edfa1e946571f3e55eb66",
+      "seconds": 654.57
+    },
+    "ReplayShowcase": {
+      "command": [
+        "lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Showcase",
+        "Showcase_WithProofs"
+      ],
+      "started_utc": "2026-12-15T14:50:56Z",
+      "exit_code": 0,
+      "sha256": "27175dca4f91a50d1bdac3672565aa2ca5b42b0bc959308976af6df1bbd5386e",
+      "seconds": 13.67
+    },
+    "Audit": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "verification/Tests/Audit.lean"
+      ],
+      "started_utc": "2026-12-15T14:50:56Z",
+      "exit_code": 0,
+      "sha256": "4f412fd6fb8efc4324740d75344af93bbcb6050d6cde6c390c64c6167dd71f87",
+      "seconds": 477.88
+    },
+    "Acceptance": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "verification/Tests/Acceptance.lean"
+      ],
+      "started_utc": "2026-12-15T14:50:56Z",
+      "exit_code": 0,
+      "sha256": "ff356379f88c1276c268af4e797f00bdc3acc7bea666ad63783bb98642bdbc28",
+      "seconds": 374.37
+    },
+    "Closure": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "verification/Tests/Closure.lean"
+      ],
+      "started_utc": "2026-12-15T14:50:56Z",
+      "exit_code": 0,
+      "sha256": "9bc392725121fa19ace88c895f73eed60487ba4b91a07714847e3567b395c4a0",
+      "seconds": 18.3
+    },
+    "Definitions": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "verification/Tests/Definitions.lean"
+      ],
+      "started_utc": "2026-12-15T14:50:56Z",
+      "exit_code": 0,
+      "sha256": "490f942aed6d2c0d54187a3803c6442309734294f81ab4faf0e4f986986881f8",
+      "seconds": 27.57
+    },
+    "Entries": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "verification/Tests/Entries.lean"
+      ],
+      "started_utc": "2026-12-15T14:50:56Z",
+      "exit_code": 0,
+      "sha256": "d1a6f2a7d2868e8f583234917207c6828b8162836c0f439029bcdd03d956ca24",
+      "seconds": 12.27
+    },
+    "AuditPart00": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "verification/Tests/AuditPart00.lean"
+      ],
+      "started_utc": "2026-12-15T14:50:56Z",
+      "exit_code": 0,
+      "sha256": "38db05592b35f520437dc8b2c2d84172cc28d47d05025141e5d228882f860288",
+      "seconds": 166.47
+    },
+    "AuditPart01": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "verification/Tests/AuditPart01.lean"
+      ],
+      "started_utc": "2026-12-15T14:50:56Z",
+      "exit_code": 0,
+      "sha256": "a74a61345931f43a855ae1fbfc5645a5eb47729df5c47d77f6c3755a2c33aed3",
+      "seconds": 174.31
+    },
+    "AuditPart02": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "verification/Tests/AuditPart02.lean"
+      ],
+      "started_utc": "2026-12-15T14:50:56Z",
+      "exit_code": 0,
+      "sha256": "765d4a7e6583297b5b8bccaec31c2e49b7995c7d3308e8edc05136dc30c2d0e9",
+      "seconds": 162.03
+    },
+    "AuditPart03": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "verification/Tests/AuditPart03.lean"
+      ],
+      "started_utc": "2026-12-15T14:50:56Z",
+      "exit_code": 0,
+      "sha256": "096134d314b5e505e81cd517d397987afb4f6abbd95b999955beef91d51ca5cb",
+      "seconds": 161.11
+    },
+    "AuditPart04": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "verification/Tests/AuditPart04.lean"
+      ],
+      "started_utc": "2026-12-15T14:50:56Z",
+      "exit_code": 0,
+      "sha256": "0ca24950d6206aa76128cd0d78954a668c59fb477448da1bb48e6103ef6a966b",
+      "seconds": 175.65
+    },
+    "AuditPart05": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "verification/Tests/AuditPart05.lean"
+      ],
+      "started_utc": "2026-12-15T14:50:56Z",
+      "exit_code": 0,
+      "sha256": "220a7453544b319bb24f15ebefc6574deece09ee8ac0d3cef1e321664829952e",
+      "seconds": 165.08
+    },
+    "AuditPart06": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "verification/Tests/AuditPart06.lean"
+      ],
+      "started_utc": "2026-12-15T14:50:56Z",
+      "exit_code": 0,
+      "sha256": "0603cb2a1cf62281ec4dda60fdf8b269f0dd37a57966362a57dda43edc57f7c8",
+      "seconds": 166.35
+    },
+    "AuditPart07": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "verification/Tests/AuditPart07.lean"
+      ],
+      "started_utc": "2026-12-15T14:50:56Z",
+      "exit_code": 0,
+      "sha256": "6903e654a8036216f309af2017b7d94fd3e1490a019a8694d03ff0a0f814e994",
+      "seconds": 155.19
+    },
+    "AuditPart08": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "verification/Tests/AuditPart08.lean"
+      ],
+      "started_utc": "2026-12-15T14:50:56Z",
+      "exit_code": 0,
+      "sha256": "cb3f1cad973e3ca7ebe314a9e4b3282b266812e7ce3c94ed54d2305dd0a37579",
+      "seconds": 187.98
+    },
+    "AuditPart09": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "verification/Tests/AuditPart09.lean"
+      ],
+      "started_utc": "2026-12-15T14:50:56Z",
+      "exit_code": 0,
+      "sha256": "073b673aa859c58fe79f89abc61c7b4a22726369d0f05397b1d63bce2100278a",
+      "seconds": 170.5
+    },
+    "AuditPart10": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "verification/Tests/AuditPart10.lean"
+      ],
+      "started_utc": "2026-12-15T14:50:56Z",
+      "exit_code": 0,
+      "sha256": "3621b65e7dde26ef83943b1caac60a7063ddc4ec0136b20149ef8a6ea71c94d0",
+      "seconds": 190.54
+    },
+    "AuditPart11": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "verification/Tests/AuditPart11.lean"
+      ],
+      "started_utc": "2026-12-15T14:50:56Z",
+      "exit_code": 0,
+      "sha256": "3715a5d8835fa6265963ee3dce6b02fca869a1a02dad43634ba2bbf2f3ee8292",
+      "seconds": 180.03
+    },
+    "AuditPart12": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "verification/Tests/AuditPart12.lean"
+      ],
+      "started_utc": "2026-12-15T14:50:56Z",
+      "exit_code": 0,
+      "sha256": "fd582c65609f3cf337e1b9f1c7ad62022d26f229d2d65e4548ba171697d913cd",
+      "seconds": 172.24
+    },
+    "AuditPart13": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "verification/Tests/AuditPart13.lean"
+      ],
+      "started_utc": "2026-12-15T14:50:56Z",
+      "exit_code": 0,
+      "sha256": "c4cd5494bc8447c4a0b3b4f9c66d81a04fcf985a623acb360b716878e96f5bb0",
+      "seconds": 179.21
+    },
+    "AuditPart14": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "verification/Tests/AuditPart14.lean"
+      ],
+      "started_utc": "2026-12-15T14:50:56Z",
+      "exit_code": 0,
+      "sha256": "92af51929f801cf097b89279bbddbc9c0b7590b0f536951be9ddca8caf36f797",
+      "seconds": 172.23
+    },
+    "AuditPart15": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "verification/Tests/AuditPart15.lean"
+      ],
+      "started_utc": "2026-12-15T14:50:56Z",
+      "exit_code": 0,
+      "sha256": "e37351372b01e223a96189f10d1b8c010805eaa0c21777fdaeed1d1fba3689cd",
+      "seconds": 158.22
+    },
+    "AuditPart175": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "verification/Tests/AuditPart175.lean"
+      ],
+      "started_utc": "2026-12-15T14:50:56Z",
+      "exit_code": 0,
+      "sha256": "94a834e457b55f0380ad29e5001f286d4c6fb10375bbd476b733281bb34b4e80",
+      "seconds": 44.92
+    }
+  },
+  "jobs": 24,
+  "lean_threads": "16",
+  "source_manifest_sha256": "15f2f35b6fbac3ce6df41947ff03315af901233baee756ce0c39fc3c442217fe",
+  "lean": "Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)",
+  "lake": "Lake version 5.0.0-src+7e01a1b (Lean version 4.28.0)",
+  "checks": {
+    "closure_modules": 1346,
+    "acceptance_queries": 132,
+    "definition_queries": 23,
+    "public_theorems": 4616,
+    "ReplayLibrary": 1344,
+    "ReplayShowcase": 2
+  },
+  "result": "PASS",
+  "finished_utc": "2026-12-15T15:01:51Z"
+}

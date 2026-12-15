@@ -1,0 +1,2138 @@
+@CFMPA.Review.marked_main : ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T) {X : Type}
+  [inst_1 : TopologicalSpace X] [T2Space X] {B : T → CFMP7.Realization.Gram} {cut : CFMP7.Realization.Compatible P B}
+  {out : CFMP7.Realization.Pieces B → X} [Nonempty T],
+  CFMP7.External.Presentation cut out →
+    (∀ (x : X), CFMPA.Sharp.LocalHalfSpace (CFMP7.External.rim out) x) →
+      CFMP7.Spec.Seven P →
+        ∃ (L : CFMP7.Spec.Edge P → ℝ),
+          CFMPA.Review.Measured P L ∧
+            (∀ (K : CFMP7.Spec.Edge P → ℝ),
+                (∀ (e : CFMP7.Spec.Edge P), 0 < K e) →
+                  (∀ (e : CFMP7.Spec.Edge P),
+                      ∑ s ∈ CFMP7.Spec.slots P e, CFMP7.Spec.dihedral P (Real.cosh ∘ K) s = 2 * Real.pi) →
+                    K = L) ∧
+              ∃ (h : CFMP7.Spec.Closed P (Real.cosh ∘ L)),
+                let G := CFMP7.Realization.gramOf (CFMP7.Spec.edgeMap P) (Real.cosh ∘ L) ⋯;
+                have p := ⋯;
+                CFMP7.Spec.Atlas p ∧
+                  ∃ (f : CFMP7.Realization.Glued p ≃ₜ X),
+                    (∀ (x : CFMP7.Realization.Pieces G),
+                        f (Quot.mk (CFMP7.Realization.Seam p) x) = out (CFMP7.Kernel.overall G B x)) ∧
+                      ∀ (x : CFMP7.Realization.Glued p), f x ∈ CFMP7.External.rim out ↔ x ∈ CFMP7.Spec.boundary p
+@CFMPA.Review.manifold_main : ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T) [Nonempty T],
+  (∀ (x : CFMP7.Realization.Glued ⋯), CFMPA.Sharp.LocalHalfSpace (CFMP7.Spec.boundary ⋯) x) →
+    (∀ (e : CFMP7.Spec.Edge P), 7 ≤ {s : CFMP7.Spec.SlotAt T | CFMP7.Spec.read P s = e}.card) →
+      ∃ (L : CFMP7.Spec.Edge P → ℝ),
+        CFMPA.Review.Measured P L ∧
+          ∀ (K : CFMP7.Spec.Edge P → ℝ),
+            (∀ (e : CFMP7.Spec.Edge P), 0 < K e) →
+              (∀ (e : CFMP7.Spec.Edge P),
+                  ∑ s : CFMP7.Spec.SlotAt T with CFMP7.Spec.read P s = e,
+                      CFMP7.Spec.dihedral P (fun (a : CFMP7.Spec.Edge P) => Real.cosh (K a)) s =
+                    2 * Real.pi) →
+                K = L
+CFMPA.Sharp.sharp_expanded : IsLeast
+  {n : ℕ |
+    ∀ (T : Type) [inst : Fintype T] [Nonempty T] (Q : CFMP7.Realization.Pairing T),
+      (∃ (ε : T → ℤˣ), ∀ (t : T) (i : CFMP7.Realization.Idx), ε (Q.mate t i) * Equiv.Perm.sign (Q.label t i) = -ε t) ∧
+          CompactSpace (CFMP7.Kernel.FixedCore Q) ∧
+            T2Space (CFMP7.Kernel.FixedCore Q) ∧
+              SecondCountableTopology (CFMP7.Kernel.FixedCore Q) ∧
+                ConnectedSpace (CFMP7.Kernel.FixedCore Q) ∧
+                  (∀ (x : CFMP7.Kernel.FixedCore Q),
+                      ∃ (U : Set (CFMP7.Kernel.FixedCore Q)) (r : ℝ) (_ : IsOpen U) (hx : x ∈ U) (_ : 0 < r) (e :
+                        ↑U ≃ₜ
+                          ↑{v : Fin 3 → ℝ |
+                              v 0 ^ 2 + v 1 ^ 2 + v 2 ^ 2 < r ^ 2 ∧ (x ∈ CFMP7.Spec.boundary ⋯ → 0 ≤ v 2)}),
+                        ↑(e ⟨x, hx⟩) = 0 ∧
+                          ∀ (z : ↑U), ↑z ∈ CFMP7.Spec.boundary ⋯ ↔ x ∈ CFMP7.Spec.boundary ⋯ ∧ ↑(e z) 2 = 0) ∧
+                    IsConnected (CFMP7.Spec.boundary ⋯) →
+        (∃ (a : T × Fin 6 → ℝ),
+            (∀ (s : T × Fin 6), 0 < a s) ∧
+              (∀ (e : CFMP7.Spec.Edge Q), ∑ s ∈ CFMP7.Spec.slots Q e, a s = 2 * Real.pi) ∧
+                ∀ (x : T × Fin 4),
+                  ∑ s : T × Fin 6 with
+                      x.1 = s.1 ∧ (x.2 = (CFMP7.Slot.endpoints s.2).1 ∨ x.2 = (CFMP7.Slot.endpoints s.2).2), a s <
+                    Real.pi) →
+          (∀ (e : CFMP7.Spec.Edge Q), n ≤ (CFMP7.Spec.slots Q e).card) →
+            ∃ (L : CFMP7.Spec.Edge Q → ℝ), CFMPA.Review.Measured Q L}
+  7
+CFMPA.B175.example_bad : ¬∃ (L : CFMP7.Spec.Edge CFMPA.B175.P → ℝ), CFMPA.Geometry CFMPA.B175.P L
+CFMPA.B175.valences : ∀ (e : CFMP7.Spec.Edge CFMPA.B175.P),
+  CFMP7.Spec.degree CFMPA.B175.P e =
+    if ↑(CFMPA.B175.weightId e) < 144 then 6 else if ↑(CFMPA.B175.weightId e) = 144 then 20 else 83
+CFMPA.B175.example_strict : ∃ (a : CFMPA.Sharp.Angles CFMPA.B175.Tet), CFMPA.Sharp.Strict CFMPA.B175.P a
+@CFMPA.Quant.quant : ∀ {T : Type} [inst : Fintype T] [Nonempty T] (P : CFMP7.Realization.Pairing T),
+  CFMPA.Review.NoReturn P →
+    CFMP7.Spec.Seven P →
+      ∀ {L : CFMP7.Spec.Edge P → ℝ},
+        CFMPA.Geometry P L →
+          (∀ (v : CFMP7.Spec.SlotAt T), CFMP7.Spec.dihedral P (Real.cosh ∘ L) v < 21331 / 6800) ∧
+            ∀ (e : CFMP7.Spec.Edge P), 2.98 < ↑(CFMP7.Spec.degree P e) * L e ∧ ↑(CFMP7.Spec.degree P e) * L e < 25.21
+@CFMPA.Quant.length_sharp : ∀ {T : Type} [inst : Fintype T] [Nonempty T] (P : CFMP7.Realization.Pairing T),
+  CFMPA.Review.NoReturn P →
+    CFMP7.Spec.Seven P →
+      ∀ {L : CFMP7.Spec.Edge P → ℝ},
+        CFMPA.Geometry P L →
+          ∀ (e : CFMP7.Spec.Edge P),
+            Real.pi ^ 2 / (2 * (1 + CFMPA.Quant.Astar)) ≤ ↑(CFMP7.Spec.degree P e) * L e ∧
+              ↑(CFMP7.Spec.degree P e) * L e ≤ 1687904 / 66975
+@CFMPA.Quant.Physical.Tower.angular_lower : ∀ {T : Type} [inst : Fintype T] [Nonempty T]
+  (P : CFMP7.Realization.Pairing T),
+  CFMPA.Review.NoReturn P →
+    CFMP7.Spec.Seven P →
+      ∀ {L : CFMP7.Spec.Edge P → ℝ},
+        CFMPA.Geometry P L →
+          ∀ (e : CFMP7.Spec.Edge P),
+            2.98 < ↑(CFMP7.Spec.degree P e) * L e ∧
+              Real.pi ^ 2 / (2 * (1 + CFMPA.Quant.Astar)) ≤ ↑(CFMP7.Spec.degree P e) * L e
+@CFMPA.Quant.Physical.Cycle.cyclic_upper : ∀ {T : Type} [inst : Fintype T] [Nonempty T]
+  (P : CFMP7.Realization.Pairing T),
+  CFMPA.Review.NoReturn P →
+    CFMP7.Spec.Seven P →
+      ∀ {L : CFMP7.Spec.Edge P → ℝ},
+        CFMPA.Geometry P L →
+          ∀ (e : CFMP7.Spec.Edge P),
+            ↑(CFMP7.Spec.degree P e) * L e ≤ 1687904 / 66975 ∧ ↑(CFMP7.Spec.degree P e) * L e < 25.21
+@CFMPA.Quant.Physical.Tower.turnbound : ∀ {T : Type} [inst : Fintype T] [Nonempty T] (P : CFMP7.Realization.Pairing T),
+  CFMPA.Review.NoReturn P →
+    CFMP7.Spec.Seven P →
+      ∀ {L : CFMP7.Spec.Edge P → ℝ},
+        CFMPA.Geometry P L →
+          ∀ (u : CFMP7.Spec.SlotAt T), CFMP7.Spec.dihedral P (Real.cosh ∘ L) u < 21331 / 6800 ∧ 21331 / 6800 < Real.pi
+CFMPA.uniform_lengths : ∃ (M : ℝ) (C : ℝ),
+  0 < M ∧
+    0 < C ∧
+      ∀ {T : Type} [inst : Fintype T] [Nonempty T] (P : CFMP7.Realization.Pairing T) (m : ℝ),
+        CFMPA.Review.NoReturn P →
+          CFMP7.Spec.Seven P →
+            M ≤ m →
+              (∀ (e : CFMP7.Spec.Edge P), m ≤ ↑(CFMP7.Spec.degree P e)) →
+                ∃ (L : CFMP7.Spec.Edge P → ℝ),
+                  CFMPA.Geometry P L ∧
+                    (∀ (v : CFMP7.Spec.SlotAt T), CFMP7.Spec.dihedral P (Real.cosh ∘ L) v < 21331 / 6800) ∧
+                      ∀ (e : CFMP7.Spec.Edge P),
+                        |L e / CFMPA.Local.ell P e - (1 + CFMPA.Local.correction P (CFMPA.Local.ell P) e)| ≤ C / m ^ 4
+CFMPA.Local.asymptotic : ∃ (M : ℝ) (C : ℝ),
+  0 < M ∧
+    0 < C ∧
+      ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T) (m : ℝ),
+        M ≤ m →
+          (∀ (e : CFMP7.Spec.Edge P), m ≤ ↑(CFMP7.Spec.degree P e)) →
+            ∀ (L : CFMP7.Spec.Edge P → ℝ),
+              CFMPA.Equations P L →
+                ∀ (e : CFMP7.Spec.Edge P),
+                  |L e / CFMPA.Local.ell P e - (1 + CFMPA.Local.correction P (CFMPA.Local.ell P) e)| ≤ C / m ^ 4
+CFMPA.volume_asymptotic : ∃ (M : ℝ) (C : ℝ),
+  0 < M ∧
+    0 < C ∧
+      ∀ {U : Type} [inst : Fintype U] (S : CFMP7.Realization.Pairing U) [inst_1 : Fintype (CFMP7.Spec.Edge S)],
+        (∀ (e : CFMP7.Spec.Edge S), M ≤ ↑(CFMP7.Spec.degree S e)) →
+          ∀ (L : CFMP7.Spec.Edge S → ℝ),
+            CFMPA.Geometry S L →
+              |CFMPA.physical S L -
+                    (↑(Fintype.card U) * CFMPA.Oct.v8 -
+                        Real.pi ^ 2 * ∑ e : CFMP7.Spec.Edge S, 1 / ↑(CFMP7.Spec.degree S e) +
+                      ∑ t : U, CFMPA.Volume.Q (CFMPA.Volume.beta S t))| ≤
+                C * ∑ e : CFMP7.Spec.Edge S, 1 / ↑(CFMP7.Spec.degree S e) ^ 5
+@CFMPA.physical_eq : ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T) {L : CFMP7.Spec.Edge P → ℝ},
+  CFMPA.Geometry P L →
+    ∀ (h : ∀ (i : CFMP7.Spec.Edge P), 1 < (Real.cosh ∘ L) i),
+      CFMPA.physical P L =
+        ∑ t : T, CFMPA.Density.volume (CFMP7.Realization.gramOf (CFMP7.Spec.edgeMap P) (Real.cosh ∘ L) h t)
+@CFMPA.Review.Volume.total_mass : ∀ {T : Type} {P : CFMP7.Realization.Pairing T} [inst : Fintype T]
+  {L : CFMP7.Spec.Edge P → ℝ},
+  CFMPA.Geometry P L →
+    ∀ (h : CFMP7.Spec.Closed P (Real.cosh ∘ L)),
+      have p := ⋯;
+      (CFMPA.Review.Volume.markedMeasure p) Set.univ = ENNReal.ofReal (CFMPA.physical P L)
+CFMPA.Family.thm_pairs : (∀ {n : ℕ} [inst : NeZero n],
+    2 ≤ n →
+      ∀ (w : CFMPA.Family.Word n),
+        ∃ (M : CFMPA.Kojima.WordSpace w),
+          CompleteSpace M.Space ∧ CFMP7.Spec.FiniteVolume M.Space ∧ ∀ (x : M.Space), CFMP7.Spec.LocalChart M.bd x) ∧
+  (∀ {n : ℕ} [inst : NeZero n],
+      2 ≤ n →
+        ∀ (w : CFMPA.Family.Word n) (M : CFMPA.Kojima.WordSpace w),
+          CompactSpace M.Space ∧
+            ConnectedSpace M.Space ∧
+              CFMP7.Spec.Orientable (CFMPA.Family.pairing w) ∧
+                CFMPA.Geometry (CFMPA.Family.pairing w) M.L ∧
+                  ConnectedSpace ↑M.bd ∧
+                    CompactSpace ↑M.bd ∧
+                      CFMPA.Family.genus ↑M.bd = 3 * n - 1 ∧
+                        Nat.card (CFMPA.Descent.Germ.Class ↑M.bd) = 2 ^ (2 * (3 * n - 1)) ∧
+                          ↑(Nat.card (CFMPA.Family.LinkVertex w)) - ↑(Nat.card (CFMPA.Family.LinkSide w)) +
+                                ↑(Nat.card (CFMPA.Family.LinkTriangle n)) =
+                              2 - 2 * (3 * ↑n - 1) ∧
+                            Fintype.card (CFMPA.Family.Tet n) = 3 * n ∧
+                              (∃ (e : CFMP7.Spec.Edge (CFMPA.Family.pairing w) ≃ Bool),
+                                  CFMP7.Spec.degree (CFMPA.Family.pairing w) (e.symm Bool.true) = 5 * n ∧
+                                    CFMP7.Spec.degree (CFMPA.Family.pairing w) (e.symm Bool.false) = 13 * n) ∧
+                                (∀ (r : ℕ), CFMPA.Family.counts w r = n * if r = 1 then 1 else if r = 2 then 2 else 0) ∧
+                                  (Finset.filter (CFMPA.Family.hasOpp w) Finset.univ).card = 2 * CFMPA.Family.weight w ∧
+                                    CFMPA.Complexity.complexity (CFMPA.Family.pairing w) = 3 * n ∧
+                                      CFMPA.Kojima.Canonical (CFMPA.Family.pairing w) M.L ∧
+                                        Nonempty (CFMPA.Kojima.Model ⋯ M.d) ∧
+                                          CFMPA.physical (CFMPA.Family.pairing w) M.L =
+                                              CFMPA.Family.V n (CFMPA.Family.weight w) ∧
+                                            Nonempty
+                                                (M.Space ≃ᵢ M.Space ≃*
+                                                  Multiplicative ↥(AddAction.stabilizer (ZMod n) ⟨w, ⋯⟩)) ∧
+                                              ∀ (g : M.Space ≃ᵢ M.Space) (o : CFMP7.TopOrient.Orientation M.Space)
+                                                (t : CFMPA.Family.Tet n),
+                                                ∀ x ∈ CFMP7.TopOrient.inside,
+                                                  o.sign (⇑g ∘ CFMPA.Family.Oriented.chart M t) x =
+                                                    o.sign (CFMPA.Family.Oriented.chart M t) x) ∧
+    (∀ {n : ℕ} [inst : NeZero n],
+        2 ≤ n →
+          ∀ (w v : CFMPA.Family.Word n) (M : CFMPA.Kojima.WordSpace w) (N : CFMPA.Kojima.WordSpace v),
+            (∀ (t : CFMPA.Family.Tet n),
+                ∃ (σ : Equiv.Perm (Fin 6)),
+                  ∀ (i : Fin 6), CFMPA.Family.valence w t i = CFMPA.Family.valence v t (σ i)) ∧
+              (CFMPA.Family.weight w = CFMPA.Family.weight v →
+                  ∃ (σ : Equiv.Perm (CFMPA.Family.Tet n)), ∀ (t : CFMPA.Family.Tet n), M.A t = N.A (σ t)) ∧
+                (Nonempty (M.Space ≃ₜ N.Space) ↔ ∃ (k : ZMod n), CFMPA.Family.Shift w v k) ∧
+                  (Nonempty (M.Space ≃ᵢ N.Space) ↔ ∃ (k : ZMod n), CFMPA.Family.Shift w v k)) ∧
+      (∀ {n m : ℕ} [inst : NeZero n] [inst_1 : NeZero m],
+          2 ≤ n →
+            2 ≤ m →
+              ∀ (w : CFMPA.Family.Word n) (v : CFMPA.Family.Word m) (M : CFMPA.Kojima.WordSpace w)
+                (N : CFMPA.Kojima.WordSpace v) (a : M.Space ≃ₜ N.Space), n = m) ∧
+        (∀ {n m j i : ℕ} [NeZero n] [NeZero m],
+            2 ≤ n → j ≤ n → 2 ≤ m → i ≤ m → (CFMPA.Family.V n j = CFMPA.Family.V m i ↔ n = m ∧ j = i)) ∧
+          (∀ {n j : ℕ} [NeZero n],
+              2 ≤ n →
+                j ≤ n →
+                  ((3 * ↑n - 1) * CFMPA.Oct.v8 < CFMPA.Family.V n j ∧ CFMPA.Family.V n j < 3 * ↑n * CFMPA.Oct.v8) ∧
+                    ↑(CFMPA.Family.b (CFMPA.Family.V n j)) =
+                        1 / ↑n * ∑ d ∈ (n.gcd j).divisors, ↑d.totient * ↑((n / d).choose (j / d)) ∧
+                      ⌈1 / ↑n * ↑(n.choose j)⌉₊ ≤ CFMPA.Family.b (CFMPA.Family.V n j) ∧
+                        (∀ (r : ℕ),
+                            r ∣ n.gcd j →
+                              ↑(CFMPA.Family.bOrder (CFMPA.Family.V n j) r) =
+                                ↑r / ↑n *
+                                  ∑ d ∈ (n.gcd j / r).divisors,
+                                    ↑(ArithmeticFunction.moebius d) * ↑((n / (r * d)).choose (j / (r * d)))) ∧
+                          (n = 2 * j + 1 →
+                            ↑(CFMPA.Family.b (CFMPA.Family.V n j)) = ↑(n.choose j) / ↑n ∧
+                              ∀ (a : CFMPA.Family.Fiber (CFMPA.Family.V n j)) (g : (↑a).M.Space ≃ᵢ (↑a).M.Space),
+                                g = 1)) ∧
+            (∀ {n : ℕ} [NeZero n], 2 ≤ n → 2 ^ n / (↑n * (↑n + 1)) ≤ ↑(CFMPA.Family.b (CFMPA.Family.V n (n / 2)))) ∧
+              (∀ {n j : ℕ} [NeZero n],
+                  2 ≤ n →
+                    j < n →
+                      0 < CFMPA.Family.V n (j + 1) - CFMPA.Family.V n j ∧
+                        (j + 2 ≤ n →
+                          CFMPA.Family.V n (j + 2) - CFMPA.Family.V n (j + 1) <
+                            CFMPA.Family.V n (j + 1) - CFMPA.Family.V n j)) ∧
+                (∃ (M : ℝ) (K : ℝ),
+                    0 < M ∧
+                      0 < K ∧
+                        ∀ {N : ℕ} [NeZero N],
+                          2 ≤ N →
+                            M ≤ ↑N →
+                              (∀ j < N,
+                                  |CFMPA.Family.V N (j + 1) - CFMPA.Family.V N j -
+                                        2 * Real.pi ^ 4 / ↑N ^ 4 * (1 / 25 - 1 / 169) ^ 2| ≤
+                                    K / ↑N ^ 6) ∧
+                                |CFMPA.Family.V N N - CFMPA.Family.V N 0 -
+                                      2 * Real.pi ^ 4 / ↑N ^ 3 * (1 / 25 - 1 / 169) ^ 2| ≤
+                                  K / ↑N ^ 5) ∧
+                  (∀ (J : ℕ → ℕ),
+                      (∀ᶠ (n : ℕ) in Filter.atTop, J n < n) →
+                        Filter.Tendsto (fun (n : ℕ) => ↑n ^ 4 * (CFMPA.Family.V n (J n + 1) - CFMPA.Family.V n (J n)))
+                          Filter.atTop (nhds (2 * Real.pi ^ 4 * (1 / 25 - 1 / 169) ^ 2))) ∧
+                    Filter.Tendsto (fun (n : ℕ) => ↑n ^ 3 * (CFMPA.Family.V n n - CFMPA.Family.V n 0)) Filter.atTop
+                      (nhds (2 * Real.pi ^ 4 * (1 / 25 - 1 / 169) ^ 2))
+@CFMPA.Family.geometric_word : ∀ {n : ℕ} [inst : NeZero n] (w : CFMPA.Family.Word n),
+  2 ≤ n →
+    ∃ (M : CFMPA.Kojima.WordSpace w),
+      CompleteSpace M.Space ∧ CFMP7.Spec.FiniteVolume M.Space ∧ ∀ (x : M.Space), CFMP7.Spec.LocalChart M.bd x
+@CFMPA.family_volume : ∀ {n : ℕ} [inst : NeZero n] (w : CFMPA.Family.Word n)
+  {L : CFMP7.Spec.Edge (CFMPA.Family.pairing w) → ℝ},
+  CFMPA.Geometry (CFMPA.Family.pairing w) L →
+    CFMPA.physical (CFMPA.Family.pairing w) L = CFMPA.Family.V n (CFMPA.Family.weight w)
+@CFMPA.Family.V_window : ∀ {n : ℕ} [NeZero n] {j : ℕ},
+  2 ≤ n → j ≤ n → (3 * ↑n - 1) * CFMPA.Oct.v8 < CFMPA.Family.V n j ∧ CFMPA.Family.V n j < 3 * ↑n * CFMPA.Oct.v8
+CFMPA.Family.V_asymptotic : ∃ (M : ℝ) (K : ℝ),
+  0 < M ∧
+    0 < K ∧
+      ∀ {N : ℕ} [NeZero N],
+        2 ≤ N →
+          M ≤ ↑N →
+            (∀ j < N,
+                |CFMPA.Family.V N (j + 1) - CFMPA.Family.V N j - 2 * Real.pi ^ 4 / ↑N ^ 4 * (1 / 25 - 1 / 169) ^ 2| ≤
+                  K / ↑N ^ 6) ∧
+              |CFMPA.Family.V N N - CFMPA.Family.V N 0 - 2 * Real.pi ^ 4 / ↑N ^ 3 * (1 / 25 - 1 / 169) ^ 2| ≤ K / ↑N ^ 5
+@CFMPA.Complexity.word_minimal : ∀ {n : ℕ} [NeZero n] (w : CFMPA.Family.Word n),
+  2 ≤ n → CFMPA.Complexity.complexity (CFMPA.Family.pairing w) = 3 * n
+@CFMPA.Kojima.word : ∀ {n : ℕ} [inst : NeZero n] (w : CFMPA.Family.Word n),
+  2 ≤ n →
+    ∀ {K : CFMP7.Spec.Edge (CFMPA.Family.pairing w) → ℝ},
+      CFMPA.Geometry (CFMPA.Family.pairing w) K → CFMPA.Kojima.Canonical (CFMPA.Family.pairing w) K
+@CFMPA.Kojima.WordSpace.rigid : ∀ {k : ℕ} [inst : NeZero k] {w v : CFMPA.Family.Word k} (M : CFMPA.Kojima.WordSpace w)
+  (N : CFMPA.Kojima.WordSpace v),
+  2 ≤ k →
+    ∀ (f : M.Space ≃ₜ N.Space),
+      ∃ (I : M.Space ≃ᵢ N.Space),
+        Nonempty
+          ({ toFun := ⇑f, continuous_toFun := ⋯ }.HomotopyWith { toFun := ⇑I, continuous_toFun := ⋯ }
+            fun (a : C(M.Space, N.Space)) => Set.MapsTo (⇑a) M.bd N.bd)
+@CFMPA.Kojima.WordSpace.homeomorphic_iff : ∀ {k : ℕ} [inst : NeZero k] {w v : CFMPA.Family.Word k}
+  (M : CFMPA.Kojima.WordSpace w) (N : CFMPA.Kojima.WordSpace v),
+  2 ≤ k → (Nonempty (M.Space ≃ₜ N.Space) ↔ ∃ (a : ZMod k), CFMPA.Family.Shift w v a)
+@CFMPA.Family.b_formula : ∀ {n : ℕ} [NeZero n] {j : ℕ},
+  2 ≤ n →
+    j ≤ n →
+      ↑(CFMPA.Family.b (CFMPA.Family.V n j)) = 1 / ↑n * ∑ d ∈ (n.gcd j).divisors, ↑d.totient * ↑((n / d).choose (j / d))
+@CFMPA.Family.b_lower : ∀ {n : ℕ} [NeZero n] {j : ℕ},
+  2 ≤ n → j ≤ n → ⌈1 / ↑n * ↑(n.choose j)⌉₊ ≤ CFMPA.Family.b (CFMPA.Family.V n j)
+@CFMPA.Family.b_central : ∀ {n : ℕ} [NeZero n],
+  2 ≤ n → 2 ^ n / (↑n * (↑n + 1)) ≤ ↑(CFMPA.Family.b (CFMPA.Family.V n (n / 2)))
+@CFMPA.Family.b_order_formula : ∀ {n : ℕ} [NeZero n] {j r : ℕ},
+  2 ≤ n →
+    j ≤ n →
+      r ∣ n.gcd j →
+        ↑(CFMPA.Family.bOrder (CFMPA.Family.V n j) r) =
+          ↑r / ↑n *
+            ∑ d ∈ (n.gcd j / r).divisors, ↑(ArithmeticFunction.moebius d) * ↑((n / (r * d)).choose (j / (r * d)))
+@CFMPA.Family.Oriented.density_action : ∀ {n : ℕ} [inst : NeZero n] {w : CFMPA.Family.Word n}
+  (M : CFMPA.Kojima.WordSpace w),
+  2 ≤ n →
+    ∀ (g : M.Space ≃ᵢ M.Space),
+      ∃ (σ : Equiv.Perm (CFMPA.Family.Tet n)),
+        (∀ (t : CFMPA.Family.Tet n), ⇑g ∘ CFMPA.Family.Oriented.chart M t = CFMPA.Family.Oriented.chart M (σ t)) ∧
+          ∀ (f : CFMPA.Family.Tet n → CFMP7.Realization.Vec → ℝ),
+            (∀ (t : CFMPA.Family.Tet n), ContinuousOn (f t) CFMP7.Spec.Orientation.regular) →
+              (∀ (t : CFMPA.Family.Tet n), ∀ x ∈ CFMP7.Spec.Orientation.regular, f t x ≠ 0) →
+                (∀ (t : CFMPA.Family.Tet n) (i : CFMP7.Realization.Idx),
+                    ∀ x ∈ CFMP7.Spec.Orientation.regular,
+                      x i = 0 →
+                        0 <
+                          f t x * (CFMP7.Spec.Orientation.transition i ((CFMPA.Family.pairing w).label t i)).det *
+                            f ((CFMPA.Family.pairing w).mate t i)
+                              (Matrix.vecMul x
+                                (CFMP7.Spec.Orientation.transition i ((CFMPA.Family.pairing w).label t i)))) →
+                  ∀ (t : CFMPA.Family.Tet n) (x : CFMP7.TopOrient.Model),
+                    ↑x ∈ CFMP7.Spec.Orientation.regular → 0 < f t ↑x * f (σ t) ↑x
+@CFMPA.proposition_two : ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T)
+  [inst_1 : Fintype (CFMP7.Spec.Edge P)] {L : CFMP7.Spec.Edge P → ℝ},
+  CFMPA.Geometry P L →
+    (∀ (K : CFMP7.Spec.Edge P → ℝ), CFMPA.Equations P K → K = L) ∧
+      IsMinOn (CFMPA.Global.energy P (CFMPA.Global.cov (2 * CFMPA.Oct.v8)))
+          {K : CFMP7.Spec.Edge P → ℝ | ∀ (e : CFMP7.Spec.Edge P), 0 ≤ K e} L ∧
+        CFMPA.Global.energy P (CFMPA.Global.cov (2 * CFMPA.Oct.v8)) L = 2 * CFMPA.physical P L
+@CFMPA.Global.energy_hessian : ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T)
+  [inst_1 : Fintype (CFMP7.Spec.Edge P)] (b : ℝ) {L : CFMP7.Spec.Edge P → ℝ},
+  CFMPA.Geometry P L →
+    ∀ {V : CFMP7.Spec.Edge P → ℝ},
+      V ≠ 0 →
+        deriv (fun (r : ℝ) => (fderiv ℝ (CFMPA.Global.energy P (CFMPA.Global.cov b)) (L + r • V)) V) 0 =
+            ∑ t : T, CFMPA.Global.hess (CFMPA.Global.pull P L t) (CFMPA.Global.pull P V t) ∧
+          0 < ∑ t : T, CFMPA.Global.hess (CFMPA.Global.pull P L t) (CFMPA.Global.pull P V t)
+@CFMPA.Global.strict_min : ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T)
+  [inst_1 : Fintype (CFMP7.Spec.Edge P)] (b : ℝ) {L : CFMP7.Spec.Edge P → ℝ},
+  CFMPA.Geometry P L →
+    ∀ {K : CFMP7.Spec.Edge P → ℝ},
+      0 ≤ K → K ≠ L → CFMPA.Global.energy P (CFMPA.Global.cov b) L < CFMPA.Global.energy P (CFMPA.Global.cov b) K
+@CFMPA.Global.energy_deriv_within : ∀ {T : Type} (P : CFMP7.Realization.Pairing T) [inst : Fintype T]
+  [inst_1 : Fintype (CFMP7.Spec.Edge P)] (b : ℝ) (L : CFMP7.Spec.Edge P → ℝ),
+  0 ≤ L → HasFDerivWithinAt (CFMPA.Global.energy P (CFMPA.Global.cov b)) (CFMPA.Global.force P L) (Set.Ici 0) L
+CFMPA.local_strict : CFMPA.Global.LocalStrict
+CFMPA.Density.blockVolume_deriv : ∀ x ∈ CFMPA.Hessian.domain,
+  HasFDerivAt CFMPA.Density.blockVolume (CFMPA.Global.schlafli x) x
+@CFMPA.Global.energy_C1 : ∀ {T : Type} (P : CFMP7.Realization.Pairing T) [inst : Fintype T]
+  [inst_1 : Fintype (CFMP7.Spec.Edge P)] (b : ℝ),
+  ContDiffOn ℝ 1 (CFMPA.Global.energy P (CFMPA.Global.cov b)) (Set.Ici 0)
+@CFMPA.Cover.Charts.universal : ∀ {T : Type} [inst : Fintype T] {P : CFMP7.Realization.Pairing T}
+  {A : CFMP7.Flags.Pairing (T × ℤˣ)} (r : CFMP7.Combinatorics.Relabel (CFMPA.Cover.Q P) (CFMP7.Glue.pairing A))
+  (s : CFMPA.Cover.Layers.Series A) [PreconnectedSpace (CFMP7.Kernel.FixedCore P)] (hf : CFMPA.Cover.NoFlip P),
+  SimplyConnectedSpace ↑(CFMPA.Cover.Truncated.K s) ∧
+    IsCoveringMap (CFMPA.Cover.Charts.atlas r s hf).p ∧
+      Function.Surjective (CFMPA.Cover.Charts.atlas r s hf).p ∧
+        (∀ (w : ↑(CFMPA.Cover.Truncated.K s)),
+            (CFMPA.Cover.Charts.atlas r s hf).p w ∈ CFMP7.Spec.boundary ⋯ ↔ ↑w ∈ CFMPA.Cover.Truncated.boundary s) ∧
+          ∀ (b : CFMPA.Cover.Charts.Tile s) (x : CFMPA.Cover.Charts.Model),
+            (CFMPA.Cover.Charts.atlas r s hf).p (CFMPA.Cover.Charts.chart r s b x) =
+              CFMPA.Cover.Charts.base P (CFMPA.Cover.Charts.label s b) x
+@CFMPA.Cover.Ring.cycle : ∀ {T : Type} (P : CFMP7.Realization.Pairing T) [inst : Fintype T],
+  CFMPA.Cover.NoFlip P →
+    ∀ (w : CFMPA.Cover.Ring.Frame T), (CFMPA.Cover.Ring.step P)^[CFMP7.Spec.degree P (CFMPA.Cover.Ring.root P w)] w = w
+@CFMPA.Cover.Layers.grow : ∀ {T : Type} [inst : Fintype T] {P : CFMP7.Realization.Pairing T},
+  CFMPA.Cover.NoFlip P →
+    CFMP7.Spec.Seven P →
+      ∀ (t : T) (j k : CFMP7.Realization.Idx),
+        j ≠ k →
+          ∃ (A : CFMP7.Flags.Pairing (T × ℤˣ)) (r :
+            CFMP7.Combinatorics.Relabel (CFMPA.Cover.Q P) (CFMP7.Glue.pairing A)) (s : CFMPA.Cover.Layers.Series A) (c :
+            (s.stage 0).Cell),
+            CFMPA.Cover.Layers.tet c = (t, 1) ∧
+              CFMP7.Combinatorics.StepTower.SeedStar.Single (s.stage 0).ball (CFMPA.Cover.Layers.vert r c j)
+                  (CFMPA.Cover.Layers.vert r c k) ∧
+                (s.stage 0).ball.blocks.card = CFMP7.Spec.degree P (CFMP7.Spec.read P (t, CFMP7.Glue.index j k)) ∧
+                  (∀ (n : ℕ),
+                      Nonempty (↑(CFMP7.Ball.body (s.stage n).ball) ≃ₜ ↑(Metric.closedBall 0 1)) ∧
+                        (∀ (x : (s.stage n).V),
+                            ∃ (y : (s.stage n).V) (z : (s.stage n).V), CFMP7.Ball.outer (s.stage n).ball x y z) ∧
+                          ∀ (x y : (s.stage n).V),
+                            CFMP7.Ball.rim (s.stage n).ball x y → CFMP7.Ball.valence (s.stage n).ball x y ≤ 3) ∧
+                    (∀ (n : ℕ), Function.Injective (s.stage n).tag) ∧
+                      (∀ (u : T),
+                          CFMPA.Cover.Layers.Reach P t u →
+                            ∀ᶠ (n : ℕ) in Filter.atTop, ∃ (d : (s.stage n).Cell), (CFMPA.Cover.Layers.tet d).1 = u) ∧
+                        (∀ (n : ℕ) (b : (s.stage n).Cell) (i : CFMP7.Realization.Idx),
+                            ∃ (d : (s.stage (n + 1)).Cell),
+                              (s.next n).lift b ≠ d ∧
+                                (CFMPA.Cover.Layers.tet d).1 = P.mate (CFMPA.Cover.Layers.tet b).1 i ∧
+                                  ∀ (l : CFMP7.Realization.Idx),
+                                    l ≠ i →
+                                      (s.next n).inc (CFMPA.Cover.Layers.vert r b l) =
+                                        CFMPA.Cover.Layers.vert r d ((P.label (CFMPA.Cover.Layers.tet b).1 i) l)) ∧
+                          ∀ (n : ℕ) (b : (s.stage n).Cell) (l m : CFMP7.Realization.Idx),
+                            l ≠ m →
+                              CFMP7.Ball.valence (s.stage (n + 1)).ball ((s.next n).inc (CFMPA.Cover.Layers.vert r b l))
+                                  ((s.next n).inc (CFMPA.Cover.Layers.vert r b m)) =
+                                CFMP7.Spec.degree P
+                                  (CFMP7.Spec.read P ((CFMPA.Cover.Layers.tet b).1, CFMP7.Glue.index l m))
+@CFMPA.Cover.Truncated.componentEquiv : {U : Type} →
+  [inst : Fintype U] →
+    {A : CFMP7.Flags.Pairing U} →
+      (s : CFMPA.Cover.Layers.Series A) → ↑(CFMPA.Cover.Truncated.vertices s) ≃ ↑(Set.range connectedComponent)
+@CFMPA.Cover.Truncated.compact_eventually : ∀ {U : Type} [inst : Fintype U] {A : CFMP7.Flags.Pairing U}
+  (s : CFMPA.Cover.Layers.Series A) {C : Set ↑(CFMPA.Cover.Truncated.K s)},
+  IsCompact C → ∀ᶠ (n : ℕ) in Filter.atTop, C ⊆ interior (CFMPA.Cover.Truncated.layer s n)
+@CFMPA.Cover.Stellar.subdivision : ∀ {U : Type} [inst : Fintype U] {A : CFMP7.Flags.Pairing U}
+  (s : CFMPA.Cover.Layers.Series A) (n : ℕ),
+  CFMPA.Cover.Stellar.Refines (Set.image ⇑(s.next n).inc '' CFMPA.Cover.Stellar.outside (s.stage n).ball)
+      (CFMPA.Cover.Stellar.outside (s.stage (n + 1)).ball) ∧
+    ∃ (e : ↑(CFMPA.Cover.Stellar.front (s.stage n)) ≃ₜ ↑(CFMPA.Cover.Stellar.front (s.stage (n + 1)))),
+      ∀ (i : (s.stage n).V),
+        e (CFMPA.Cover.Stellar.vertex (s.stage n) i) = CFMPA.Cover.Stellar.vertex (s.stage (n + 1)) ((s.next n).inc i)
+@CFMPA.Cover.Truncated.layer_ball : ∀ {U : Type} [inst : Fintype U] {A : CFMP7.Flags.Pairing U}
+  (s : CFMPA.Cover.Layers.Series A) (n : ℕ), Nonempty (↑(CFMPA.Cover.Truncated.layer s n) ≃ₜ ↑(Metric.closedBall 0 1))
+@CFMPA.Cover.Truncated.different_components : ∀ {U : Type} [inst : Fintype U] {A : CFMP7.Flags.Pairing U}
+  (s : CFMPA.Cover.Layers.Series A) {n : ℕ} {u v : (s.stage n).V},
+  u ≠ v →
+    ∀ {x y : ↑(CFMPA.Cover.Truncated.boundary s)},
+      ↑x ((s.stage n).code u) = 2 / 3 → ↑y ((s.stage n).code v) = 2 / 3 → connectedComponent x ≠ connectedComponent y
+@CFMPA.Cover.Charts.chamber : ∀ {T : Type} [inst : Fintype T] [Nonempty T] {P : CFMP7.Realization.Pairing T}
+  {A : CFMP7.Flags.Pairing (T × ℤˣ)} (r : CFMP7.Combinatorics.Relabel (CFMPA.Cover.Q P) (CFMP7.Glue.pairing A))
+  (s : CFMPA.Cover.Layers.Series A) (M : CFMPA.Descent.Marking.MetricTarget P),
+  CFMPA.Volume.FaceConnected P →
+    CFMPA.Review.NoReturn P →
+      CFMP7.Spec.Seven P →
+        ∀ (b : CFMPA.Cover.Charts.Tile s) (F : CFMPA.Cover.Charts.Model → ↑(CFMP7.Descent.Rigidity.wallRegion M.n)),
+          M.Lift (CFMPA.Cover.Charts.label s b) F →
+            ∃! e : ↑(CFMPA.Cover.Truncated.K s) ≃ₜ ↑(CFMP7.Descent.Rigidity.wallRegion M.n),
+              (∀ (u : CFMPA.Cover.Charts.Model), e (CFMPA.Cover.Charts.chart r s b u) = F u) ∧
+                (∀ (c : CFMPA.Cover.Charts.Tile s),
+                    M.Lift (CFMPA.Cover.Charts.label s c) (⇑e ∘ CFMPA.Cover.Charts.chart r s c)) ∧
+                  ∃! q : ↑(CFMPA.Cover.Truncated.vertices s) ≃ M.I,
+                    ∀ (v : ↑(CFMPA.Cover.Truncated.vertices s)) (x : ↑(CFMPA.Cover.Truncated.K s)),
+                      ↑x ↑v = 2 / 3 ↔ ↑(e x) ∈ CFMP7.Descent.Rigidity.plane (M.n (q v))
+@CFMPA.Cover.Charts.chamber_readings : ∀ {T : Type} [inst : Fintype T] [Nonempty T] {P : CFMP7.Realization.Pairing T}
+  {A : CFMP7.Flags.Pairing (T × ℤˣ)} (r : CFMP7.Combinatorics.Relabel (CFMPA.Cover.Q P) (CFMP7.Glue.pairing A))
+  (s : CFMPA.Cover.Layers.Series A) (M : CFMPA.Descent.Marking.MetricTarget P),
+  CFMPA.Volume.FaceConnected P →
+    CFMPA.Review.NoReturn P →
+      CFMP7.Spec.Seven P →
+        ∀ (e : ↑(CFMPA.Cover.Truncated.K s) ≃ₜ ↑(CFMP7.Descent.Rigidity.wallRegion M.n)),
+          (∀ (b : CFMPA.Cover.Charts.Tile s),
+              M.Lift (CFMPA.Cover.Charts.label s b) (⇑e ∘ CFMPA.Cover.Charts.chart r s b)) →
+            ∀ (q : ↑(CFMPA.Cover.Truncated.vertices s) ≃ M.I),
+              (∀ (v : ↑(CFMPA.Cover.Truncated.vertices s)) (x : ↑(CFMPA.Cover.Truncated.K s)),
+                  ↑x ↑v = 2 / 3 ↔ ↑(e x) ∈ CFMP7.Descent.Rigidity.plane (M.n (q v))) →
+                ∃ (L : CFMP7.Spec.Edge P → ℝ),
+                  CFMPA.Geometry P L ∧
+                    (∀ (R : CFMP7.Spec.Edge P → ℝ), CFMPA.Equations P R → R = L) ∧
+                      ∀ (b : CFMPA.Cover.Charts.Tile s),
+                        ∃ (t : CFMP7.Descent.Rigidity.Tile M.n),
+                          M.Readings L (CFMPA.Cover.Charts.label s b) t ∧
+                            ∀ (i : CFMP7.Realization.Idx), t.label i = q (CFMPA.Cover.Charts.corner r s b i)
+@CFMPA.Quant.Physical.Tower.original_projection : ∀ {T : Type} [inst : Fintype T] [Nonempty T]
+  {P : CFMP7.Realization.Pairing T} {Q : CFMP7.Flags.Pairing (T × ℤˣ)} (w : CFMPA.Quant.Physical.Tower Q)
+  (r : CFMP7.Combinatorics.Relabel (CFMPA.Cover.Q P) (CFMP7.Glue.pairing Q)) (M : CFMPA.Descent.Marking.MetricTarget P),
+  CFMPA.Volume.FaceConnected P →
+    CFMPA.Review.NoReturn P →
+      CFMP7.Spec.Seven P →
+        ∀ (c : CFMPA.Cover.Charts.Tile w.series)
+          (F : CFMPA.Cover.Charts.Model → ↑(CFMP7.Descent.Rigidity.wallRegion M.n)),
+          M.Lift (CFMPA.Cover.Charts.label w.series c) F →
+            ∃ (e : w.body ≃ₜ ↑(CFMP7.Descent.Rigidity.wallRegion M.n)) (q : w.names ≃ M.I),
+              (∀ (u : CFMPA.Cover.Charts.Model), e (CFMPA.Cover.Charts.chart r w.series c u) = F u) ∧
+                (∀ (b : CFMPA.Cover.Charts.Tile w.series),
+                    M.Lift (CFMPA.Cover.Charts.label w.series b) (⇑e ∘ CFMPA.Cover.Charts.chart r w.series b)) ∧
+                  (∀ (i : w.names) (x : w.body), ↑x ↑i = 2 / 3 ↔ ↑(e x) ∈ CFMP7.Descent.Rigidity.plane (M.n (q i))) ∧
+                    let A := w.labeling q;
+                    let a := (A.code 0) (w.start.ang.side Bool.true);
+                    let b := (A.code 0) (w.start.ang.side Bool.false);
+                    have x := (A.code 0) w.start.ang.c;
+                    have y := (A.code 0) w.start.ang.d;
+                    Nonempty (CFMPA.Quant.Axis.Poles M.n a b) ∧
+                      A.atRim 0 x y ∧
+                        CFMPA.Quant.Axis.Off a b x ∧
+                          CFMPA.Quant.Axis.Off a b y ∧
+                            ∀ (p : CFMPA.Quant.Axis.Poles M.n a b),
+                              ∀ z ∈ interior (CFMP7.Descent.Rigidity.wallRegion M.n),
+                                ∀ (C : Set CFMP7.Descent.Rigidity.H),
+                                  IsCompact C →
+                                    ∀ᶠ (l : ℕ) in Filter.atTop,
+                                      (∀ (u v : M.I), A.atRim (l + 1) u v → ∀ ξ ∈ w.edgeSet q u v, ↑(e ξ) ∉ C) ∧
+                                        ∀ (u v : M.I),
+                                          A.atRim 0 u v →
+                                            CFMPA.Quant.Axis.Off a b u →
+                                              CFMPA.Quant.Axis.Off a b v →
+                                                w.StableAt q e p ⋯ ((p.alignment ⋯) z) (l + 1) u v
+@CFMPA.Quant.Physical.Tower.StableAt.compare : ∀ {T V : Type} [inst : Fintype T] {Q : CFMP7.Flags.Pairing T}
+  {w : CFMPA.Quant.Physical.Tower Q} {n : V → CFMP7.Spec.V4} {q : w.names ≃ V}
+  {e : w.body ≃ₜ ↑(CFMP7.Descent.Rigidity.wallRegion n)} {a b u v : V} {m l : ℕ} {p : CFMPA.Quant.Axis.Poles n a b}
+  {hn : CFMP7.Descent.Rigidity.WallNormals n} {o o' : CFMP7.Descent.Rigidity.H},
+  w.StableAt q e p hn o m u v →
+    w.StableAt q e p hn o' l u v →
+      ∀ {R S : V → w.body} {r s : CFMPA.Quant.Physical.Tower.Plan V},
+        w.Reps q m R →
+          w.Reps q l S →
+            (w.labeling q).Legal m 0 u v r →
+              (w.labeling q).Legal l 0 u v s →
+                ∀ {γ η : Path (p.z u) (p.z v)},
+                  w.Original q e p hn o m R r u v Bool.true Bool.true γ →
+                    w.Original q e p hn o' l S s u v Bool.true Bool.true η →
+                      CFMP7.Winding.variation ⇑γ = CFMP7.Winding.variation ⇑η ∧
+                        ∃ (F : ↑unitInterval × ↑unitInterval → ℂ),
+                          Continuous F ∧
+                            (∀ (i : ↑unitInterval × ↑unitInterval), F i ≠ 0) ∧
+                              (∀ (i : ↑unitInterval), F (0, i) = γ i) ∧
+                                (∀ (i : ↑unitInterval), F (1, i) = η i) ∧
+                                  (∀ (i : ↑unitInterval), F (i, 0) = p.z u) ∧ ∀ (i : ↑unitInterval), F (i, 1) = p.z v
+@CFMPA.Quant.Axis.Poles.bent_turns : ∀ {W J : Type} {n : W → CFMP7.Spec.V4} {t : J → CFMP7.Descent.Rigidity.Tile n}
+  {a b : W} (p : CFMPA.Quant.Axis.Poles n a b) {o : CFMP7.Descent.Rigidity.H},
+  CFMPA.Quant.Axis.Tiled t a b →
+    p.Inside o →
+      ∀ {β B : ℝ},
+        1 < β →
+          (∀ (j : J) (i k : CFMP7.Realization.Idx), i ≠ k → β ≤ CFMP7.Realization.edge (t j).A i k) →
+            1 ≤ B →
+              ∀ (D : ℕ → Set J),
+                (∀ (j : J), ∀ᶠ (k : ℕ) in Filter.atTop, j ∈ D k) →
+                  ∀ᶠ (k : ℕ) in Filter.atTop,
+                    ∀ {c d : W},
+                      CFMPA.Quant.Axis.FaceAt t a b c d d →
+                        ∀ {γ : Path (p.z c) (p.z d)},
+                          p.BentViewed t (D k) B o c d γ →
+                            (∀ (u : ↑unitInterval), γ u ≠ 0) ∧
+                              CFMP7.Winding.variation ⇑γ = (p.z d / p.z c).arg ∧ |CFMP7.Winding.variation ⇑γ| < Real.pi
+@CFMPA.Quant.Axis.Poles.turn_lift : ∀ {T : Type} [inst : Fintype T] [Nonempty T] (P : CFMP7.Realization.Pairing T),
+  CFMPA.Review.NoReturn P →
+    CFMP7.Spec.Seven P →
+      ∃ (L : CFMP7.Spec.Edge P → ℝ) (Q : CFMP7.Flags.Pairing (T × ℤˣ)) (r :
+        CFMP7.Combinatorics.Relabel (CFMPA.Cover.Q P) (CFMP7.Glue.pairing Q)),
+        CFMPA.Geometry P L ∧
+          Nonempty (CFMP7.Combinatorics.Growing r) ∧
+            ∀ (e : CFMP7.Combinatorics.Growing.E Q),
+              let m := CFMP7.Combinatorics.Component.mark Q;
+              let k := CFMP7.Spec.degree (CFMPA.Cover.Q P) (m.down r e);
+              ∃ (n : ↑(CFMP7.Combinatorics.Growing.Labels r (CFMP7.Combinatorics.Growing.component e)) → CFMP7.Spec.V4)
+                (t :
+                CFMP7.Combinatorics.Growing.Members Q (CFMP7.Combinatorics.Growing.component e) →
+                  CFMP7.Descent.Rigidity.Tile n)
+                (A : ↑(CFMP7.Combinatorics.Growing.Labels r (CFMP7.Combinatorics.Growing.component e))) (B :
+                ↑(CFMP7.Combinatorics.Growing.Labels r (CFMP7.Combinatorics.Growing.component e))) (C :
+                ℕ → ↑(CFMP7.Combinatorics.Growing.Labels r (CFMP7.Combinatorics.Growing.component e))) (Ω : Fin k → ℝ),
+                (∀ (j : CFMP7.Combinatorics.Growing.Members Q (CFMP7.Combinatorics.Growing.component e)),
+                    (t j).label = CFMP7.Combinatorics.Growing.label r j) ∧
+                  (∀ (i : Fin (CFMP7.Spec.degree (CFMPA.Cover.Q P) ((CFMP7.Combinatorics.Component.mark Q).down r e))),
+                      m.slot r (↑(CFMPA.Sharp.visit r e i)) (↑((m.order r e) i)).2 = e) ∧
+                    (∀ (i : Fin k),
+                        ∃ (a : Equiv.Perm CFMP7.Realization.Idx),
+                          CFMP7.Glue.index (a 0) (a 1) = (↑((m.order r e) i)).2 ∧
+                            CFMPA.Sharp.tileDet (t (CFMPA.Sharp.visit r e i)) a < 0 ∧
+                              (t (CFMPA.Sharp.visit r e i)).label (a 0) = A ∧
+                                (t (CFMPA.Sharp.visit r e i)).label (a 1) = B ∧
+                                  (t (CFMPA.Sharp.visit r e i)).label (a 2) = C ↑i ∧
+                                    (t (CFMPA.Sharp.visit r e i)).label (a 3) = C (↑i + 1)) ∧
+                      (∀ (i : Fin k),
+                          0 < Ω i ∧
+                            Ω i < 21331 / 6800 ∧
+                              Ω i =
+                                CFMP7.Spec.dihedral P (Real.cosh ∘ L)
+                                  ((CFMPA.Descent.Actual.base (CFMPA.Sharp.visit r e i)).1, (↑((m.order r e) i)).2)) ∧
+                        ∑ i : Fin k, Ω i = 2 * Real.pi ∧
+                          (∀ (p : CFMPA.Quant.Axis.Poles n A B) (i : Fin k),
+                              Ω i = (p.z (C (↑i + 1)) / p.z (C ↑i)).arg) ∧
+                            ∃ (R : CFMPA.Quant.Axis.Poles.TurnRing t A B C Ω),
+                              (∀ (s : CFMP7.Combinatorics.Growing r),
+                                  CFMPA.Quant.Axis.Poles.LateTurn R
+                                    (CFMPA.Quant.Axis.Poles.window s (CFMP7.Combinatorics.Growing.component e))) ∧
+                                ∀
+                                  (D :
+                                    ℕ →
+                                      Set
+                                        (CFMP7.Combinatorics.Growing.Members Q
+                                          (CFMP7.Combinatorics.Growing.component e))),
+                                  (∀ (l : ℕ), (D l).Finite) →
+                                    (∀
+                                        (j :
+                                          CFMP7.Combinatorics.Growing.Members Q
+                                            (CFMP7.Combinatorics.Growing.component e)),
+                                        ∀ᶠ (l : ℕ) in Filter.atTop, j ∈ D l) →
+                                      CFMPA.Quant.Axis.Poles.LateTurn R D
+@CFMPA.Quant.Axis.Poles.observer_homotopy : ∀ {W J : Type} {n : W → CFMP7.Spec.V4}
+  {t : J → CFMP7.Descent.Rigidity.Tile n} {a b c d : W} (g : CFMPA.Quant.Axis.Tiled t a b)
+  (p : CFMPA.Quant.Axis.Poles n a b),
+  CFMPA.Quant.Axis.FaceAt t a b c d d →
+    ∀ {o o' : CFMP7.Descent.Rigidity.H},
+      p.Inside o →
+        p.Inside o' →
+          ∀ (D : ℕ → Set J),
+            (∀ (j : J), ∀ᶠ (l : ℕ) in Filter.atTop, j ∈ D l) →
+              ∃ (N : ℕ),
+                ∀ l ≥ N,
+                  ∀ k ≥ N,
+                    ∀ (γ η : Path (p.z c) (p.z d)),
+                      p.Viewed t (p.outer t ⋯ (D l)) o c d γ →
+                        p.Viewed t (p.outer t ⋯ (D k)) o' c d η →
+                          CFMP7.Winding.variation ⇑γ = CFMP7.Winding.variation ⇑η ∧
+                            CFMP7.Winding.variation ⇑γ = (p.z d / p.z c).arg ∧
+                              ∃ (F : ↑unitInterval × ↑unitInterval → ℂ),
+                                Continuous F ∧
+                                  (∀ (i : ↑unitInterval × ↑unitInterval), F i ≠ 0) ∧
+                                    (∀ (i : ↑unitInterval), F (0, i) = γ i) ∧
+                                      (∀ (i : ↑unitInterval), F (1, i) = η i) ∧
+                                        (∀ (s : ↑unitInterval), F (s, 0) = p.z c) ∧
+                                          ∀ (s : ↑unitInterval), F (s, 1) = p.z d
+@CFMPA.Sharp.actual_winding : ∀ {T : Type} [inst : Fintype T] [Nonempty T] (P : CFMP7.Realization.Pairing T),
+  CFMPA.Review.NoReturn P →
+    CFMP7.Spec.Seven P →
+      ∃ (L : CFMP7.Spec.Edge P → ℝ) (Q : CFMP7.Flags.Pairing (T × ℤˣ)) (r :
+        CFMP7.Combinatorics.Relabel (CFMPA.Cover.Q P) (CFMP7.Glue.pairing Q)),
+        CFMPA.Geometry P L ∧
+          ∀ (e : CFMP7.Combinatorics.Growing.E Q),
+            let m := CFMP7.Combinatorics.Component.mark Q;
+            let k := CFMP7.Spec.degree (CFMPA.Cover.Q P) (m.down r e);
+            ∃ (n : ↑(CFMP7.Combinatorics.Growing.Labels r (CFMP7.Combinatorics.Growing.component e)) → CFMP7.Spec.V4) (t
+              :
+              CFMP7.Combinatorics.Growing.Members Q (CFMP7.Combinatorics.Growing.component e) →
+                CFMP7.Descent.Rigidity.Tile n)
+              (A : ↑(CFMP7.Combinatorics.Growing.Labels r (CFMP7.Combinatorics.Growing.component e))) (B :
+              ↑(CFMP7.Combinatorics.Growing.Labels r (CFMP7.Combinatorics.Growing.component e))) (C :
+              ℕ → ↑(CFMP7.Combinatorics.Growing.Labels r (CFMP7.Combinatorics.Growing.component e))) (ω : Fin k → ℝ),
+              (∀ (j : CFMP7.Combinatorics.Growing.Members Q (CFMP7.Combinatorics.Growing.component e)),
+                  (t j).label = CFMP7.Combinatorics.Growing.label r j) ∧
+                (∀ (i : Fin (CFMP7.Spec.degree (CFMPA.Cover.Q P) ((CFMP7.Combinatorics.Component.mark Q).down r e))),
+                    m.slot r (↑(CFMPA.Sharp.visit r e i)) (↑((m.order r e) i)).2 = e) ∧
+                  CFMPA.Sharp.WindingOnce t A B C k ∧
+                    (∀ (i : Fin k),
+                        ∃ (a : Equiv.Perm CFMP7.Realization.Idx),
+                          CFMP7.Glue.index (a 0) (a 1) = (↑((m.order r e) i)).2 ∧
+                            CFMPA.Sharp.tileDet (t (CFMPA.Sharp.visit r e i)) a < 0 ∧
+                              (t (CFMPA.Sharp.visit r e i)).label (a 0) = A ∧
+                                (t (CFMPA.Sharp.visit r e i)).label (a 1) = B ∧
+                                  (t (CFMPA.Sharp.visit r e i)).label (a 2) = C ↑i ∧
+                                    (t (CFMPA.Sharp.visit r e i)).label (a 3) = C (↑i + 1) ∧
+                                      CFMPA.Sharp.ProjectedLeg t A B (C ↑i) (C (↑i + 1)) (ω i)) ∧
+                      (∀ (i : Fin k),
+                          0 < ω i ∧
+                            ω i < 21331 / 6800 ∧
+                              ω i =
+                                CFMP7.Spec.dihedral P (Real.cosh ∘ L)
+                                  ((CFMPA.Descent.Actual.base (CFMPA.Sharp.visit r e i)).1, (↑((m.order r e) i)).2)) ∧
+                        ∑ i : Fin k, ω i = 2 * Real.pi
+@CFMPA.Sharp.reverse_poles : ∀ {γ : ↑unitInterval → ℂ},
+  Continuous γ →
+    (∀ (t : ↑unitInterval), γ t ≠ 0) →
+      ∀ {c : ℂ},
+        c ≠ 0 →
+          ∀ (r : ↑unitInterval → ℝ),
+            (∀ (t : ↑unitInterval), 0 < r t) →
+              (CFMP7.Winding.variation fun (t : ↑unitInterval) => ↑(r t) * (c / γ (unitInterval.symm t))) =
+                CFMP7.Winding.variation γ
+@CFMPA.Quant.Physical.Tower.splitting_at : ∀ {T : Type} [inst : Fintype T] {Q : CFMP7.Flags.Pairing T}
+  {P : CFMP7.Realization.Pairing T} (seven : CFMP7.Spec.Seven P)
+  (r : CFMP7.Combinatorics.Relabel P (CFMP7.Glue.pairing Q)) (sheet : CFMP7.Combinatorics.Component.Sheet Q)
+  (i j : CFMP7.Realization.Idx),
+  i ≠ j →
+    ∃ (w : CFMPA.Quant.Physical.Tower Q) (c : (w.stage 0).Cell),
+      (w.stage 0).tag c = sheet ∧
+        (w.stage 0).verts c = ↑c ∧
+          w.start.ang.side Bool.true = ↑c i ∧
+            w.start.ang.side Bool.false = ↑c j ∧
+              w.start.ang.c ∈ Set.range ↑c ∧ w.start.ang.d ∈ Set.range ↑c ∧ (w.address seven r).StrongSplitting
+@CFMPA.Quant.Physical.Tower.Address.strong_splitting : ∀ {T V : Type} [inst : Fintype T] {Q : CFMP7.Flags.Pairing T}
+  {w : CFMPA.Quant.Physical.Tower Q} (a : w.Address V), a.StrongSplitting
+@CFMPA.Quant.Physical.Tower.Address.splitting : ∀ {T V : Type} [inst : Fintype T] {Q : CFMP7.Flags.Pairing T}
+  {w : CFMPA.Quant.Physical.Tower Q} (a : w.Address V), a.Splitting
+@CFMPA.Radial.grouped : ∀ {T V : Type} [inst : Fintype T] {Q : CFMP7.Flags.Pairing T} {w : CFMPA.Quant.Physical.Tower Q}
+  (a : w.Address V), (CFMPA.Radial.F a).Grouped 60e-3 (0.46 * 60e-3) CFMPA.Quant.Rstar CFMPA.Quant.Mstar
+@CFMPA.Quant.Physical.Tower.Address.disjoint : ∀ {T V : Type} [inst : Fintype T] {Q : CFMP7.Flags.Pairing T}
+  {w : CFMPA.Quant.Physical.Tower Q} (a : w.Address V) {i j : Option ℕ},
+  i ≠ j →
+    Disjoint (Function.support (a.flow.b (CFMPA.Quant.Physical.weight i)))
+      (Function.support (a.flow.b (CFMPA.Quant.Physical.weight j)))
+@CFMPA.Quant.Physical.Program.advance : ∀ {V W X : Type} {D : CFMP7.Ball.Complex V} {E : CFMP7.Ball.Complex W}
+  {p : CFMPA.Quant.Physical.Program X} {r : X → CFMPA.Quant.Physical.Ray D} {inc : V ↪ W}
+  (s : CFMPA.Quant.Physical.Track D E inc), p.Realizes r → p.next.Realizes (CFMPA.Quant.Physical.Program.draw s p r)
+@CFMPA.Quant.Physical.seed_begin : ∀ {V : Type} {D : CFMP7.Ball.Complex V} {a b : V} [inst : Fintype V],
+  CFMP7.Ball.Qualified D →
+    CFMP7.Combinatorics.LongConstruction D →
+      CFMP7.Combinatorics.StepTower.SeedStar.Single D a b →
+        ∀ t ∈ D.blocks,
+          ∃ (f : CFMPA.Quant.Physical.Begin D),
+            f.ang.side Bool.false = a ∧ f.ang.side Bool.true = b ∧ f.ang.c ∈ Set.range t ∧ f.ang.d ∈ Set.range t
+@CFMPA.Quant.Physical.Tower.disjoint : ∀ {T : Type} [inst : Fintype T] {Q : CFMP7.Flags.Pairing T}
+  (w : CFMPA.Quant.Physical.Tower Q) (n : ℕ) (x y : (CFMPA.Quant.Physical.p n).Ticket),
+  (w.r (n + 1) x).d = (w.r (n + 1) y).d →
+    (CFMPA.Quant.Physical.p (n + 1)).flow x = (CFMPA.Quant.Physical.p (n + 1)).flow y
+@CFMPA.Quant.Physical.Example.valence_eight : ∀ {T₀ V : Type} [inst : Fintype T₀] {Q : CFMP7.Flags.Pairing T₀}
+  {w : CFMPA.Quant.Physical.Tower Q} (a : w.Address V) {i j : (w.stage 0).V},
+  CFMP7.Combinatorics.StepTower.SeedStar.Single (w.stage 0).ball i j →
+    ∀ (c : (w.stage 0).Cell),
+      CFMP7.Ball.valence (w.stage 0).ball i j = 8 →
+        ∃ (f : CFMPA.Quant.Physical.Begin (w.stage 0).ball),
+          f.ang.side Bool.false = i ∧
+            f.ang.side Bool.true = j ∧
+              f.ang.c ∈ Set.range ↑c ∧
+                f.ang.d ∈ Set.range ↑c ∧ ∀ (s : Bool), CFMPA.Quant.Physical.Example.ExampleAt (a.reseed f) s
+CFMPA.Quant.Rows.family_bilinear : ∀ (xs : List (List CFMPA.Quant.Rows.Spoke)),
+  (∀ us ∈ xs, CFMPA.Quant.Rows.Good us) →
+    CFMPA.Quant.Rows.total (CFMPA.Quant.Rows.split xs) + CFMPA.Quant.Rows.throughput xs ≤ CFMPA.Quant.Rows.total xs
+CFMPA.Quant.Rows.bilinear : ∀ (us : List CFMPA.Quant.Rows.Spoke),
+  CFMPA.Quant.Rows.Good us →
+    CFMPA.Quant.Rows.total (CFMPA.Quant.Rows.children us) + CFMPA.Quant.Rows.dot (CFMPA.Quant.Rows.centerChild us) ≤
+      CFMPA.Quant.Rows.E Bool.false us
+@CFMPA.Descent.Marking.MetricTarget.target_winding : ∀ {V : Type} [inst : Fintype V] [Nonempty V]
+  (P : CFMP7.Realization.Pairing V),
+  CFMPA.Volume.FaceConnected P →
+    CFMPA.Review.NoReturn P →
+      CFMP7.Spec.Seven P →
+        ∃ (L : CFMP7.Spec.Edge P → ℝ),
+          CFMPA.Geometry P L ∧
+            ∃ (s : CFMP7.Spec.Closed P (Real.cosh ∘ L)),
+              have c := ⋯;
+              ∃ (d : MetricSpace (CFMP7.Realization.Glued c)),
+                Nonempty (CFMPA.Descent.Marking.MetricTarget P) ∧
+                  ∀ (M : CFMPA.Descent.Marking.MetricTarget P),
+                    ∃ (F : CFMP7.Realization.Glued c ≃ₜ M.Y),
+                      (∀ (x y : CFMP7.Realization.Glued c), Dist.dist (F x) (F y) = Dist.dist x y) ∧
+                        ∃ (C : CFMPA.Kojima.Chamber c d M.n (⇑F.symm ∘ M.π)),
+                          (∀ (t : V),
+                              ∃ (h :
+                                CFMP7.Realization.Piece CFMP7.Kernel.standard →
+                                  ↑(CFMP7.Descent.Rigidity.wallRegion M.n)),
+                                M.Lift t h) ∧
+                            ∀
+                              (h :
+                                CFMP7.Spec.SlotAt V →
+                                  CFMP7.Realization.Piece CFMP7.Kernel.standard →
+                                    ↑(CFMP7.Descent.Rigidity.wallRegion M.n)),
+                              (∀ (u : CFMP7.Spec.SlotAt V), M.Lift u.1 (h u)) →
+                                ∃ (x : CFMP7.Spec.SlotAt V → CFMPA.Kojima.BlockLift c (⇑F.symm ∘ M.π)),
+                                  (∀ (u : CFMP7.Spec.SlotAt V),
+                                      (x u).base = u.1 ∧
+                                        M.Readings L u.1 (C.tile (x u)) ∧
+                                          ∀ (z : CFMP7.Realization.Piece CFMP7.Kernel.standard)
+                                            (i : CFMP7.Realization.Idx),
+                                            ↑(h u z) ∈ CFMP7.Descent.Rigidity.plane (M.n ((C.tile (x u)).label i)) ↔
+                                              CFMP7.Realization.row CFMP7.Kernel.standard (↑z) i = 0) ∧
+                                    (∃ (a : CFMP7.Spec.SlotAt V → Equiv.Perm CFMP7.Realization.Idx) (ω :
+                                        CFMP7.Spec.SlotAt V → ℝ),
+                                        (∀ (u : CFMP7.Spec.SlotAt V),
+                                            CFMP7.Glue.index ((a u) 0) ((a u) 1) = u.2 ∧
+                                              CFMPA.Descent.Marking.MetricTarget.RealTurn C.tile (x u) (a u) (ω u)) ∧
+                                          ∀ (e : CFMP7.Spec.Edge P), ∑ u ∈ CFMP7.Spec.slots P e, ω u = 2 * Real.pi) ∧
+                                      ∀ (a : CFMP7.Spec.SlotAt V → Equiv.Perm CFMP7.Realization.Idx)
+                                        (ω : CFMP7.Spec.SlotAt V → ℝ) (e : CFMP7.Spec.Edge P),
+                                        (∀ u ∈ CFMP7.Spec.slots P e, CFMP7.Glue.index ((a u) 0) ((a u) 1) = u.2) →
+                                          (∀ u ∈ CFMP7.Spec.slots P e,
+                                              CFMPA.Descent.Marking.MetricTarget.RealTurn C.tile (x u) (a u) (ω u)) →
+                                            ∑ u ∈ CFMP7.Spec.slots P e, ω u = 2 * Real.pi →
+                                              ∀ u ∈ CFMP7.Spec.slots P e,
+                                                0 < ω u ∧
+                                                  ω u < 21331 / 6800 ∧
+                                                    ω u = CFMP7.Spec.dihedral P (Real.cosh ∘ L) u ∧
+                                                      CFMPA.Sharp.tileDet (C.tile (x u)) (a u) < 0 ∧
+                                                        CFMPA.Descent.Marking.MetricTarget.PositiveTurn C.tile (x u)
+                                                            (a u) (ω u) ∧
+                                                          CFMPA.Descent.Marking.MetricTarget.ObservedTurn ⋯ C.tile (x u)
+                                                            (a u) (ω u)
+@CFMPA.Quant.Physical.Tower.annulus_witness : ∀ {T : Type} [inst : Fintype T] [Nonempty T]
+  (P : CFMP7.Realization.Pairing T),
+  CFMPA.Review.NoReturn P →
+    CFMP7.Spec.Seven P →
+      ∀ {L : CFMP7.Spec.Edge P → ℝ},
+        CFMPA.Geometry P L →
+          ∃ (Q : CFMP7.Flags.Pairing (T × ℤˣ)) (r :
+            CFMP7.Combinatorics.Relabel (CFMPA.Cover.Q P) (CFMP7.Glue.pairing Q)),
+            ∀ (b : T × ℤˣ),
+              Nonempty (CFMP7.Combinatorics.Growing.Members Q b) →
+                ∃ (n : ↑(CFMP7.Combinatorics.Growing.Labels r b) → CFMP7.Spec.V4) (t :
+                  CFMP7.Combinatorics.Growing.Members Q b → CFMP7.Descent.Rigidity.Tile n),
+                  (∀ (cell : CFMP7.Combinatorics.Growing.Members Q b),
+                      (t cell).label = CFMP7.Combinatorics.Growing.label r cell) ∧
+                    (∀ (cell : CFMP7.Combinatorics.Growing.Members Q b) (i : Fin 6),
+                        CFMP7.Frame.slots (t cell).A i =
+                          Real.cosh (L (CFMP7.Spec.read P ((CFMPA.Descent.Actual.base cell).1, i)))) ∧
+                      ∀ (j : CFMP7.Combinatorics.Growing.Members Q b) (perm : Equiv.Perm CFMP7.Realization.Idx),
+                        have u := ((CFMPA.Descent.Actual.base j).1, CFMP7.Glue.index (perm 0) (perm 1));
+                        CFMPA.Quant.Axis.ProjectedTurn t j perm (CFMP7.Spec.dihedral P (Real.cosh ∘ L) u) ∧
+                          ∃ (w : CFMPA.Quant.Physical.Tower Q) (A : w.Address ↑(CFMP7.Combinatorics.Growing.Labels r b))
+                            (θ : Equiv.Perm CFMP7.Realization.Idx) (p :
+                            CFMPA.Quant.Axis.Poles n (A.pole Bool.true) (A.pole Bool.false)),
+                            θ 0 = perm 0 ∧
+                              θ 1 = perm 1 ∧
+                                A.Aligned t j θ ∧
+                                  CFMPA.Quant.Axis.OnLift t (A.pole Bool.true) (A.pole Bool.false) A.flow ∧
+                                    CFMPA.Quant.Axis.Tiled t (A.pole Bool.true) (A.pole Bool.false) ∧
+                                      p.H = L (CFMP7.Spec.read P u) ∧
+                                        (∀ (i : A.Index), 0 < A.R p i) ∧
+                                          (∀ (i : A.Index),
+                                              1 ≤ ‖A.Z p i‖ - A.R p i ∧ ‖A.Z p i‖ + A.R p i ≤ Real.exp p.H) ∧
+                                            (∀ (i k : A.Index),
+                                                i ≠ k →
+                                                  Disjoint (Metric.ball (A.Z p i) (A.R p i))
+                                                    (Metric.ball (A.Z p k) (A.R p k))) ∧
+                                              CFMPA.Quant.Axis.Displacement t (A.pole Bool.true) (A.pole Bool.false)
+                                                  (A.terminal 0) (A.terminal 6) p ∧
+                                                (∃ (γ : A.Completion p), p.Walk t (A.terminal 0) (A.terminal 6) γ) ∧
+                                                  ∀ (γ : A.Completion p),
+                                                    p.Walk t (A.terminal 0) (A.terminal 6) γ →
+                                                      CFMPA.Sharp.cornerTurn (t j) θ (CFMP7.Winding.variation ⇑γ) ∧
+                                                        CFMP7.Winding.variation ⇑γ =
+                                                            (A.spokePoint p 6 / A.spokePoint p 0).arg ∧
+                                                          |CFMP7.Winding.variation ⇑γ| =
+                                                              CFMP7.Spec.dihedral P (Real.cosh ∘ L) u ∧
+                                                            |CFMP7.Winding.variation ⇑γ| < 21331 / 6800 ∧
+                                                              21331 / 6800 < Real.pi
+@CFMPA.Annulus.annulus : ∀ {J U I B α : Type} [inst : Fintype I] [inst_1 : Fintype U] [inst_2 : Fintype J]
+  (F : CFMPA.Annulus.Flow J U I B) {q γ δ ξ κ L Ω A R M a₁ a₂ : ℝ},
+  0 < q →
+    0 ≤ γ →
+      F.μ * (√(1 + γ ^ 2) - 1) ≤ δ →
+        Max.max (2 * a₁ + 2 * δ) (2 * (1 + γ) * a₂) ≤ ξ →
+          ξ < 1 →
+            1 + ξ ^ 2 / (6 * (1 - ξ ^ 2)) ≤ κ →
+              F.Grouped a₁ a₂ R M →
+                F.mass Bool.true = F.mass Bool.false →
+                  ∑ j : J, F.mass Bool.true j = 1 →
+                    (∀ (j : J), F.rate δ j < 1) →
+                      (∀ (i : I), F.endpt i Bool.true ≠ F.endpt i Bool.false) →
+                        ∀ (Z : J ⊕ α ⊕ B → ℂ) (r : J ⊕ α ⊕ B → ℝ),
+                          0 < L →
+                            (∀ (i : J ⊕ α ⊕ B), 0 < r i) →
+                              (∀ (i : J ⊕ α ⊕ B), 1 ≤ ‖Z i‖ - r i ∧ ‖Z i‖ + r i ≤ Real.exp L) →
+                                (∀ (i j : J ⊕ α ⊕ B),
+                                    i ≠ j → Disjoint (Metric.ball (Z i) (r i)) (Metric.ball (Z j) (r j))) →
+                                  ∀ (e : J → ℝ) (b : α → ℝ),
+                                    (∀ (i : α), 0 ≤ b i) →
+                                      (∀ (s : Finset α), ∑ i ∈ s, b i ^ 2 ≤ A) →
+                                        have h := fun (j : J) => CFMPA.Quant.halfWidth Z r (Sum.inl j);
+                                        have T := fun (j : J) => CFMPA.Quant.tau (Z (Sum.inl j)) (r (Sum.inl j));
+                                        have z := fun (j : J) => Z (Sum.inl j);
+                                        have c := fun (i : α) => CFMPA.Quant.halfWidth Z r (Sum.inr (Sum.inl i));
+                                        have d := fun (v : B) => CFMPA.Quant.halfWidth Z r (Sum.inr (Sum.inr v));
+                                        have t := fun (v : B) =>
+                                          CFMPA.Quant.tau (Z (Sum.inr (Sum.inr v))) (r (Sum.inr (Sum.inr v)));
+                                        have a := fun (v : B) => Z (Sum.inr (Sum.inr v));
+                                        |Ω| ≤
+                                            ∑ j : J, e j * CFMPA.Quant.spread (h j) +
+                                              2 * ∑' (i : α), b i * CFMPA.Quant.spread (c i) →
+                                          (∀ (s : Bool) (u : U) (j : J),
+                                              (0 < F.plain s u j ∨
+                                                  ∃ (i : I) (k : Bool), F.apex s i = u ∧ F.endpt i k = j) →
+                                                have v := F.loc s u;
+                                                CFMPA.Annulus.Flow.along L s (t v) ≤
+                                                    d v + 2 * ∑' (w : B), F.incoming s u w * d w ∧
+                                                  CFMPA.Annulus.cylinder (T j) (z j) (t v) (a v) ≤
+                                                    d v + h j + 2 * ∑' (w : B), F.outgoing s u j w * d w) →
+                                            q * |Ω| ≤
+                                              2 * q ^ 2 * A +
+                                                  κ *
+                                                    (4 * R + γ ^ 2 * M +
+                                                      ↑(Fintype.card I) * ((2 * a₁ + 2 * δ) ^ 2 - 4 * a₁ ^ 2)) +
+                                                ∑ j : J, CFMPA.Quant.G (F.rate δ j) (q * e j - F.gain γ j)
+@CFMPA.Radial.seven_annulus : ∀ {B α : Type} (F : CFMPA.Annulus.Flow (Fin 7) CFMPA.Radial.U (Fin 4) B) {L Ω : ℝ},
+  F.Grouped 60e-3 (0.46 * 60e-3) CFMPA.Quant.Rstar CFMPA.Quant.Mstar →
+    F.endpt = CFMPA.Radial.endpt →
+      (∀ (s : Bool), F.mass s = CFMPA.Radial.targetMass) →
+        F.μ = 28e-3 →
+          ∀ (Z : Fin 7 ⊕ α ⊕ B → ℂ) (r : Fin 7 ⊕ α ⊕ B → ℝ),
+            0 < L →
+              (∀ (i : Fin 7 ⊕ α ⊕ B), 0 < r i) →
+                (∀ (i : Fin 7 ⊕ α ⊕ B), 1 ≤ ‖Z i‖ - r i ∧ ‖Z i‖ + r i ≤ Real.exp L) →
+                  (∀ (i j : Fin 7 ⊕ α ⊕ B), i ≠ j → Disjoint (Metric.ball (Z i) (r i)) (Metric.ball (Z j) (r j))) →
+                    ∀ (b : α → ℝ),
+                      (∀ (i : α), 0 ≤ b i) →
+                        (∀ (s : Finset α), ∑ i ∈ s, b i ^ 2 ≤ CFMPA.Quant.Astar) →
+                          have h := fun (j : Fin 7) => CFMPA.Quant.halfWidth Z r (Sum.inl j);
+                          have T := fun (j : Fin 7) => CFMPA.Quant.tau (Z (Sum.inl j)) (r (Sum.inl j));
+                          have z := fun (j : Fin 7) => Z (Sum.inl j);
+                          have c := fun (i : α) => CFMPA.Quant.halfWidth Z r (Sum.inr (Sum.inl i));
+                          have d := fun (v : B) => CFMPA.Quant.halfWidth Z r (Sum.inr (Sum.inr v));
+                          have t := fun (v : B) => CFMPA.Quant.tau (Z (Sum.inr (Sum.inr v))) (r (Sum.inr (Sum.inr v)));
+                          have a := fun (v : B) => Z (Sum.inr (Sum.inr v));
+                          |Ω| ≤
+                              CFMPA.Quant.spread (h 0) + CFMPA.Quant.spread (h 6) +
+                                2 * ∑' (i : α), b i * CFMPA.Quant.spread (c i) →
+                            (∀ (s : Bool) (u : CFMPA.Radial.U) (j : Fin 7),
+                                (0 < F.plain s u j ∨ ∃ (i : Fin 4) (k : Bool), F.apex s i = u ∧ F.endpt i k = j) →
+                                  have v := F.loc s u;
+                                  CFMPA.Annulus.Flow.along L s (t v) ≤ d v + 2 * ∑' (w : B), F.incoming s u w * d w ∧
+                                    CFMPA.Annulus.cylinder (T j) (z j) (t v) (a v) ≤
+                                      d v + h j + 2 * ∑' (w : B), F.outgoing s u j w * d w) →
+                              |Ω| < 21331 / 6800 ∧ 21331 / 6800 < Real.pi
+CFMPA.Annulus.HalfAngle.tight_bounds : 10 ^ 6 * CFMPA.Quant.G 0.10 0.68 < 284785 ∧
+  10 ^ 6 * CFMPA.Quant.G 0.366612 (-28e-3) < 58683 ∧ 10 ^ 6 * CFMPA.Quant.G 0.373224 (-56e-3) < 51528
+@CFMPA.Descent.Marking.chart_turns : ∀ {T Y : Type} [inst : Fintype T] [Nonempty T] (P : CFMP7.Realization.Pairing T)
+  [inst_2 : MetricSpace Y] (f : CFMP7.Kernel.FixedCore P ≃ₜ Y) [ConnectedSpace Y],
+  CFMP7.Spec.Seven P →
+    CFMPA.Descent.Marking.Intrinsic Y →
+      (∀ (y : Y), CFMP7.Spec.LocalChart (⇑f '' CFMP7.Spec.boundary ⋯) y) →
+        ∃ (L : CFMP7.Spec.Edge P → ℝ),
+          CFMPA.Geometry P L ∧
+            (∀ (K : CFMP7.Spec.Edge P → ℝ), CFMPA.Equations P K → K = L) ∧
+              ∃ (s : CFMP7.Spec.Closed P (Real.cosh ∘ L)),
+                have c := ⋯;
+                ∃ (d : MetricSpace (CFMP7.Realization.Glued c)) (W : Type) (n : W → CFMP7.Spec.V4) (p :
+                  ↑(CFMP7.Descent.Rigidity.wallRegion n) → Y) (hn : CFMP7.Descent.Rigidity.WallNormals n),
+                  IsCoveringMap p ∧
+                    Function.Surjective p ∧
+                      (∀ (x : ↑(CFMP7.Descent.Rigidity.wallRegion n)),
+                          p x ∈ ⇑f '' CFMP7.Spec.boundary ⋯ ↔ ∃ (w : W), ↑x ∈ CFMP7.Descent.Rigidity.plane (n w)) ∧
+                        (∀ (x : ↑(CFMP7.Descent.Rigidity.wallRegion n)),
+                            ∃ U ∈ nhds x,
+                              ∀ y ∈ U, ∀ z ∈ U, Real.cosh (Dist.dist (p y) (p z)) = -CFMP7.Spec.lorentz ↑↑y ↑↑z) ∧
+                          ∃ (F : CFMP7.Realization.Glued c ≃ₜ Y),
+                            (∀ (x y : CFMP7.Realization.Glued c), Dist.dist (F x) (F y) = Dist.dist x y) ∧
+                              Nonempty
+                                  ({ toFun := ⇑((CFMP7.Kernel.fixedCoreHomeomorph c).trans f),
+                                        continuous_toFun := ⋯ }.HomotopyWith
+                                    { toFun := ⇑F, continuous_toFun := ⋯ } fun (a : C(CFMP7.Realization.Glued c, Y)) =>
+                                    Set.MapsTo (⇑a) (CFMP7.Spec.boundary c) (⇑f '' CFMP7.Spec.boundary ⋯)) ∧
+                                ∃ (C : CFMPA.Kojima.Chamber c d n (⇑F.symm ∘ p)),
+                                  have lift :=
+                                    fun (t : T)
+                                      (h :
+                                        CFMP7.Realization.Piece CFMP7.Kernel.standard →
+                                          ↑(CFMP7.Descent.Rigidity.wallRegion n)) =>
+                                    Continuous h ∧
+                                      ∀ (z : CFMP7.Realization.Piece CFMP7.Kernel.standard),
+                                        p (h z) = f (CFMP7.Spec.point ⋯ t z);
+                                  (∀ (t : T),
+                                      ∃ (h :
+                                        CFMP7.Realization.Piece CFMP7.Kernel.standard →
+                                          ↑(CFMP7.Descent.Rigidity.wallRegion n)),
+                                        lift t h) ∧
+                                    ∀
+                                      (h :
+                                        CFMP7.Spec.SlotAt T →
+                                          CFMP7.Realization.Piece CFMP7.Kernel.standard →
+                                            ↑(CFMP7.Descent.Rigidity.wallRegion n)),
+                                      (∀ (u : CFMP7.Spec.SlotAt T), lift u.1 (h u)) →
+                                        ∃ (x : CFMP7.Spec.SlotAt T → CFMPA.Kojima.BlockLift c (⇑F.symm ∘ p)),
+                                          (∀ (u : CFMP7.Spec.SlotAt T),
+                                              (x u).base = u.1 ∧
+                                                have b := C.tile (x u);
+                                                CFMP7.Realization.Ordinary b.A ∧
+                                                  (∀ (z : CFMP7.Realization.Piece CFMP7.Kernel.standard)
+                                                      (i : CFMP7.Realization.Idx),
+                                                      ↑(h u z) ∈ CFMP7.Descent.Rigidity.plane (n (b.label i)) ↔
+                                                        CFMP7.Realization.row CFMP7.Kernel.standard (↑z) i = 0) ∧
+                                                    (∀ (i j : CFMP7.Realization.Idx) (ne : i ≠ j),
+                                                        CFMP7.Descent.Rigidity.Foot CFMP7.Descent.Rigidity.hypDist
+                                                            (CFMP7.Descent.Rigidity.plane (n (b.label i)))
+                                                            (CFMP7.Descent.Rigidity.plane (n (b.label j)))
+                                                            (CFMPA.Sharp.foot hn b ne) (CFMPA.Sharp.foot hn b ⋯) ∧
+                                                          CFMP7.Descent.Rigidity.hypDist (CFMPA.Sharp.foot hn b ne)
+                                                                (CFMPA.Sharp.foot hn b ⋯) =
+                                                              L ((CFMP7.Spec.edgeMap P).read u.1 i j) ∧
+                                                            -CFMP7.Spec.lorentz (n (b.label i)) (n (b.label j)) =
+                                                              Real.cosh (L ((CFMP7.Spec.edgeMap P).read u.1 i j))) ∧
+                                                      (∀ (i j k : CFMP7.Realization.Idx) (hij : i ≠ j) (hik : i ≠ k),
+                                                          j ≠ k →
+                                                            CFMPA.Sharp.foot hn b hij ≠ CFMPA.Sharp.foot hn b hik) ∧
+                                                        ∀ (a : Equiv.Perm CFMP7.Realization.Idx) (ω : ℝ),
+                                                          CFMPA.Descent.Marking.MetricTarget.RealTurn C.tile (x u) a ω →
+                                                            |ω| =
+                                                                CFMP7.Spec.dihedral P (Real.cosh ∘ L)
+                                                                  (u.1, CFMP7.Glue.index (a 0) (a 1)) ∧
+                                                              |ω| < 21331 / 6800 ∧ 21331 / 6800 < Real.pi) ∧
+                                            (∃ (a : CFMP7.Spec.SlotAt T → Equiv.Perm CFMP7.Realization.Idx) (ω :
+                                                CFMP7.Spec.SlotAt T → ℝ),
+                                                (∀ (u : CFMP7.Spec.SlotAt T),
+                                                    CFMP7.Glue.index ((a u) 0) ((a u) 1) = u.2 ∧
+                                                      CFMPA.Descent.Marking.MetricTarget.RealTurn C.tile (x u) (a u)
+                                                        (ω u)) ∧
+                                                  ∀ (e : CFMP7.Spec.Edge P),
+                                                    ∑ u ∈ CFMP7.Spec.slots P e, ω u = 2 * Real.pi) ∧
+                                              ∀ (a : CFMP7.Spec.SlotAt T → Equiv.Perm CFMP7.Realization.Idx)
+                                                (ω : CFMP7.Spec.SlotAt T → ℝ) (e : CFMP7.Spec.Edge P),
+                                                (∀ u ∈ CFMP7.Spec.slots P e,
+                                                    CFMP7.Glue.index ((a u) 0) ((a u) 1) = u.2) →
+                                                  (∀ u ∈ CFMP7.Spec.slots P e,
+                                                      CFMPA.Descent.Marking.MetricTarget.RealTurn C.tile (x u) (a u)
+                                                        (ω u)) →
+                                                    ∑ u ∈ CFMP7.Spec.slots P e, ω u = 2 * Real.pi →
+                                                      ∀ u ∈ CFMP7.Spec.slots P e,
+                                                        0 < ω u ∧
+                                                          ω u < 21331 / 6800 ∧
+                                                            ω u = CFMP7.Spec.dihedral P (Real.cosh ∘ L) u ∧
+                                                              CFMPA.Sharp.tileDet (C.tile (x u)) (a u) < 0 ∧
+                                                                CFMPA.Descent.Marking.MetricTarget.PositiveTurn C.tile
+                                                                    (x u) (a u) (ω u) ∧
+                                                                  CFMPA.Descent.Marking.MetricTarget.ObservedTurn hn
+                                                                    C.tile (x u) (a u) (ω u)
+@CFMPA.Quant.Axis.actual_displace : ∀ {T : Type} [inst : Fintype T] [Nonempty T] (P : CFMP7.Realization.Pairing T),
+  CFMPA.Review.NoReturn P →
+    CFMP7.Spec.Seven P →
+      ∀ {L : CFMP7.Spec.Edge P → ℝ},
+        CFMPA.Geometry P L →
+          ∃ (Q : CFMP7.Flags.Pairing (T × ℤˣ)) (r :
+            CFMP7.Combinatorics.Relabel (CFMPA.Cover.Q P) (CFMP7.Glue.pairing Q)),
+            ∀ (b : T × ℤˣ),
+              Nonempty (CFMP7.Combinatorics.Growing.Members Q b) →
+                ∃ (n : ↑(CFMP7.Combinatorics.Growing.Labels r b) → CFMP7.Spec.V4) (t :
+                  CFMP7.Combinatorics.Growing.Members Q b → CFMP7.Descent.Rigidity.Tile n),
+                  (∀ (cell : CFMP7.Combinatorics.Growing.Members Q b),
+                      (t cell).label = CFMP7.Combinatorics.Growing.label r cell) ∧
+                    (∀ (cell : CFMP7.Combinatorics.Growing.Members Q b) (i : Fin 6),
+                        CFMP7.Frame.slots (t cell).A i =
+                          Real.cosh (L (CFMP7.Spec.read P ((CFMPA.Descent.Actual.base cell).1, i)))) ∧
+                      ∀ (j : CFMP7.Combinatorics.Growing.Members Q b) (perm : Equiv.Perm CFMP7.Realization.Idx),
+                        CFMPA.Quant.Axis.ProjectedTurn t j perm
+                            (CFMP7.Spec.dihedral P (Real.cosh ∘ L)
+                              ((CFMPA.Descent.Actual.base j).1, CFMP7.Glue.index (perm 0) (perm 1))) ∧
+                          ∀ (p : CFMPA.Quant.Axis.Poles n ((t j).label (perm 0)) ((t j).label (perm 1))),
+                            CFMPA.Quant.Axis.Displacement t ((t j).label (perm 0)) ((t j).label (perm 1))
+                              ((t j).label (perm 2)) ((t j).label (perm 3)) p
+@CFMPA.Quant.displacement : ∀ {ι : Type} {b r u : ι → ℝ} {S R D base C : ℝ},
+  (∀ (i : ι), 0 ≤ b i) →
+    (∀ (i : ι), 0 ≤ r i) →
+      (∀ (i : ι), 0 ≤ u i) →
+        (∀ (s : Finset ι), ∑ i ∈ s, b i ^ 2 ≤ S) →
+          (Summable fun (i : ι) => u i ^ 2) →
+            ∀ (G T : ℕ → Finset ι),
+              (∀ (m n : ℕ), m ≠ n → Disjoint (G m) (G n)) →
+                (∀ (n : ℕ), ∑ i ∈ G n, r i ^ 2 ≤ R) →
+                  (∀ᶠ (n : ℕ) in Filter.atTop, D ≤ base + 2 * ∑ i ∈ T n, b i * u i + C * ∑ i ∈ G n, b i * r i) →
+                    D ≤ base + 2 * ∑' (i : ι), b i * u i
+@CFMPA.Annulus.Flow.grouped_sum : ∀ {J U I B : Type} [inst : Fintype I] [inst_1 : Fintype U] [inst_2 : Fintype J]
+  (F : CFMPA.Annulus.Flow J U I B) {a₁ a₂ R M γ δ ξ : ℝ},
+  F.Grouped a₁ a₂ R M →
+    0 ≤ γ →
+      F.μ * (√(1 + γ ^ 2) - 1) ≤ δ →
+        Max.max (2 * a₁ + 2 * δ) (2 * (1 + γ) * a₂) ≤ ξ →
+          ∀ (r : I → ℝ),
+            (∀ (i : I), |r i| ≤ 1) →
+              (∀ (v : B), 0 ≤ F.w γ r v ∧ F.w γ r v ≤ ξ) ∧
+                ∀ (t : Finset B),
+                  ∑ v ∈ t, F.w γ r v ^ 2 ≤
+                    2 * (4 * R + γ ^ 2 * M + ↑(Fintype.card I) * ((2 * a₁ + 2 * δ) ^ 2 - 4 * a₁ ^ 2))
+@CFMPA.Annulus.Flow.Travel.projection : ∀ {J U I B : Type} [inst : Fintype I] [inst_1 : Fintype U] [inst_2 : Fintype J]
+  {F : CFMPA.Annulus.Flow J U I B} {L γ δ : ℝ} {h T : J → ℝ} {z : J → ℂ} {d t : B → ℝ} {a : B → ℂ},
+  F.Travel L h T z d t a →
+    0 ≤ γ →
+      F.μ * (√(1 + γ ^ 2) - 1) ≤ δ →
+        (∀ (j : J), 0 ≤ h j) →
+          F.mass Bool.true = F.mass Bool.false →
+            ∑ j : J, F.mass Bool.true j = 1 →
+              CFMPA.Annulus.Pay d (fun (v : B) => F.w γ (F.direction T z) v / 2)
+                (L - ∑ j : J, (F.rate δ j * h j - F.gain γ j * CFMPA.Quant.spread (h j)))
+@CFMPA.Annulus.cost : ∀ {α β J : Type} [inst : Fintype J] {q ξ κ A R L Ω : ℝ},
+  0 < q →
+    0 ≤ ξ →
+      ξ < 1 →
+        1 + ξ ^ 2 / (6 * (1 - ξ ^ 2)) ≤ κ →
+          ∀ (h m t : J → ℝ) (a b : α → ℝ) (d w : β → ℝ),
+            (∀ (i : J), 0 ≤ h i) →
+              (∀ (i : J), m i ≤ 1) →
+                (∀ (i : α), 0 ≤ a i) →
+                  (∀ (i : α), 0 ≤ b i) →
+                    (∀ (i : β), 0 ≤ d i) →
+                      (∀ (i : β), 0 ≤ w i ∧ w i ≤ ξ) →
+                        (∀ (s : Finset α), ∑ i ∈ s, b i ^ 2 ≤ A) →
+                          (∀ (s : Finset β), ∑ i ∈ s, w i ^ 2 ≤ 2 * R) →
+                            (∀ (s : Finset α) (u : Finset β),
+                                ∑ i : J, CFMPA.Quant.charge (h i) +
+                                    (∑ i ∈ s, CFMPA.Quant.charge (a i) + ∑ j ∈ u, CFMPA.Quant.charge (d j)) ≤
+                                  L) →
+                              q * |Ω| + L ≤
+                                  ∑ i : J, (m i * h i + t i * CFMPA.Quant.spread (h i)) +
+                                      2 * q * ∑' (i : α), b i * CFMPA.Quant.spread (a i) +
+                                    ∑' (j : β), w j * d j →
+                                q * |Ω| ≤ 2 * q ^ 2 * A + κ * R + ∑ i : J, CFMPA.Quant.G (m i) (t i)
+@CFMPA.Quant.separation : ∀ {c z : ℂ} {r s : ℝ},
+  0 < r →
+    0 < s →
+      r < ‖c‖ →
+        s < ‖z‖ →
+          Disjoint (Metric.ball c r) (Metric.ball z s) →
+            (CFMPA.Quant.spread (CFMP7.Annulus.width ‖c‖ r / 2) + CFMPA.Quant.spread (CFMP7.Annulus.width ‖z‖ s / 2)) ^
+                2 ≤
+              (CFMPA.Quant.tau c r - CFMPA.Quant.tau z s) ^ 2 + (c / z).arg ^ 2
+@CFMPA.Descent.Marking.MetricTarget.target_turns : ∀ {V : Type} [inst : Fintype V] [Nonempty V]
+  (P : CFMP7.Realization.Pairing V),
+  CFMPA.Volume.FaceConnected P →
+    CFMPA.Review.NoReturn P →
+      CFMP7.Spec.Seven P →
+        ∃ (L : CFMP7.Spec.Edge P → ℝ),
+          CFMPA.Geometry P L ∧
+            (∀ (K : CFMP7.Spec.Edge P → ℝ), CFMPA.Equations P K → K = L) ∧
+              ∃ (s : CFMP7.Spec.Closed P (Real.cosh ∘ L)),
+                have c := ⋯;
+                ∃ (d : MetricSpace (CFMP7.Realization.Glued c)),
+                  Nonempty (CFMPA.Descent.Marking.MetricTarget P) ∧
+                    ∀ (M : CFMPA.Descent.Marking.MetricTarget P),
+                      ∃ (F : CFMP7.Realization.Glued c ≃ₜ M.Y),
+                        (∀ (x y : CFMP7.Realization.Glued c), Dist.dist (F x) (F y) = Dist.dist x y) ∧
+                          Nonempty
+                              ({ toFun := ⇑((CFMP7.Kernel.fixedCoreHomeomorph c).trans M.homeo),
+                                    continuous_toFun := ⋯ }.HomotopyWith
+                                { toFun := ⇑F, continuous_toFun := ⋯ } fun (a : C(CFMP7.Realization.Glued c, M.Y)) =>
+                                Set.MapsTo (⇑a) (CFMP7.Spec.boundary c) M.rim) ∧
+                            ∃ (C : CFMPA.Kojima.Chamber c d M.n (⇑F.symm ∘ M.π)),
+                              ∀ (t : V),
+                                (∃ (h :
+                                    CFMP7.Realization.Piece CFMP7.Kernel.standard →
+                                      ↑(CFMP7.Descent.Rigidity.wallRegion M.n)),
+                                    M.Lift t h) ∧
+                                  ∀
+                                    (h :
+                                      CFMP7.Realization.Piece CFMP7.Kernel.standard →
+                                        ↑(CFMP7.Descent.Rigidity.wallRegion M.n)),
+                                    M.Lift t h →
+                                      ∃ (x : CFMPA.Kojima.BlockLift c (⇑F.symm ∘ M.π)),
+                                        x.base = t ∧
+                                          (∀ (z : CFMP7.Realization.Piece CFMP7.Kernel.standard)
+                                              (i : CFMP7.Realization.Idx),
+                                              ↑(h z) ∈ CFMP7.Descent.Rigidity.plane (M.n ((C.tile x).label i)) ↔
+                                                CFMP7.Realization.row CFMP7.Kernel.standard (↑z) i = 0) ∧
+                                            CFMP7.Realization.Ordinary (C.tile x).A ∧
+                                              M.Readings L t (C.tile x) ∧
+                                                (∀ (i j k : CFMP7.Realization.Idx) (hij : i ≠ j) (hik : i ≠ k),
+                                                    j ≠ k →
+                                                      CFMPA.Sharp.foot ⋯ (C.tile x) hij ≠
+                                                        CFMPA.Sharp.foot ⋯ (C.tile x) hik) ∧
+                                                  (∀ (i : Fin 6),
+                                                      ∃ (a : Equiv.Perm CFMP7.Realization.Idx),
+                                                        CFMP7.Glue.index (a 0) (a 1) = i ∧
+                                                          CFMPA.Sharp.tileDet (C.tile x) a < 0) ∧
+                                                    ∀ (a : Equiv.Perm CFMP7.Realization.Idx),
+                                                      CFMPA.Sharp.tileDet (C.tile x) a < 0 →
+                                                        have δ :=
+                                                          CFMP7.Spec.dihedral P (Real.cosh ∘ L)
+                                                            (t, CFMP7.Glue.index (a 0) (a 1));
+                                                        CFMPA.Descent.Marking.MetricTarget.PositiveTurn C.tile x a δ ∧
+                                                          CFMPA.Descent.Marking.MetricTarget.ObservedTurn ⋯ C.tile x a δ
+@CFMPA.Sharp.actual_positive_turns : ∀ {T : Type} [inst : Fintype T] [Nonempty T] (P : CFMP7.Realization.Pairing T),
+  CFMPA.Review.NoReturn P →
+    CFMP7.Spec.Seven P →
+      ∃ (L : CFMP7.Spec.Edge P → ℝ) (Q : CFMP7.Flags.Pairing (T × ℤˣ)) (r :
+        CFMP7.Combinatorics.Relabel (CFMPA.Cover.Q P) (CFMP7.Glue.pairing Q)),
+        CFMPA.Geometry P L ∧
+          ∀ (e : CFMP7.Combinatorics.Growing.E Q),
+            let m := CFMP7.Combinatorics.Component.mark Q;
+            let k := CFMP7.Spec.degree (CFMPA.Cover.Q P) (m.down r e);
+            ∃ (n : ↑(CFMP7.Combinatorics.Growing.Labels r (CFMP7.Combinatorics.Growing.component e)) → CFMP7.Spec.V4) (t
+              :
+              CFMP7.Combinatorics.Growing.Members Q (CFMP7.Combinatorics.Growing.component e) →
+                CFMP7.Descent.Rigidity.Tile n)
+              (ω : Fin k → ℝ),
+              (∀ (j : CFMP7.Combinatorics.Growing.Members Q (CFMP7.Combinatorics.Growing.component e)),
+                  (t j).label = CFMP7.Combinatorics.Growing.label r j) ∧
+                (∀ (i : Fin (CFMP7.Spec.degree (CFMPA.Cover.Q P) ((CFMP7.Combinatorics.Component.mark Q).down r e))),
+                    m.slot r (↑(CFMPA.Sharp.visit r e i)) (↑((m.order r e) i)).2 = e) ∧
+                  (∀ (i : Fin (CFMP7.Spec.degree (CFMPA.Cover.Q P) ((CFMP7.Combinatorics.Component.mark Q).down r e)))
+                      (θ : ℝ), CFMPA.Sharp.DrawnTurn t (CFMPA.Sharp.visit r e i) (↑((m.order r e) i)).2 θ ↔ θ = ω i) ∧
+                    (∀ (i : Fin k),
+                        0 < ω i ∧
+                          ω i < 21331 / 6800 ∧
+                            ω i =
+                              CFMP7.Spec.dihedral P (Real.cosh ∘ L)
+                                ((CFMPA.Descent.Actual.base (CFMPA.Sharp.visit r e i)).1, (↑((m.order r e) i)).2)) ∧
+                      ∑ i : Fin k, ω i = 2 * Real.pi
+@CFMPA.Sharp.angle_of_branch : ∀ {W : Type} {n : W → CFMP7.Spec.V4} (hn : CFMP7.Descent.Rigidity.WallNormals n)
+  (q : CFMP7.Descent.Rigidity.Tile n) {a : Equiv.Perm CFMP7.Realization.Idx} {ω : ℝ},
+  CFMPA.Sharp.cornerTurn q a ω →
+    |ω| < Real.pi →
+      ∃ (M : CFMP7.Ball.Mat4),
+        Matrix.det M = 1 ∧
+          (∀ (u v : Fin 4 → ℝ), CFMP7.Spec.lorentz (Matrix.mulVec M u) (Matrix.mulVec M v) = CFMP7.Spec.lorentz u v) ∧
+            CFMP7.Ball.Aligned (Matrix.mulVec M (n (q.label (a 0)))) (Matrix.mulVec M (n (q.label (a 1)))) ∧
+              0 < Matrix.mulVec M (n (q.label (a 0))) 0 ∧ CFMPA.Sharp.footAngle hn q a M = ω
+@CFMPA.Sharp.lemma72_actual : ∀ {X Y F : Type} [inst : Fintype F] [inst_1 : TopologicalSpace X] [T2Space X]
+  [inst_3 : TopologicalSpace Y] [T2Space Y] [ConnectedSpace Y] [CompactSpace Y] (p : CFMPA.Sharp.Plane → Y),
+  (IsCoveringMap fun (x : CFMPA.Dir.H) => p ↑x) →
+    ∀ (D' : Y → Y → ℝ),
+      (∀ (z : CFMPA.Dir.H), ∀ᶠ (w : CFMPA.Dir.H) in nhds z, D' (p ↑z) (p ↑w) = CFMPA.Dir.D z w) →
+        (∀ (γ : CFMPA.Dir.Deck p) (z : CFMPA.Dir.H), 0 < LinearMap.det (CFMPA.Dir.Sector.frame γ z)) →
+          ∀ (o : CFMPA.Dir.H),
+            CFMPA.Sharp.SurfaceAtlas X →
+              ∀ (f : X → Y),
+                Continuous f →
+                  ∀ (t : F → CFMPA.HalfPlane.Triangle) (η : F → ℤ),
+                    (∀ (g : F), η g = 1 ∨ η g = -1) →
+                      ∀ (β : F → CFMPA.Sharp.Plane → X),
+                        (∀ (i : F), ContinuousOn (β i) (t i).points) →
+                          (∀ (x : X), ∃ (i : F), ∃ z ∈ (t i).points, β i z = x) →
+                            (∀ (i : F), ∀ z ∈ (t i).points, f (β i z) = p z) →
+                              ∀ (a : CFMPA.Sharp.SideAtlas t β)
+                                (ho : CFMPA.Sharp.OrientedSides a fun (g : F) => ↑(η g)),
+                                CFMPA.Sharp.GluedSides a →
+                                  (∃ (x : Y), CFMPA.Sharp.RegularValue p t x) ∧
+                                    ∃ (d : ℤ) (k : CFMPA.Sharp.ActualVertex t β → ℤ),
+                                      (∀ (y : Y),
+                                          CFMPA.Sharp.RegularValue p t y →
+                                            ∑ i : F, η i * ↑{x : X | f x = y ∧ x ∈ β i '' interior (t i).points}.ncard =
+                                              d) ∧
+                                        (∀ (v : CFMPA.Sharp.ActualVertex t β),
+                                            ∑ j : CFMPA.Sharp.Dart F with CFMPA.Sharp.projectedCorner t β j = ↑v,
+                                                ↑(η j.1) * (t j.1).angle j.2 =
+                                              2 * Real.pi * ↑(k v)) ∧
+                                          ↑(CFMPA.Sharp.reversals fun (i : F) => ↑(η i)) +
+                                                ∑ᶠ (u : CFMPA.Sharp.ActualVertex t β), (k u - 1) =
+                                              d * CFMPA.Sharp.surfaceEuler p o - CFMPA.Sharp.actualEuler a ∧
+                                            (d = 1 →
+                                              CFMPA.Sharp.actualEuler a = CFMPA.Sharp.surfaceEuler p o →
+                                                (∀ (v : CFMPA.Sharp.ActualVertex t β), 0 < k v) →
+                                                  (∀ (g : F), η g = 1) ∧
+                                                    (∀ (v : CFMPA.Sharp.ActualVertex t β), k v = 1) ∧
+                                                      ∃ (e : X ≃ₜ Y), ⇑e = f)
+@CFMPA.Sharp.lemma72 : ∀ {X Y F : Type} [inst : Fintype F] [inst_1 : TopologicalSpace X] [T2Space X]
+  [inst_3 : TopologicalSpace Y] [T2Space Y] [ConnectedSpace Y] [CompactSpace Y] (p : CFMPA.Sharp.Plane → Y),
+  (IsCoveringMap fun (x : CFMPA.Dir.H) => p ↑x) →
+    ∀ (D' : Y → Y → ℝ),
+      (∀ (z : CFMPA.Dir.H), ∀ᶠ (w : CFMPA.Dir.H) in nhds z, D' (p ↑z) (p ↑w) = CFMPA.Dir.D z w) →
+        (∀ (γ : CFMPA.Dir.Deck p) (z : CFMPA.Dir.H), 0 < LinearMap.det (CFMPA.Dir.Sector.frame γ z)) →
+          ∀ (o : CFMPA.Dir.H),
+            CFMPA.Sharp.SurfaceAtlas X →
+              ∀ (f : X → Y),
+                Continuous f →
+                  ∀ (t : F → CFMPA.HalfPlane.Triangle) (η : F → ℤ),
+                    (∀ (g : F), η g = 1 ∨ η g = -1) →
+                      ∀ (β : F → CFMPA.Sharp.Plane → X),
+                        (∀ (i : F), ContinuousOn (β i) (t i).points) →
+                          (∀ (x : X), ∃ (i : F), ∃ z ∈ (t i).points, β i z = x) →
+                            (∀ (i j : F) (z w : ℝ × ℝ),
+                                z ∈ interior (t i).points → w ∈ interior (t j).points → β i z = β j w → i = j ∧ z = w) →
+                              (∀ (i : F), ∀ z ∈ (t i).points, f (β i z) = p z) →
+                                ∀ (a : CFMPA.Sharp.SideAtlas t β)
+                                  (ho : CFMPA.Sharp.OrientedSides a fun (g : F) => ↑(η g))
+                                  (next : Equiv.Perm (CFMPA.Sharp.Dart F)),
+                                  ho.Next next →
+                                    (∃ (x : Y), CFMPA.Sharp.RegularValue p t x) ∧
+                                      ∃ (d : ℤ) (k : CFMPA.Sharp.SurfaceVertices next → ℤ),
+                                        (∀ (y : Y),
+                                            CFMPA.Sharp.RegularValue p t y →
+                                              ∑ i : F,
+                                                  η i * ↑{x : X | f x = y ∧ x ∈ β i '' interior (t i).points}.ncard =
+                                                d) ∧
+                                          (∀ (a : CFMPA.Sharp.SurfaceVertices next),
+                                              CFMPA.Sharp.atVertex (CFMPA.Sharp.sourceVertex next)
+                                                  (fun (j : CFMPA.Sharp.Dart F) => ↑(η j.1) * (t j.1).angle j.2) a =
+                                                2 * Real.pi * ↑(k a)) ∧
+                                            ↑(CFMPA.Sharp.reversals fun (i : F) => ↑(η i)) +
+                                                  ∑ᶠ (u : CFMPA.Sharp.SurfaceVertices next), (k u - 1) =
+                                                d * CFMPA.Sharp.surfaceEuler p o -
+                                                  CFMPA.Sharp.sourceEuler a (CFMPA.Sharp.sourceVertex next) ∧
+                                              (d = 1 →
+                                                CFMPA.Sharp.sourceEuler a (CFMPA.Sharp.sourceVertex next) =
+                                                    CFMPA.Sharp.surfaceEuler p o →
+                                                  (∀ (v : CFMPA.Sharp.SurfaceVertices next), 0 < k v) →
+                                                    (∀ (g : F), η g = 1) ∧
+                                                      (∀ (v : CFMPA.Sharp.SurfaceVertices next), k v = 1) ∧
+                                                        ∃ (e : X ≃ₜ Y), ⇑e = f)
+@CFMPA.Sharp.euler_center : ∀ {Y : Type} [inst : TopologicalSpace Y] [T2Space Y] [ConnectedSpace Y] [CompactSpace Y]
+  (p : CFMPA.Sharp.Plane → Y),
+  (IsCoveringMap fun (x : CFMPA.Dir.H) => p ↑x) →
+    ∀ (D' : Y → Y → ℝ),
+      (∀ (z : CFMPA.Dir.H), ∀ᶠ (w : CFMPA.Dir.H) in nhds z, D' (p ↑z) (p ↑w) = CFMPA.Dir.D z w) →
+        ∀ (o q : CFMPA.Dir.H), CFMPA.Sharp.surfaceEuler p o = CFMPA.Sharp.surfaceEuler p q
+@CFMPA.Dir.dirichlet_target : ∀ {Γ Y : Type} [inst : Group Γ] [inst_1 : MulAction Γ CFMPA.Dir.H]
+  [inst_2 : TopologicalSpace Y] [T2Space Y],
+  CFMPA.Dir.Action Γ →
+    ∀ (o : CFMPA.Dir.H) (p : CFMPA.HalfPlane.XY → Y),
+      (IsCoveringMap fun (x : CFMPA.Dir.H) => p ↑x) →
+        (∀ (y : Y), ∃ (z : CFMPA.Dir.H), p ↑z = y) →
+          (∀ (z w : CFMPA.Dir.H), p ↑z = p ↑w ↔ ∃ (γ : Γ), γ • z = w) →
+            ∀ [inst_4 : Fintype (CFMPA.Dir.Edge Γ o)] [inst_5 : Fintype (CFMPA.Dir.QuotVertex Γ o p)],
+              ∃ (u : CFMPA.Dir.Edge Γ o → CFMPA.HalfPlane.Triangle) (w :
+                CFMPA.Sharp.Dart (CFMPA.Dir.Edge Γ o) → CFMPA.Dir.QuotVertex Γ o p) (l : Y → CFMPA.Dir.Edge Γ o),
+                2 * CFMPA.Dir.euler Γ o p =
+                    2 * ↑(Fintype.card (CFMPA.Dir.QuotVertex Γ o p)) - ↑(Fintype.card (CFMPA.Dir.Edge Γ o)) ∧
+                  (∀ (y : CFMPA.Dir.QuotVertex Γ o p),
+                      CFMPA.Sharp.atVertex w (fun (j : CFMPA.Sharp.Dart (CFMPA.Dir.Edge Γ o)) => (u j.1).angle j.2) y =
+                        2 * Real.pi) ∧
+                    CFMPA.Sharp.FaceCharts p u id l fun (x : CFMPA.Dir.Edge Γ o) => p
+@CFMPA.Dir.dirichlet_area : ∀ {Γ Y : Type} [inst : Group Γ] [inst_1 : MulAction Γ CFMPA.Dir.H]
+  [inst_2 : TopologicalSpace Y] [T2Space Y],
+  CFMPA.Dir.Action Γ →
+    ∀ (o : CFMPA.Dir.H) (p : CFMPA.HalfPlane.XY → Y),
+      (IsCoveringMap fun (x : CFMPA.Dir.H) => p ↑x) →
+        (∀ (y : Y), ∃ (z : CFMPA.Dir.H), p ↑z = y) →
+          (∀ (z w : CFMPA.Dir.H), p ↑z = p ↑w ↔ ∃ (γ : Γ), γ • z = w) →
+            ∀ [inst_4 : MeasurableSpace Y] (μ : MeasureTheory.Measure Y) [MeasureTheory.IsFiniteMeasure μ],
+              CFMPA.HalfPlane.LocalProjection μ p {z : ℝ × ℝ | 0 < z.2} →
+                μ.real Set.univ = -2 * Real.pi * ↑(CFMPA.Dir.euler Γ o p)
+@CFMPA.Dir.dir_measure : ∀ {Γ Y : Type} [inst : Group Γ] [inst_1 : MulAction Γ CFMPA.Dir.H]
+  [inst_2 : TopologicalSpace Y] [T2Space Y] [inst_4 : MeasurableSpace Y] [BorelSpace Y],
+  CFMPA.Dir.Action Γ →
+    ∀ (p : CFMPA.HalfPlane.XY → Y),
+      (IsCoveringMap fun (x : CFMPA.Dir.H) => p ↑x) →
+        (∀ (y : Y), ∃ (z : CFMPA.Dir.H), p ↑z = y) →
+          (∀ (z w : CFMPA.Dir.H), p ↑z = p ↑w ↔ ∃ (γ : Γ), γ • z = w) →
+            ∃ (μ : MeasureTheory.Measure Y),
+              MeasureTheory.IsFiniteMeasure μ ∧
+                CFMPA.HalfPlane.IsometricProjection μ p {z : CFMPA.HalfPlane.XY | 0 < z.2}
+@CFMPA.HalfPlane.triangle_area : ∀ {a b c : ℝ} {g h k : CFMPA.HalfPlane.Arc},
+  a < b →
+    b < c →
+      0 < g.height a →
+        0 < g.height b →
+          0 < h.height c →
+            g.height a = k.height a →
+              g.height b = h.height b →
+                h.height c = k.height c →
+                  g.height b ≠ k.height b →
+                    CFMPA.HalfPlane.area (CFMPA.HalfPlane.region a b c g h k) =
+                      Real.pi - ∑ i : Fin 3, CFMPA.HalfPlane.angles a b c g h k i
+@CFMPA.Review.Surface.turn_area : ∀ {X Y F : Type} [inst : Fintype F] [inst_1 : TopologicalSpace X] [T2Space X]
+  [inst_3 : TopologicalSpace Y] [T2Space Y] [ConnectedSpace Y] [CompactSpace Y] (p : CFMPA.Sharp.Plane → Y),
+  (IsCoveringMap fun (x : CFMPA.Dir.H) => p ↑x) →
+    ∀ (D' : Y → Y → ℝ),
+      (∀ (z : CFMPA.Dir.H), ∀ᶠ (w : CFMPA.Dir.H) in nhds z, D' (p ↑z) (p ↑w) = CFMPA.Dir.D z w) →
+        (∀ (γ : CFMPA.Dir.Deck p) (z : CFMPA.Dir.H), 0 < LinearMap.det (CFMPA.Dir.Sector.frame γ z)) →
+          ∀ (o : CFMPA.Dir.H),
+            (∀ (x : X), ∃ (e : OpenPartialHomeomorph X (Fin 2 → ℝ)), x ∈ e.source) →
+              ∀ (f : X → Y),
+                Continuous f →
+                  ∀ (t : F → CFMPA.HalfPlane.Triangle) (η : F → ℤ),
+                    (∀ (g : F), η g = 1 ∨ η g = -1) →
+                      ∀ (β : F → CFMPA.Sharp.Plane → X),
+                        (∀ (i : F), ContinuousOn (β i) (t i).points) →
+                          (∀ (x : X), ∃ (i : F), ∃ z ∈ (t i).points, β i z = x) →
+                            (∀ (i : F), ∀ z ∈ (t i).points, f (β i z) = p z) →
+                              ∀ (a : CFMPA.Sharp.SideAtlas t β)
+                                (ho : CFMPA.Sharp.OrientedSides a fun (g : F) => ↑(η g)),
+                                CFMPA.Sharp.GluedSides a →
+                                  ∀ (y : Y),
+                                    (∀ (i : F), y ∉ p '' frontier (t i).points) →
+                                      ∀ (d : ℤ),
+                                        ∑ i : F, η i * ↑{x : X | f x = y ∧ x ∈ β i '' interior (t i).points}.ncard = d →
+                                          have χX :=
+                                            ↑(Set.range (CFMPA.Sharp.projectedCorner t β)).ncard -
+                                                ↑(Nat.card (CFMPA.Sharp.SurfaceEdges a)) +
+                                              ↑(Fintype.card F);
+                                          have χY :=
+                                            ↑(Nat.card (CFMPA.Dir.QuotVertex (CFMPA.Dir.Deck p) o p)) -
+                                              ↑(Nat.card (CFMPA.Dir.Edge (CFMPA.Dir.Deck p) o)) / 2;
+                                          have neg := {i : F | η i = -1}.card;
+                                          ∃ (k : ↑(Set.range (CFMPA.Sharp.projectedCorner t β)) → ℤ),
+                                            (∀ (z : Y),
+                                                (∀ (i : F), z ∉ p '' frontier (t i).points) →
+                                                  ∑ i : F,
+                                                      η i *
+                                                        ↑{x : X | f x = z ∧ x ∈ β i '' interior (t i).points}.ncard =
+                                                    d) ∧
+                                              (∀ (v : ↑(Set.range (CFMPA.Sharp.projectedCorner t β))),
+                                                  ∑ j : CFMPA.Sharp.Dart F with CFMPA.Sharp.projectedCorner t β j = ↑v,
+                                                      ↑(η j.1) * (t j.1).angle j.2 =
+                                                    2 * Real.pi * ↑(k v)) ∧
+                                                ↑neg +
+                                                      ∑ᶠ (u : ↑(Set.range (CFMPA.Sharp.projectedCorner t β))),
+                                                        (k u - 1) =
+                                                    d * χY - χX ∧
+                                                  (d = 1 →
+                                                    χX = χY →
+                                                      (∀ (v : ↑(Set.range (CFMPA.Sharp.projectedCorner t β))),
+                                                          0 < k v) →
+                                                        neg = 0 ∧
+                                                          (∀ (g : F), η g = 1) ∧
+                                                            (∀ (v : ↑(Set.range (CFMPA.Sharp.projectedCorner t β))),
+                                                                k v = 1) ∧
+                                                              ∃ (e : X ≃ₜ Y), ⇑e = f)
+@CFMPA.Sharp.actualEuler_cells : ∀ {X F : Type} {t : F → CFMPA.HalfPlane.Triangle} {β : F → CFMPA.Sharp.Plane → X}
+  {a : CFMPA.Sharp.SideAtlas t β} [inst : Fintype F],
+  CFMPA.Sharp.GluedSides a →
+    CFMPA.Sharp.actualEuler a =
+      ↑(Set.range (CFMPA.Sharp.projectedCorner t β)).ncard - ↑(Set.range (CFMPA.Sharp.openSide a)).ncard +
+        ↑(Fintype.card F)
+@CFMPA.Descent.Marking.chart_straighten : ∀ {T Y : Type} [inst : Fintype T] [Nonempty T]
+  (P : CFMP7.Realization.Pairing T) [inst_2 : MetricSpace Y] (f : CFMP7.Kernel.FixedCore P ≃ₜ Y) [ConnectedSpace Y],
+  CFMP7.Spec.Seven P →
+    CFMPA.Descent.Marking.Intrinsic Y →
+      (∀ (y : Y), CFMP7.Spec.LocalChart (⇑f '' CFMP7.Spec.boundary ⋯) y) →
+        ∃ (L : CFMP7.Spec.Edge P → ℝ),
+          CFMPA.Geometry P L ∧
+            (∀ (K : CFMP7.Spec.Edge P → ℝ), CFMPA.Equations P K → K = L) ∧
+              ∃ (h : CFMP7.Spec.Closed P (Real.cosh ∘ L)),
+                have c := ⋯;
+                ∃ (d : MetricSpace (CFMP7.Realization.Glued c)),
+                  CFMP7.Spec.metricTopology d = inferInstance ∧
+                    CFMP7.Spec.LocalPieces c d ∧
+                      (CompleteSpace (CFMP7.Realization.Glued c) ∧
+                          CFMP7.Spec.FiniteVolume (CFMP7.Realization.Glued c) ∧
+                            (∀ (x : CFMP7.Realization.Glued c), CFMP7.Spec.LocalChart (CFMP7.Spec.boundary c) x) ∧
+                              CFMPA.Descent.Marking.Intrinsic (CFMP7.Realization.Glued c)) ∧
+                        ∃ (W : Type) (n : W → CFMP7.Spec.V4) (p : ↑(CFMP7.Descent.Rigidity.wallRegion n) → Y) (hn :
+                          CFMP7.Descent.Rigidity.WallNormals n),
+                          IsCoveringMap p ∧
+                            Function.Surjective p ∧
+                              (∀ (x : ↑(CFMP7.Descent.Rigidity.wallRegion n)),
+                                  p x ∈ ⇑f '' CFMP7.Spec.boundary ⋯ ↔
+                                    ∃ (w : W), ↑x ∈ CFMP7.Descent.Rigidity.plane (n w)) ∧
+                                (∀ (x : ↑(CFMP7.Descent.Rigidity.wallRegion n)),
+                                    ∃ U ∈ nhds x,
+                                      ∀ y ∈ U,
+                                        ∀ z ∈ U, Real.cosh (Dist.dist (p y) (p z)) = -CFMP7.Spec.lorentz ↑↑y ↑↑z) ∧
+                                  ∃ (F : CFMP7.Realization.Glued c ≃ₜ Y),
+                                    (∀ (x y : CFMP7.Realization.Glued c), Dist.dist (F x) (F y) = Dist.dist x y) ∧
+                                      Nonempty
+                                          ({ toFun := ⇑((CFMP7.Kernel.fixedCoreHomeomorph c).trans f),
+                                                continuous_toFun := ⋯ }.HomotopyWith
+                                            { toFun := ⇑F, continuous_toFun := ⋯ }
+                                            fun (a : C(CFMP7.Realization.Glued c, Y)) =>
+                                            Set.MapsTo (⇑a) (CFMP7.Spec.boundary c) (⇑f '' CFMP7.Spec.boundary ⋯)) ∧
+                                        ∀ (t : T),
+                                          CFMPA.Descent.Marking.StraightImages hn p
+                                            (CFMP7.Realization.gramOf (CFMP7.Spec.edgeMap P) (Real.cosh ∘ L) ⋯ t)
+                                            (⇑((CFMP7.Kernel.fixedCoreHomeomorph c).trans f) ∘ CFMP7.Spec.point c t)
+                                            (⇑F ∘ CFMP7.Spec.point c t)
+@CFMPA.Descent.Marking.marked_rigidity : ∀ {X Y : Type} [inst : MetricSpace X] [inst_1 : MetricSpace Y]
+  [ConnectedSpace X] {T : Type} [inst_3 : Fintype T] [Nonempty T] (P : CFMP7.Realization.Pairing T),
+  CFMP7.Spec.Seven P →
+    ∀ (a : CFMP7.Kernel.FixedCore P ≃ₜ X),
+      CFMPA.Descent.Marking.Intrinsic X →
+        CFMPA.Descent.Marking.Intrinsic Y →
+          (∀ (x : X), CFMP7.Spec.LocalChart (⇑a '' CFMP7.Spec.boundary ⋯) x) →
+            ∀ {B : Set Y},
+              (∀ (y : Y), CFMP7.Spec.LocalChart B y) →
+                ∀ (f : X ≃ₜ Y),
+                  ∃ (E : X ≃ᵢ Y),
+                    ({ toFun := ⇑f, continuous_toFun := ⋯ }.HomotopicWith { toFun := ⇑E, continuous_toFun := ⋯ }
+                        fun (g : C(X, Y)) => Set.MapsTo (⇑g) (⇑a '' CFMP7.Spec.boundary ⋯) B) ∧
+                      ∀ (F : X ≃ᵢ Y),
+                        { toFun := ⇑f, continuous_toFun := ⋯ }.Homotopic { toFun := ⇑F, continuous_toFun := ⋯ } → F = E
+@CFMPA.Descent.Marking.unique_isometry : ∀ {X Y : Type} [inst : MetricSpace X] [inst_1 : MetricSpace Y] [CompactSpace X]
+  [ConnectedSpace X] {bd : Set X},
+  bd.Nonempty →
+    (∀ (x : X), CFMP7.Spec.LocalChart bd x) →
+      ∀ (F G : X ≃ᵢ Y), { toFun := ⇑F, continuous_toFun := ⋯ }.Homotopic { toFun := ⇑G, continuous_toFun := ⋯ } → F = G
+@CFMPA.Descent.Marking.turn_marking : ∀ {V : Type} [inst : Fintype V] [Nonempty V] (P : CFMP7.Realization.Pairing V),
+  CFMPA.Volume.FaceConnected P →
+    CFMPA.Review.NoReturn P →
+      CFMP7.Spec.Seven P →
+        ∃ (L : CFMP7.Spec.Edge P → ℝ),
+          CFMPA.Geometry P L ∧
+            (∀ (K : CFMP7.Spec.Edge P → ℝ), CFMPA.Equations P K → K = L) ∧
+              ∃ (s : CFMP7.Spec.Closed P (Real.cosh ∘ L)),
+                have c := ⋯;
+                ∃ (d : MetricSpace (CFMP7.Realization.Glued c)),
+                  CFMP7.Spec.metricTopology d = inferInstance ∧
+                    CFMP7.Spec.LocalPieces c d ∧
+                      (CompleteSpace (CFMP7.Realization.Glued c) ∧
+                          CFMP7.Spec.FiniteVolume (CFMP7.Realization.Glued c) ∧
+                            (∀ (x : CFMP7.Realization.Glued c), CFMP7.Spec.LocalChart (CFMP7.Spec.boundary c) x) ∧
+                              CFMPA.Descent.Marking.Intrinsic (CFMP7.Realization.Glued c)) ∧
+                        Nonempty (CFMPA.Descent.Marking.MetricTarget P) ∧
+                          ∀ (M : CFMPA.Descent.Marking.MetricTarget P), CFMPA.Descent.Marking.Straightened c d M
+CFMPA.volume_variance : ∃ (M : ℝ) (C : ℝ),
+  0 < M ∧
+    0 < C ∧
+      ∀ {U : Type} [inst : Fintype U] (S : CFMP7.Realization.Pairing U) [inst_1 : Fintype (CFMP7.Spec.Edge S)],
+        (∀ (e : CFMP7.Spec.Edge S), M ≤ ↑(CFMP7.Spec.degree S e)) →
+          ∀ (L : CFMP7.Spec.Edge S → ℝ),
+            CFMPA.Geometry S L →
+              |CFMPA.physical S L - CFMPA.average S - (∑ t : U, CFMPA.Volume.D (CFMPA.Volume.square S t)) / 64| ≤
+                C * ∑ t : U, ‖CFMPA.Volume.square S t‖ * CFMPA.Volume.D (CFMPA.Volume.square S t)
+@CFMPA.variance_connected : ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T)
+  [inst_1 : Fintype (CFMP7.Spec.Edge P)] [PreconnectedSpace (CFMP7.Kernel.FixedCore P)],
+  CFMP7.Spec.Seven P →
+    ∀ {L : CFMP7.Spec.Edge P → ℝ},
+      CFMPA.Geometry P L →
+        CFMPA.average P ≤ CFMPA.physical P L ∧
+          (CFMPA.physical P L = CFMPA.average P ↔
+            ∀ (e k : CFMP7.Spec.Edge P), CFMP7.Spec.degree P e = CFMP7.Spec.degree P k)
+CFMPA.all_orders : ∃ (M : ℝ) (C : ℝ),
+  0 < M ∧
+    0 < C ∧
+      ∀ {U : Type} [inst : Fintype U] (P : CFMP7.Realization.Pairing U) [inst_1 : Fintype (CFMP7.Spec.Edge P)],
+        (∀ (e : CFMP7.Spec.Edge P), M ≤ ↑(CFMP7.Spec.degree P e)) →
+          ∀ (L : CFMP7.Spec.Edge P → ℝ),
+            CFMPA.Geometry P L → CFMPA.Volume.Series.Expansion P L CFMPA.Oct.v8 (CFMPA.physical P L) C
+@CFMPA.Volume.Series.Expansion.volume_eq : ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T)
+  [inst_1 : Fintype (CFMP7.Spec.Edge P)] {L : CFMP7.Spec.Edge P → ℝ} {v V C : ℝ},
+  CFMPA.Volume.Series.Expansion P L v V C →
+    V = ↑(Fintype.card T) * v - 1 / 4 * ∑' (k : ℕ), CFMPA.Volume.Series.summand P k
+@CFMPA.Volume.Series.Expansion.length_abs : ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T)
+  [inst_1 : Fintype (CFMP7.Spec.Edge P)] {L : CFMP7.Spec.Edge P → ℝ} {v V C : ℝ},
+  CFMPA.Volume.Series.Expansion P L v V C →
+    ∀ (e : CFMP7.Spec.Edge P), Summable fun (k : ℕ) => |CFMPA.Volume.Series.coeff P k e|
+@CFMPA.Volume.Series.Expansion.volume_abs : ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T)
+  [inst_1 : Fintype (CFMP7.Spec.Edge P)] {L : CFMP7.Spec.Edge P → ℝ} {v V C : ℝ},
+  CFMPA.Volume.Series.Expansion P L v V C → Summable fun (k : ℕ) => |CFMPA.Volume.Series.summand P k|
+@CFMPA.Volume.Series.w_lp : ∀ {k : ℕ} {T : Type} [inst : Fintype T] {P : CFMP7.Realization.Pairing T}
+  [inst_1 : Fintype (CFMP7.Spec.Edge P)] {ψ : Fin 6 → FormalMultilinearSeries ℝ CFMPA.Volume.Six ℝ} {D : ℝ},
+  0 < D →
+    (∀ (i : Fin 6) (j : ℕ), ‖ψ i j‖ ≤ D ^ j) →
+      ∀ {Y : CFMP7.Spec.Edge P → ℝ},
+        (∀ (e : CFMP7.Spec.Edge P), 0 ≤ Y e) →
+          ∀ {p : ℝ},
+            0 < k →
+              ↑k ≤ p →
+                CFMPA.Volume.Series.weighted (CFMPA.Volume.Series.mass P) (p / ↑k) (CFMPA.Volume.Series.w P ψ Y k) ≤
+                  CFMPA.Volume.Series.b (96 * D) k * CFMPA.Volume.Series.weighted (CFMPA.Volume.Series.mass P) p Y ^ k
+CFMPA.Volume.Series.Disc.closed_disc : ∃ (M : ℝ),
+  0 < M ∧
+    ∀ {U : Type} [inst : Fintype U] (R : CFMP7.Realization.Pairing U) [inst_1 : Fintype (CFMP7.Spec.Edge R)],
+      (∀ (e : CFMP7.Spec.Edge R), M ≤ ↑(CFMP7.Spec.degree R e)) →
+        CFMPA.Volume.Series.Disc.DiscSolution R (CFMPA.Volume.Series.input R)
+CFMPA.Volume.Series.Disc.real_disc : ∃ (M : ℝ),
+  0 < M ∧
+    ∀ {U : Type} [inst : Fintype U] (R : CFMP7.Realization.Pairing U) [inst_1 : Fintype (CFMP7.Spec.Edge R)],
+      (∀ (e : CFMP7.Spec.Edge R), M ≤ ↑(CFMP7.Spec.degree R e)) →
+        CFMPA.Volume.Series.Disc.DiscSolution R (CFMPA.Volume.Series.input R) ∧
+          ∀ (v : CFMPA.Volume.Six), ‖v‖ ≤ 4 * ‖CFMPA.Volume.Series.input R‖ → 0 < CFMPA.Hessian.D v
+@CFMPA.sandwich : ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T)
+  [inst_1 : Fintype (CFMP7.Spec.Edge P)] [Nonempty T],
+  CFMP7.Spec.Seven P →
+    ∀ {L : CFMP7.Spec.Edge P → ℝ},
+      CFMPA.Geometry P L →
+        ∀ {e : CFMP7.Spec.Edge P},
+          (∀ (k : CFMP7.Spec.Edge P), CFMP7.Spec.degree P e ≤ CFMP7.Spec.degree P k) →
+            have V := CFMPA.physical P L;
+            have A := ↑(Fintype.card T) * CFMPA.R (CFMPA.Local.ell P e);
+            have B := ↑(Fintype.card T) * CFMPA.R (CFMPA.Volume.meanAngle P);
+            have C := ∀ (j k : CFMP7.Spec.Edge P), CFMP7.Spec.degree P j = CFMP7.Spec.degree P k;
+            (A ≤ V ∧ V ≤ B) ∧ (V = A ↔ C) ∧ (V = B ↔ C)
+@CFMPA.Volume.geometric_upper : ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T)
+  [inst_1 : Fintype (CFMP7.Spec.Edge P)] [Nonempty T] {L : CFMP7.Spec.Edge P → ℝ},
+  CFMPA.Geometry P L →
+    have m := fun (t : T) => CFMPA.Volume.blockMean (CFMPA.Global.pull P L t);
+    6 * ∑ t : T, m t = 2 * Real.pi * ↑(Fintype.card (CFMP7.Spec.Edge P)) ∧
+      CFMPA.physical P L ≤ ∑ t : T, CFMPA.R (m t) ∧
+        ∑ t : T, CFMPA.R (m t) ≤ ↑(Fintype.card T) * CFMPA.R (CFMPA.Volume.meanAngle P)
+@CFMPA.Complexity.competitor_bound : ∀ {T : Type} [inst : Fintype T] [Nonempty T] (P : CFMP7.Realization.Pairing T),
+  CFMPA.Volume.FaceConnected P →
+    CFMPA.Review.NoReturn P →
+      CFMP7.Spec.Seven P →
+        ∀ {L : CFMP7.Spec.Edge P → ℝ},
+          CFMPA.Geometry P L →
+            ∀ {U : Type} [inst_2 : Fintype U] (Q : CFMP7.Realization.Pairing U),
+              CFMPA.Complexity.Same P Q → CFMPA.physical P L ≤ ↑(Fintype.card U) * CFMPA.Oct.v8
+@CFMPA.Complexity.regular_criterion : ∀ {T : Type} [inst : Fintype T] [Nonempty T] (P : CFMP7.Realization.Pairing T),
+  CFMPA.Volume.FaceConnected P →
+    CFMPA.Review.NoReturn P →
+      CFMP7.Spec.Seven P →
+        ∀ {L : CFMP7.Spec.Edge P → ℝ},
+          CFMPA.Geometry P L →
+            ∀ [Fintype (CFMP7.Spec.Edge P)] {e : CFMP7.Spec.Edge P},
+              (∀ (k : CFMP7.Spec.Edge P), CFMP7.Spec.degree P e ≤ CFMP7.Spec.degree P k) →
+                ↑(Fintype.card T) * (CFMPA.Oct.v8 - CFMPA.R (CFMPA.Local.ell P e)) < CFMPA.Oct.v8 →
+                  CFMPA.Complexity.complexity P = Fintype.card T
+@CFMPA.Complexity.eventual_minimal : ∀ {U : ℕ → Type} [inst : (i : ℕ) → Fintype (U i)] [∀ (i : ℕ), Nonempty (U i)]
+  (Q : (i : ℕ) → CFMP7.Realization.Pairing (U i)) [inst_2 : (i : ℕ) → Fintype (CFMP7.Spec.Edge (Q i))],
+  (∀ (i : ℕ), CFMPA.Volume.FaceConnected (Q i)) →
+    (∀ (i : ℕ), CFMPA.Review.NoReturn (Q i)) →
+      ∀ (m : ℕ → ℝ),
+        (∀ (i : ℕ) (e : CFMP7.Spec.Edge (Q i)), m i ≤ ↑(CFMP7.Spec.degree (Q i) e)) →
+          Filter.Tendsto m Filter.atTop Filter.atTop →
+            Filter.limsup (fun (i : ℕ) => ENNReal.ofReal (CFMPA.Complexity.mass (Q i))) Filter.atTop <
+                ENNReal.ofReal (CFMPA.Oct.v8 / Real.pi ^ 2) →
+              ∀ᶠ (i : ℕ) in Filter.atTop, CFMPA.Complexity.complexity (Q i) = Fintype.card (U i)
+@CFMPA.quantitative_volume : ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T)
+  [inst_1 : Fintype (CFMP7.Spec.Edge P)],
+  CFMPA.Volume.FaceConnected P →
+    CFMP7.Spec.Seven P →
+      ∀ {L : CFMP7.Spec.Edge P → ℝ},
+        CFMPA.Geometry P L →
+          have gap :=
+            CFMPA.physical P L -
+              (∑ e : CFMP7.Spec.Edge P, ↑(CFMP7.Spec.degree P e) * CFMPA.R (CFMPA.Local.ell P e)) / 6;
+          (∑ t : T, CFMPA.Volume.D (CFMPA.Volume.square P t)) / 300 ≤ gap ∧
+            (gap = (∑ t : T, CFMPA.Volume.D (CFMPA.Volume.square P t)) / 300 ↔
+              ∀ (e k : CFMP7.Spec.Edge P), CFMP7.Spec.degree P e = CFMP7.Spec.degree P k)
+@CFMPA.Volume.positive300 : ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T)
+  [inst_1 : Fintype (CFMP7.Spec.Edge P)] (v : ℝ) {H : CFMPA.Volume.I → CFMPA.Volume.I → CFMPA.Volume.Six → ℝ},
+  (∀ b < 2, ∀ (i : CFMPA.Volume.I), CFMPA.Volume.DAlong CFMPA.Volume.baseZ b (CFMPA.Volume.G i) (H i)) →
+    (∀ b < 2, CFMPA.Volume.GramMixedAt b H) →
+      CFMPA.Volume.FaceConnected P →
+        CFMP7.Spec.Seven P →
+          ∀ {L : CFMP7.Spec.Edge P → ℝ},
+            (∀ (e : CFMP7.Spec.Edge P), 0 < L e) →
+              (∀ (e : CFMP7.Spec.Edge P),
+                  ∑ s ∈ CFMP7.Spec.slots P e, CFMP7.Spec.dihedral P (Real.cosh ∘ L) s = 2 * Real.pi) →
+                have V := CFMPA.Global.energy P (CFMPA.Global.cov (2 * v)) L / 2;
+                (∑ t : T, CFMPA.Volume.D (CFMPA.Volume.square P t)) / 300 ≤
+                    V - CFMPA.Volume.avgReg P (CFMPA.Volume.F v) ∧
+                  (V - CFMPA.Volume.avgReg P (CFMPA.Volume.F v) =
+                      (∑ t : T, CFMPA.Volume.D (CFMPA.Volume.square P t)) / 300 ↔
+                    ∀ (e k : CFMP7.Spec.Edge P), CFMP7.Spec.degree P e = CFMP7.Spec.degree P k)
+@CFMPA.Volume.qua_integral : ∀ {β : CFMPA.Volume.Six},
+  CFMPA.Volume.Pos7 β →
+    have x := CFMPA.Volume.z ∘ β;
+    ∃ (a : ℝ) (b : ℝ),
+      x ∈ CFMPA.Volume.Box a b ∧
+        (∃ (i : Fin 6), a = x i) ∧
+          (∃ (j : Fin 6), b = x j) ∧
+            2 * (CFMPA.angleVolume β - (∑ i : Fin 6, CFMPA.R (β i)) / 6) =
+                ∫ (t : ℝ) in a..b, CFMPA.Volume.upperSum x t ∧
+              ∫ (t : ℝ) in a..b, CFMPA.Volume.upperSum x t =
+                ∫ (t : ℝ) in a..b, ∫ (s : ℝ) in a..t, CFMPA.Volume.mixedSum x s t
+@CFMPA.Volume.mixed_adjacent : ∀ {a b u v p q : ℝ},
+  28 / 45 ≤ a →
+    a ≤ b →
+      a ≤ u →
+        a ≤ v →
+          a ≤ p →
+            a ≤ q →
+              b ≤ 1 →
+                u ≤ 1 →
+                  v ≤ 1 →
+                    p ≤ 1 →
+                      q ≤ 1 → 21 / 100 ≤ √(a * b) / √(CFMPA.Volume.detC a b u v p q) * CFMPA.Volume.cof a b u v p q
+@CFMPA.Volume.mixed_opposite : ∀ {a b y u v p : ℝ},
+  28 / 45 ≤ a →
+    a ≤ b →
+      a ≤ y →
+        a ≤ u → a ≤ v → a ≤ p → b ≤ 1 → y ≤ 1 → u ≤ 1 → -(44 / 125) ≤ -(√(a * b) / √(CFMPA.Volume.detC a y u v p b))
+@CFMPA.Complexity.variance_criterion : ∀ {T : Type} [inst : Fintype T] [Nonempty T] (P : CFMP7.Realization.Pairing T),
+  CFMPA.Volume.FaceConnected P →
+    CFMPA.Review.NoReturn P →
+      CFMP7.Spec.Seven P →
+        ∀ {L : CFMP7.Spec.Edge P → ℝ},
+          CFMPA.Geometry P L →
+            ∀ [inst_2 : Fintype (CFMP7.Spec.Edge P)],
+              (∑ e : CFMP7.Spec.Edge P, ↑(CFMP7.Spec.degree P e) * (CFMPA.Oct.v8 - CFMPA.R (CFMPA.Local.ell P e))) / 6 -
+                    (∑ t : T, CFMPA.Volume.D (CFMPA.Volume.square P t)) / 300 <
+                  CFMPA.Oct.v8 →
+                CFMPA.Complexity.complexity P = Fintype.card T
+@CFMPA.Review.Verified.connected_volume : ∀ {T : Type} [inst : Fintype T] [Nonempty T] (P : CFMP7.Realization.Pairing T)
+  [inst_2 : Fintype (CFMP7.Spec.Edge P)],
+  ConnectedSpace (CFMP7.Kernel.FixedCore P) →
+    (∀ (x : CFMP7.Realization.Glued ⋯), CFMPA.Sharp.LocalHalfSpace (CFMP7.Spec.boundary ⋯) x) →
+      (∀ (e : CFMP7.Spec.Edge P), 7 ≤ (CFMP7.Spec.slots P e).card) →
+        ∀ {L : CFMP7.Spec.Edge P → ℝ},
+          CFMPA.Review.Measured P L →
+            have gap :=
+              CFMPA.physical P L -
+                (∑ e : CFMP7.Spec.Edge P, ↑(CFMP7.Spec.degree P e) * CFMPA.R (CFMPA.Local.ell P e)) / 6;
+            have V := ∑ t : T, CFMPA.Volume.D fun (i : Fin 6) => CFMPA.Local.ell P (CFMP7.Spec.read P (t, i)) ^ 2;
+            V / 300 ≤ gap ∧
+              (gap = V / 300 ↔ ∀ (e k : CFMP7.Spec.Edge P), CFMP7.Spec.degree P e = CFMP7.Spec.degree P k) ∧
+                (∀ {U : Type} [inst_3 : Fintype U] (Q : CFMP7.Realization.Pairing U)
+                    (f : CFMP7.Kernel.FixedCore Q ≃ₜ CFMP7.Kernel.FixedCore P),
+                    (∀ (z : CFMP7.Kernel.FixedCore Q), f z ∈ CFMP7.Spec.boundary ⋯ ↔ z ∈ CFMP7.Spec.boundary ⋯) →
+                      CFMPA.physical P L ≤ ↑(Fintype.card U) * CFMPA.Oct.v8) ∧
+                  ((∑ e : CFMP7.Spec.Edge P,
+                            ↑(CFMP7.Spec.degree P e) * (CFMPA.Oct.v8 - CFMPA.R (CFMPA.Local.ell P e))) /
+                          6 -
+                        V / 300 <
+                      CFMPA.Oct.v8 →
+                    CFMPA.Complexity.complexity P = Fintype.card T)
+CFMPA.disagreement_limit : ∃ (M : ℝ) (C : ℝ),
+  0 < M ∧
+    0 < C ∧
+      ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T) [Fintype (CFMP7.Spec.Edge P)] (m : ℝ),
+        M ≤ m →
+          (∀ (e : CFMP7.Spec.Edge P), m ≤ ↑(CFMP7.Spec.degree P e)) →
+            CFMP7.Spec.Seven P →
+              ∀ (L : CFMP7.Spec.Edge P → ℝ),
+                CFMPA.Geometry P L → |CFMPA.excess P L - CFMPA.Volume.S P / 4| ≤ C / m ^ 2 * CFMPA.Volume.S P
+CFMPA.disagreement_full : ∃ (c : ℝ) (C : ℝ),
+  0 < c ∧
+    c < C ∧
+      ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T) [Fintype (CFMP7.Spec.Edge P)],
+        CFMPA.Review.NoReturn P →
+          CFMP7.Spec.Seven P →
+            ∀ (L : CFMP7.Spec.Edge P → ℝ),
+              CFMPA.Geometry P L → c * CFMPA.Volume.S P ≤ CFMPA.excess P L ∧ CFMPA.excess P L ≤ C * CFMPA.Volume.S P
+@CFMPA.loss_eq : ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T)
+  [inst_1 : Fintype (CFMP7.Spec.Edge P)],
+  CFMP7.Spec.Seven P →
+    ∀ {L : CFMP7.Spec.Edge P → ℝ},
+      CFMPA.Geometry P L →
+        CFMPA.Volume.loss P CFMPA.Oct.v8 L = CFMPA.physical P L - ∑ t : T, CFMPA.angleVolume (CFMPA.Volume.beta P t)
+CFMPA.Hessian.Closed.quadratic : ∃ (c : ℝ) (C : ℝ),
+  0 < c ∧
+    0 < C ∧
+      ∀ β ∈ CFMPA.Hessian.Closed.box,
+        (∀ (i : Fin 6), CFMPA.Hessian.Closed.length β i ∈ Set.Icc 0 10) ∧
+          ∀ (y : CFMPA.Volume.Six),
+            (∀ (i : Fin 6), y i ∈ Set.Icc 0 10) →
+              ∀ (v : ℝ),
+                have x := CFMPA.Hessian.Closed.length β;
+                have F :=
+                  CFMPA.Volume.obj (CFMPA.Global.cov (2 * v)) β y - CFMPA.Volume.obj (CFMPA.Global.cov (2 * v)) β x;
+                c * CFMPA.Volume.sq (y - x) ≤ F ∧ F ≤ C * CFMPA.Volume.sq (y - x)
+@CFMPA.Hessian.Closed.integral : ∀ {β : CFMPA.Volume.Six},
+  β ∈ CFMPA.Hessian.Closed.box →
+    ∃ (δ : ℝ),
+      0 < δ ∧
+        ∀ y ∈ CFMPA.Global.orthant,
+          ‖y - CFMPA.Hessian.Closed.length β‖ < δ →
+            ∀ (v : ℝ),
+              have x := CFMPA.Hessian.Closed.length β;
+              have h := y - x;
+              CFMPA.Volume.obj (CFMPA.Global.cov (2 * v)) β y - CFMPA.Volume.obj (CFMPA.Global.cov (2 * v)) β x =
+                (∫ (t : ℝ) in 0..1,
+                    (1 - t) * ∑ i : Fin 6, h i * (fderiv ℝ CFMPA.Hessian.Closed.signed (x + t • h)) h i) /
+                  2
+@CFMPA.Family.Two.ex_main : ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T)
+  [Fintype (CFMP7.Spec.Edge P)] {U : Type} [inst_2 : Fintype U] {Q : CFMP7.Realization.Pairing U}
+  [Fintype (CFMP7.Spec.Edge Q)] (f : CFMP7.Spec.Edge P ≃ Bool) (g : CFMP7.Spec.Edge Q ≃ Bool),
+  CFMPA.Family.Two.atMostTwo f →
+    CFMPA.Family.Two.atMostTwo g →
+      CFMPA.Family.Two.ordered f →
+        CFMPA.Family.Two.ordered g →
+          CFMPA.Family.Two.N f = CFMPA.Family.Two.N g →
+            CFMPA.Family.Two.q f < CFMPA.Family.Two.q g →
+              ∀ {L : CFMP7.Spec.Edge P → ℝ} {M : CFMP7.Spec.Edge Q → ℝ},
+                CFMPA.Geometry P L → CFMPA.Geometry Q M → CFMPA.physical P L < CFMPA.physical Q M
+@CFMPA.Family.Two.increasing : ∀ {T : Type} {P : CFMP7.Realization.Pairing T} (f : CFMP7.Spec.Edge P ≃ Bool)
+  [inst : Fintype T] [inst_1 : Fintype (CFMP7.Spec.Edge P)] {U : Type} {R : CFMP7.Realization.Pairing U}
+  (g : CFMP7.Spec.Edge R ≃ Bool) [inst_2 : Fintype U] [inst_3 : Fintype (CFMP7.Spec.Edge R)],
+  CFMPA.Family.Two.atMostTwo f →
+    CFMPA.Family.Two.atMostTwo g →
+      CFMPA.Family.Two.ordered f →
+        CFMPA.Family.Two.ordered g →
+          CFMPA.Family.Two.N f = CFMPA.Family.Two.N g →
+            CFMPA.Family.Two.q f < CFMPA.Family.Two.q g →
+              ∀ (b : ℝ) {L : CFMP7.Spec.Edge P → ℝ} {M : CFMP7.Spec.Edge R → ℝ},
+                CFMPA.Equations P L →
+                  CFMPA.Equations R M →
+                    CFMPA.Global.energy P (CFMPA.Global.cov b) L / 2 < CFMPA.Global.energy R (CFMPA.Global.cov b) M / 2
+@CFMPA.Kojima.prop_canonical : ∀ {T : Type} [inst : Fintype T] [Nonempty T] {P : CFMP7.Realization.Pairing T}
+  {L : CFMP7.Spec.Edge P → ℝ},
+  PreconnectedSpace (CFMP7.Kernel.FixedCore P) →
+    ∀ (h : CFMPA.Geometry P L), CFMPA.Kojima.TiltCriterion P L → CFMPA.Kojima.ActualCanonical ⋯
+@CFMPA.Kojima.geometric_metric : ∀ {T : Type} [inst : Fintype T] [Nonempty T] {P : CFMP7.Realization.Pairing T}
+  {L : CFMP7.Spec.Edge P → ℝ},
+  PreconnectedSpace (CFMP7.Kernel.FixedCore P) →
+    ∀ (h : CFMPA.Geometry P L),
+      CFMPA.Kojima.TiltCriterion P L →
+        have c := ⋯;
+        ∀ (d : MetricSpace (CFMP7.Realization.Glued c)),
+          CFMP7.Spec.metricTopology d = inferInstance →
+            CFMP7.Spec.LocalPieces c d →
+              (∀ (y : CFMP7.Realization.Glued c), CFMP7.Spec.LocalChart (CFMP7.Spec.boundary c) y) →
+                ∃ (W : Type) (n : W → CFMP7.Spec.V4) (p :
+                  ↑(CFMP7.Descent.Rigidity.wallRegion n) → CFMP7.Realization.Glued c) (g :
+                  CFMPA.Kojima.Chamber c d n p), CFMPA.Kojima.Decomposes n ⋯ g.tile
+@CFMPA.Kojima.geometric_iff : ∀ {T U : Type} [inst : Fintype T] [Nonempty T] [inst_2 : Fintype U] [Nonempty U]
+  {P : CFMP7.Realization.Pairing T} {Q : CFMP7.Realization.Pairing U} {L : CFMP7.Spec.Edge P → ℝ}
+  {M : CFMP7.Spec.Edge Q → ℝ},
+  PreconnectedSpace (CFMP7.Kernel.FixedCore P) →
+    PreconnectedSpace (CFMP7.Kernel.FixedCore Q) →
+      CFMPA.Geometry P L →
+        CFMPA.Geometry Q M →
+          CFMPA.Kojima.TiltCriterion P L →
+            CFMPA.Kojima.TiltCriterion Q M →
+              (Nonempty (CFMP7.Kernel.FixedCore P ≃ₜ CFMP7.Kernel.FixedCore Q) ↔ Nonempty (CFMPA.Kojima.PairingIso P Q))
+@CFMPA.Kojima.cone_overlap : ∀ {I : Type} {n : I → CFMP7.Spec.V4} (hn : CFMP7.Descent.Rigidity.WallNormals n)
+  (a b : CFMP7.Descent.Rigidity.Tile n),
+  CFMP7.Realization.Ordinary a.A →
+    CFMP7.Realization.Ordinary b.A →
+      ∀ (v w : CFMP7.Realization.Vec),
+        (∀ (i : CFMP7.Realization.Idx), 0 < v i) →
+          (∀ (i : CFMP7.Realization.Idx), 0 < w i) →
+            a.F v = b.F w →
+              ∃ (x : CFMP7.Realization.Piece a.A) (y : CFMP7.Realization.Piece b.A),
+                (∀ (i : CFMP7.Realization.Idx), 0 < ↑x i) ∧
+                  (∀ (i : CFMP7.Realization.Idx), 0 < ↑y i) ∧ a.point hn x = b.point hn y
+@CFMPA.Development.developed : ∀ {Y : Type} [inst : MetricSpace Y] [CompactSpace Y] {bd : Set Y} [ConnectedSpace Y],
+  bd.Nonempty →
+    (∀ (y : Y), CFMP7.Spec.LocalChart bd y) →
+      ∃ (W : Type) (n : W → CFMP7.Spec.V4) (p : ↑(CFMP7.Descent.Rigidity.wallRegion n) → Y),
+        CFMP7.Descent.Rigidity.WallNormals n ∧
+          IsCoveringMap p ∧
+            Function.Surjective p ∧
+              (∀ (x : ↑(CFMP7.Descent.Rigidity.wallRegion n)),
+                  ∃ U ∈ nhds x, ∀ y ∈ U, ∀ z ∈ U, Real.cosh (Dist.dist (p y) (p z)) = -CFMP7.Spec.lorentz ↑↑y ↑↑z) ∧
+                ∀ (x : ↑(CFMP7.Descent.Rigidity.wallRegion n)),
+                  p x ∈ bd ↔ ∃ (w : W), ↑x ∈ CFMP7.Descent.Rigidity.plane (n w)
+@CFMPA.Nine.nine : ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T),
+  CFMPA.Review.NoReturn P →
+    (∀ (e : CFMP7.Spec.Edge P), 9 ≤ CFMP7.Spec.degree P e) →
+      ∀ {L : CFMP7.Spec.Edge P → ℝ}, CFMPA.Geometry P L → ∀ (e : CFMP7.Spec.Edge P), Real.cosh (L e) < 2
+@CFMPA.Kojima.nine : ∀ {T : Type} (P : CFMP7.Realization.Pairing T) {L : CFMP7.Spec.Edge P → ℝ} [inst : Fintype T]
+  [Nonempty T],
+  CFMP7.Spec.Orientable P →
+    CFMPA.Review.NoReturn P →
+      (∀ (e : CFMP7.Spec.Edge P), 9 ≤ CFMP7.Spec.degree P e) → CFMPA.Geometry P L → CFMPA.Kojima.Canonical P L
+@CFMPA.Kojima.two : ∀ {T : Type} (P : CFMP7.Realization.Pairing T) {L : CFMP7.Spec.Edge P → ℝ} [inst : Fintype T]
+  [Nonempty T],
+  CFMP7.Spec.Orientable P →
+    ∀ (f : CFMP7.Spec.Edge P ≃ Bool),
+      CFMPA.Two.Sparse P f →
+        7 ≤ CFMP7.Spec.degree P (f.symm Bool.true) →
+          CFMP7.Spec.degree P (f.symm Bool.true) < CFMP7.Spec.degree P (f.symm Bool.false) →
+            CFMPA.Geometry P L → CFMPA.Kojima.Canonical P L
+@CFMPA.Kojima.corollary : ∀ {T U : Type} [inst : Fintype T] [Nonempty T] [inst_2 : Fintype U] [Nonempty U]
+  {P : CFMP7.Realization.Pairing T} {Q : CFMP7.Realization.Pairing U},
+  CFMPA.Kojima.Criteria P →
+    CFMPA.Kojima.Criteria Q →
+      PreconnectedSpace (CFMP7.Kernel.FixedCore P) →
+        PreconnectedSpace (CFMP7.Kernel.FixedCore Q) →
+          (Nonempty (CFMP7.Kernel.FixedCore P ≃ₜ CFMP7.Kernel.FixedCore Q) ↔ Nonempty (CFMPA.Kojima.PairingIso P Q))
+@CFMPA.main : ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T) [Nonempty T],
+  CFMPA.Review.NoReturn P →
+    CFMP7.Spec.Seven P →
+      ∃ (L : CFMP7.Spec.Edge P → ℝ), CFMPA.Geometry P L ∧ ∀ (K : CFMP7.Spec.Edge P → ℝ), CFMPA.Equations P K → K = L
+@CFMPA.rigidity : ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T) {L K : CFMP7.Spec.Edge P → ℝ},
+  CFMPA.Geometry P L → CFMPA.Equations P K → K = L
+@CFMPA.unique_geometry : ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T) [Nonempty T],
+  CFMPA.Review.NoReturn P → CFMP7.Spec.Seven P → ∃! L : CFMP7.Spec.Edge P → ℝ, CFMPA.Geometry P L
+@CFMPA.obstruction : ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T)
+  [inst_1 : Fintype (CFMP7.Spec.Edge P)] (b : ℝ) {L : CFMP7.Spec.Edge P → ℝ},
+  CFMPA.Geometry P L →
+    (∀ (K : CFMP7.Spec.Edge P → ℝ), CFMPA.Equations P K → K = L) ∧
+      IsMinOn (CFMPA.Global.energy P (CFMPA.Global.cov b))
+        {K : CFMP7.Spec.Edge P → ℝ | ∀ (e : CFMP7.Spec.Edge P), 0 ≤ K e} L
+@CFMPA.Change.difference_positive : ∀ {n : ℕ} [NeZero n],
+  2 ≤ n → ∀ {j : ℕ}, j < n → ∀ (b : ℝ), 0 < CFMPA.Change.value n (j + 1) b - CFMPA.Change.value n j b
+@CFMPA.Change.difference_decreases : ∀ {n : ℕ} [NeZero n],
+  2 ≤ n →
+    ∀ {j : ℕ},
+      j + 2 ≤ n →
+        ∀ (b : ℝ),
+          CFMPA.Change.value n (j + 2) b - CFMPA.Change.value n (j + 1) b <
+            CFMPA.Change.value n (j + 1) b - CFMPA.Change.value n j b
+CFMPA.Oct.regular_limit : Filter.Tendsto (fun (t : ℝ) => CFMPA.Density.blockVolume fun (x : Fin 6) => t)
+  (nhdsWithin 0 (Set.Ioi 0)) (nhds CFMPA.Oct.v8)
+CFMPA.Oct.v8_eq : CFMPA.Oct.v8 = ∫ (y : CFMPA.Density.Param) in CFMPA.Oct.oct, CFMPA.Oct.rho y
+CFMPA.Oct.v8_bound : 2.06 < CFMPA.Oct.v8
+@CFMPA.Tilt.strict_word : ∀ {n : ℕ} [inst : NeZero n] (w : CFMPA.Family.Word n),
+  2 ≤ n →
+    ∀ {K : CFMP7.Spec.Edge (CFMPA.Family.pairing w) → ℝ},
+      CFMPA.Geometry (CFMPA.Family.pairing w) K → CFMPA.Tilt.StrictTilts (CFMPA.Family.pairing w) K
+CFMPA.Change.difference_asymptotic : ∃ (M : ℝ) (K : ℝ),
+  0 < M ∧
+    0 < K ∧
+      ∀ {N : ℕ} [NeZero N],
+        2 ≤ N →
+          M ≤ ↑N →
+            ∀ j < N,
+              ∀ (b : ℝ),
+                |CFMPA.Change.value N (j + 1) b - CFMPA.Change.value N j b -
+                      2 * Real.pi ^ 4 / ↑N ^ 4 * (1 / 25 - 1 / 169) ^ 2| ≤
+                  K / ↑N ^ 6
+CFMPA.Volume.volume_normalized : ∃ (M : ℝ) (C : ℝ),
+  0 < M ∧
+    0 < C ∧
+      ∀ (v : ℝ) (V : CFMPA.Volume.Six → ℝ),
+        (∀ x ∈ CFMPA.Hessian.domain, HasFDerivAt V (CFMPA.Global.schlafli x) x) →
+          Filter.Tendsto (fun (t : ℝ) => V fun (x : Fin 6) => t) (nhdsWithin 0 (Set.Ioi 0)) (nhds v) →
+            ∀ {U : Type} [inst : Fintype U] (R : CFMP7.Realization.Pairing U) [inst_1 : Fintype (CFMP7.Spec.Edge R)],
+              (∀ (e : CFMP7.Spec.Edge R), M ≤ ↑(CFMP7.Spec.degree R e)) →
+                ∀ (L : CFMP7.Spec.Edge R → ℝ),
+                  CFMPA.Geometry R L →
+                    |∑ t : U, V (CFMPA.Global.pull R L t) -
+                          (↑(Fintype.card U) * v - Real.pi ^ 2 * ∑ e : CFMP7.Spec.Edge R, 1 / ↑(CFMP7.Spec.degree R e) +
+                            ∑ t : U, CFMPA.Volume.Q (CFMPA.Volume.beta R t))| ≤
+                      C * ∑ e : CFMP7.Spec.Edge R, 1 / ↑(CFMP7.Spec.degree R e) ^ 5
+@CFMPA.Volume.qua_normalized : ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T)
+  [inst_1 : Fintype (CFMP7.Spec.Edge P)] (v : ℝ) (V : CFMPA.Volume.Six → ℝ),
+  (∀ x ∈ CFMPA.Hessian.domain, HasFDerivAt V (CFMPA.Global.schlafli x) x) →
+    Filter.Tendsto (fun (t : ℝ) => V fun (x : Fin 6) => t) (nhdsWithin 0 (Set.Ioi 0)) (nhds v) →
+      CFMPA.Volume.FaceConnected P →
+        CFMP7.Spec.Seven P →
+          ∀ {L : CFMP7.Spec.Edge P → ℝ},
+            CFMPA.Geometry P L →
+              have gap :=
+                ∑ t : T, V (CFMPA.Global.pull P L t) -
+                  (∑ e : CFMP7.Spec.Edge P, ↑(CFMP7.Spec.degree P e) * CFMPA.Volume.regVol V (CFMPA.Local.ell P e)) / 6;
+              (∑ t : T, CFMPA.Volume.D (CFMPA.Volume.square P t)) / 300 ≤ gap ∧
+                (gap = (∑ t : T, CFMPA.Volume.D (CFMPA.Volume.square P t)) / 300 ↔
+                  ∀ (e k : CFMP7.Spec.Edge P), CFMP7.Spec.degree P e = CFMP7.Spec.degree P k)
+CFMPA.Density.Flux.variation_eq : ∀ (x : CFMP7.Cell.Six) (hx : x ∈ CFMPA.Hessian.domain) (v : CFMP7.Cell.Six),
+  have A := CFMPA.Density.shape x ⋯;
+  have D := CFMPA.Hessian.gramD x v;
+  (∑ w : CFMPA.Density.Flux.Wall,
+      CFMPA.Density.Flux.integral A (CFMPA.Density.Flux.normal A w) (CFMPA.Density.Flux.pivot w)
+        fun (p : CFMPA.Density.Param) =>
+        CFMPA.Density.density A p * CFMP7.Realization.form A (CFMPA.Density.Flux.u A D w) (CFMPA.Density.point p)) =
+    (CFMPA.Global.schlafli x) v
+@CFMPA.Review.Verified.measured_quant : ∀ {T : Type} [inst : Fintype T] [Nonempty T] (P : CFMP7.Realization.Pairing T),
+  (∀ (x : CFMP7.Kernel.FixedCore P),
+      ∃ (U : Set (CFMP7.Kernel.FixedCore P)) (r : ℝ) (_ : IsOpen U) (hx : x ∈ U) (_ : 0 < r) (e :
+        ↑U ≃ₜ ↑{v : Fin 3 → ℝ | v 0 ^ 2 + v 1 ^ 2 + v 2 ^ 2 < r ^ 2 ∧ (x ∈ CFMP7.Spec.boundary ⋯ → 0 ≤ v 2)}),
+        ↑(e ⟨x, hx⟩) = 0 ∧ ∀ (z : ↑U), ↑z ∈ CFMP7.Spec.boundary ⋯ ↔ x ∈ CFMP7.Spec.boundary ⋯ ∧ ↑(e z) 2 = 0) →
+    (∀ (e : CFMP7.Spec.Edge P), 7 ≤ {s : CFMP7.Spec.SlotAt T | CFMP7.Spec.read P s = e}.card) →
+      ∃ (L : CFMP7.Spec.Edge P → ℝ),
+        CFMPA.Review.Measured P L ∧
+          (∀ (K : CFMP7.Spec.Edge P → ℝ),
+              (∀ (e : CFMP7.Spec.Edge P), 0 < K e) →
+                (∀ (e : CFMP7.Spec.Edge P),
+                    ∑ s : CFMP7.Spec.SlotAt T with CFMP7.Spec.read P s = e, CFMP7.Spec.dihedral P (Real.cosh ∘ K) s =
+                      2 * Real.pi) →
+                  K = L) ∧
+            (∀ (s : CFMP7.Spec.SlotAt T), CFMP7.Spec.dihedral P (Real.cosh ∘ L) s < 21331 / 6800) ∧
+              (∀ (e : CFMP7.Spec.Edge P),
+                  2.98 < ↑(CFMP7.Spec.degree P e) * L e ∧ ↑(CFMP7.Spec.degree P e) * L e < 25.21) ∧
+                ∃ (h : CFMP7.Spec.Closed P (Real.cosh ∘ L)),
+                  have c := ⋯;
+                  (CFMPA.Review.Volume.markedMeasure c) Set.univ = ENNReal.ofReal (CFMPA.physical P L) ∧
+                    (CFMPA.Review.Volume.markedMeasure c) (CFMPA.Review.Volume.skeleton c) = 0
+CFMPA.Review.Verified.volume_asymptotic : ∃ (M : ℝ) (C : ℝ),
+  0 < M ∧
+    0 < C ∧
+      ∀ {U : Type} [inst : Fintype U] (S : CFMP7.Realization.Pairing U) [inst_1 : Fintype (CFMP7.Spec.Edge S)],
+        (∀ (e : CFMP7.Spec.Edge S), M ≤ ↑(CFMP7.Spec.degree S e)) →
+          ∀ (L : CFMP7.Spec.Edge S → ℝ),
+            CFMPA.Review.Measured S L →
+              |CFMPA.physical S L -
+                    ((↑(Fintype.card U) * ∫ (y : CFMPA.Density.Param) in CFMPA.Oct.oct, CFMPA.Oct.rho y) -
+                        Real.pi ^ 2 * ∑ e : CFMP7.Spec.Edge S, 1 / ↑(CFMP7.Spec.degree S e) +
+                      ∑ t : U,
+                        CFMPA.Volume.Q fun (i : Fin 6) =>
+                          2 * Real.pi / ↑(CFMP7.Spec.degree S (CFMP7.Spec.read S (t, i))))| ≤
+                C * ∑ e : CFMP7.Spec.Edge S, 1 / ↑(CFMP7.Spec.degree S e) ^ 5
+CFMPA.Oct.v8_lobachevsky : CFMPA.Oct.v8 = 8 * CFMPA.Oct.lobachevsky (Real.pi / 4)
+@CFMPA.Family.Weak.full_model : ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T) [Nonempty T],
+  CFMPA.Volume.FaceConnected P →
+    CFMPA.Review.NoReturn P →
+      CFMP7.Spec.Seven P →
+        ∀ {L : CFMP7.Spec.Edge P → ℝ},
+          CFMPA.Geometry P L →
+            ∀ (hp : ∀ (e : CFMP7.Spec.Edge P), 1 < (Real.cosh ∘ L) e) (d : MetricSpace (CFMP7.Realization.Glued ⋯)),
+              CFMP7.Spec.LocalPieces ⋯ d → Nonempty (CFMPA.Family.Weak.Model ⋯ d)
+@CFMPA.Sharp.signed_surface_homeo : ∀ {S G : Type} [inst : Fintype S] {D I Z : Type} [inst_1 : Fintype G]
+  [inst_2 : TopologicalSpace Z] [PreconnectedSpace Z] [T2Space Z] [inst_5 : TopologicalSpace D] [CompactSpace D]
+  [Nonempty D] {F V Y X : Type} [inst_8 : Fintype F] [inst_9 : Fintype V] [inst_10 : Fintype Y]
+  [inst_11 : TopologicalSpace X] [CompactSpace X] (v : CFMPA.Sharp.Dart F → V) (next : Equiv.Perm (CFMPA.Sharp.Dart F)),
+  (∀ (j : CFMPA.Sharp.Dart F), v (next j) = v j) →
+    ∀ (r : CFMPA.Sharp.Dart F → Real.Angle) (q : S → F) (p : S → G) (η : F → ℤ) (θ : CFMPA.Sharp.Dart F → ℝ),
+      (∀ (f : F), η f = 1 ∨ η f = -1) →
+        (∀ (j : CFMPA.Sharp.Dart F), ↑(↑(η j.1) * θ j) = r (next j) - r j) →
+          ∀ (u : CFMPA.Sharp.Dart G → Y) (φ : CFMPA.Sharp.Dart G → ℝ) (χ : ℤ),
+            2 * χ = 2 * ↑(Fintype.card V) - ↑(Fintype.card F) →
+              2 * χ = 2 * ↑(Fintype.card Y) - ↑(Fintype.card G) →
+                (∀ (y : Y), CFMPA.Sharp.atVertex u φ y = 2 * Real.pi) →
+                  (∀ (f : F),
+                      CFMPA.Sharp.Cuts (fun (s : S) => ∑ j : Fin 3, φ (p s, j)) (CFMPA.Sharp.byFace q f)
+                        (∑ i : Fin 3, θ (f, i))) →
+                    ∀ (m : Equiv.Perm (CFMPA.Sharp.Dart S)) (n : Equiv.Perm (CFMPA.Sharp.Dart G)),
+                      (∀ (j : CFMPA.Sharp.Dart S), m j ≠ j) →
+                        Function.Involutive ⇑n →
+                          CFMPA.Sharp.OrientedPairs p m n (η ∘ q) →
+                            ∀ (side : CFMPA.Sharp.Dart G → I → D) (x : S × D → X) (y : G × D → Z),
+                              Function.Surjective x →
+                                Function.Surjective y →
+                                  (∀ (g : G), Continuous fun (v : D) => y (g, v)) →
+                                    (∀ (j : CFMPA.Sharp.Dart S) (u : I),
+                                        x (j.1, side (CFMPA.Sharp.onDarts p j) u) =
+                                          x ((m j).1, side (CFMPA.Sharp.onDarts p (m j)) u)) →
+                                      (∀ (b c : G × D),
+                                          y b = y c → Relation.EqvGen (CFMPA.Sharp.alongSide n side) b c) →
+                                        ∀ (f : X → Z),
+                                          Continuous f →
+                                            (∀ (s : S) (v : D), f (x (s, v)) = y (p s, v)) →
+                                              (∀ (a : V), ⋯) → ∀ (g₀ : G), ⋯
+@CFMPA.Kojima.all_valences : ∀ {T W : Type} {P : CFMP7.Realization.Pairing T} {n : W → CFMP7.Spec.V4} [Finite T]
+  [Nonempty T] {L : CFMP7.Spec.Edge P → ℝ} (hl : ∀ (e : CFMP7.Spec.Edge P), 1 < Real.cosh (L e)),
+  (∀ (t : T) (j k : Fin 6),
+      2 * Real.cosh (L (CFMP7.Spec.read P (t, j))) < 1 + 3 * Real.cosh (L (CFMP7.Spec.read P (t, k)))) →
+    (∀ (t : T),
+        CFMP7.Realization.Ordinary
+          (CFMP7.Realization.gramOf (CFMP7.Spec.edgeMap P) (fun (e : CFMP7.Spec.Edge P) => Real.cosh (L e)) hl t)) →
+      have c := ⋯;
+      ∀ (d : MetricSpace (CFMP7.Realization.Glued c)),
+        CFMP7.Spec.metricTopology d = inferInstance →
+          CFMPA.Descent.Marking.Intrinsic (CFMP7.Realization.Glued c) →
+            (∀ (y : CFMP7.Realization.Glued c), CFMP7.Spec.LocalChart (CFMP7.Spec.boundary c) y) →
+              CFMP7.Spec.LocalPieces c d →
+                ∀ (p : ↑(CFMP7.Descent.Rigidity.wallRegion n) → CFMP7.Realization.Glued c),
+                  CFMP7.Descent.Rigidity.WallNormals n →
+                    IsCoveringMap p →
+                      Function.Surjective p →
+                        (∀ (a : ↑(CFMP7.Descent.Rigidity.wallRegion n)),
+                            ∀ᶠ (b : ↑(CFMP7.Descent.Rigidity.wallRegion n)) in nhds a,
+                              Real.cosh (Dist.dist (p a) (p b)) =
+                                -CFMP7.Spec.lorentz (CFMPA.Kojima.vec a) (CFMPA.Kojima.vec b)) →
+                          ∃ (g : CFMPA.Kojima.Chamber c d n p), CFMPA.Kojima.Decomposes n ⋯ g.tile
+@CFMPA.Sharp.turn_surface : ∀ {X Y F G V U : Type} [inst : Fintype F] [inst_1 : Fintype G] [inst_2 : Fintype V]
+  [inst_3 : Fintype U] [inst_4 : TopologicalSpace X] [inst_5 : TopologicalSpace Y] [T2Space X] [T2Space Y]
+  [ConnectedSpace Y] [inst_9 : MeasurableSpace Y] [OpensMeasurableSpace Y] (μ : MeasureTheory.Measure Y)
+  [MeasureTheory.IsFiniteMeasure μ] (p : CFMPA.Sharp.Plane → Y),
+  (IsCoveringMap fun (x : { x : CFMPA.Sharp.Plane // 0 < x.2 }) => p ↑x) →
+    CFMPA.HalfPlane.IsometricProjection μ p {z : CFMPA.HalfPlane.XY | 0 < z.2} →
+      CFMPA.Sharp.SurfaceAtlas X →
+        CFMPA.Sharp.SurfaceAtlas Y →
+          ∀ (f : X → Y),
+            Continuous f →
+              ∀ (t : F → CFMPA.HalfPlane.Triangle) (v : CFMPA.Sharp.Dart F → V)
+                (next : Equiv.Perm (CFMPA.Sharp.Dart F)),
+                (∀ (j : CFMPA.Sharp.Dart F), v (next j) = v j) →
+                  ∀ (η : F → ℤ),
+                    (∀ (g : F), η g = 1 ∨ η g = -1) →
+                      ∀ (ha : CFMPA.Sharp.TangentAtlas t next fun (g : F) => ↑(η g)) (u : G → CFMPA.HalfPlane.Triangle)
+                        (w : CFMPA.Sharp.Dart G → U) (χX χY : ℤ),
+                        2 * χX = 2 * ↑(Fintype.card V) - ↑(Fintype.card F) →
+                          2 * χY = 2 * ↑(Fintype.card U) - ↑(Fintype.card G) →
+                            (∀ (y : U),
+                                CFMPA.Sharp.atVertex w (fun (j : CFMPA.Sharp.Dart G) => (u j.1).angle j.2) y =
+                                  2 * Real.pi) →
+                              ∀ (label : X → F) (β : F → CFMPA.Sharp.Plane → X),
+                                CFMPA.Sharp.FaceCharts p t f label β →
+                                  (∀ (i : F), ContinuousOn (β i) (t i).points) →
+                                    ∀ (a : CFMPA.Sharp.SideAtlas t β),
+                                      (CFMPA.Sharp.Sided p a fun (g : F) => ↑(η g)) →
+                                        ∀ (l : Y → G) (γ : G → CFMPA.Sharp.Plane → Y),
+                                          CFMPA.Sharp.FaceCharts p u id l γ →
+                                            (∃ (x : Y), CFMPA.Sharp.RegularValue p t x) ∧
+                                              ∃ (d : ℤ) (k : V → ℤ),
+                                                (∀ (y : Y),
+                                                    CFMPA.Sharp.RegularValue p t y →
+                                                      CFMPA.Sharp.localDegrees f label η y = d) ∧
+                                                  (∀ (a : V),
+                                                      CFMPA.Sharp.atVertex v
+                                                          (fun (j : CFMPA.Sharp.Dart F) => ↑(η j.1) * (t j.1).angle j.2)
+                                                          a =
+                                                        2 * Real.pi * ↑(k a)) ∧
+                                                    ↑(CFMPA.Sharp.reversals fun (i : F) => ↑(η i)) +
+                                                          ∑ a : V, (k a - 1) =
+                                                        d * χY - χX ∧
+                                                      (d = 1 → χX = χY → ⋯)
+@CFMPA.uniform_strict : ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T),
+  CFMP7.Spec.Seven P →
+    CFMPA.Sharp.Strict P (CFMPA.Sharp.uniform P) ∧
+      ∀ (x : CFMPA.Sharp.Corner T), ∑ s ∈ CFMPA.Sharp.star x, CFMPA.Sharp.uniform P s ≤ 6 * Real.pi / 7
+CFMPA.prescribed : ∀ (b : CFMP7.Cell.Six),
+  CFMPA.Volume.Pos7 b → ∃! x : CFMP7.Cell.Six, x ∈ CFMPA.Hessian.domain ∧ CFMPA.Global.angle x = b
+@CFMPA.Family.mismatch : ∀ {n : ℕ} [inst : NeZero n],
+  2 ≤ n →
+    ∀ (w : CFMPA.Family.Word n) (i : ZMod n),
+      w i = Bool.true →
+        have P := CFMPA.Family.pairing w;
+        have x := CFMPA.Volume.beta P (i, 0);
+        have y := CFMPA.Volume.beta P (i, 1);
+        CFMP7.Spec.read P ((i, 0), 0) = CFMP7.Spec.read P ((i, 1), 1) ∧
+          x 0 = y 1 ∧ CFMPA.Hessian.invLength x 0 ≠ CFMPA.Hessian.invLength y 1
+CFMPA.relative_expansion : ∃ (M : ℝ) (C : ℝ),
+  0 < M ∧
+    0 < C ∧
+      ∀ {U : Type} [inst : Fintype U] (P : CFMP7.Realization.Pairing U) [inst_1 : Fintype (CFMP7.Spec.Edge P)] (m : ℝ),
+        M ≤ m →
+          (∀ (e : CFMP7.Spec.Edge P), m ≤ ↑(CFMP7.Spec.degree P e)) →
+            ∀ (L : CFMP7.Spec.Edge P → ℝ),
+              CFMPA.Geometry P L →
+                |∑ t : U, CFMPA.Volume.Q (CFMPA.Volume.beta P t)| ≤ C / m ^ 2 * CFMPA.Complexity.mass P ∧
+                  |CFMPA.physical P L -
+                        (↑(Fintype.card U) * CFMPA.Oct.v8 - Real.pi ^ 2 * CFMPA.Complexity.mass P +
+                          ∑ t : U, CFMPA.Volume.Q (CFMPA.Volume.beta P t))| ≤
+                    C / m ^ 4 * CFMPA.Complexity.mass P
+CFMPA.relative_variance : ∃ (M : ℝ) (C : ℝ),
+  0 < M ∧
+    0 < C ∧
+      ∀ {U : Type} [inst : Fintype U] (P : CFMP7.Realization.Pairing U) [inst_1 : Fintype (CFMP7.Spec.Edge P)] (m : ℝ),
+        M ≤ m →
+          (∀ (e : CFMP7.Spec.Edge P), m ≤ ↑(CFMP7.Spec.degree P e)) →
+            ∀ (L : CFMP7.Spec.Edge P → ℝ),
+              CFMPA.Geometry P L →
+                |CFMPA.physical P L - CFMPA.average P - (∑ t : U, CFMPA.Volume.D (CFMPA.Volume.square P t)) / 64| ≤
+                  C / m ^ 2 * ∑ t : U, CFMPA.Volume.D (CFMPA.Volume.square P t)
+@CFMPA.Quant.Rows.Loop.cumulative : ∀ {p : CFMPA.Quant.Rows.Loop} {xs : List (List CFMPA.Quant.Rows.Spoke)} {m : ℝ},
+  p.valid m →
+    CFMPA.Quant.Rows.Valid m xs →
+      Summable (p.bill xs) ∧
+        ∑' (n : ℕ), p.bill xs n ≤ p.energy + CFMPA.Quant.Rows.total xs ∧
+          Filter.Tendsto (p.bill xs) Filter.atTop (nhds 0)
+@CFMPA.Six.all_six : ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T),
+  (∀ (e : CFMP7.Spec.Edge P), CFMP7.Spec.degree P e = 6) → CFMPA.Six.DecoratedGluing P
+@CFMPA.Oct.Opening.total_volume : ∀ {T : Type} [inst : Fintype T] (P : CFMP7.Realization.Pairing T),
+  CFMPA.Oct.Opening.openedVolume P =
+    ∑ _t : T,
+      ∫ (y : CFMPA.Density.Param) in {y : CFMPA.Density.Param | y ∈ CFMPA.Oct.oct ∧ CFMPA.Oct.Opening.prod y y < 1},
+        CFMPA.Oct.rho y
+@CFMPA.Oct.Opening.pinch : ∀ {i j : CFMP7.Realization.Idx},
+  i ≠ j →
+    ∀ (s : ↑unitInterval),
+      Filter.Tendsto
+        (fun (t : ℝ) =>
+          CFMPA.Oct.Opening.body ((1 - ↑s) • CFMPA.Oct.Opening.endPoint i j t + ↑s • CFMPA.Oct.Opening.endPoint j i t))
+        (nhdsWithin 0 (Set.Ioi 0)) (nhds (CFMPA.Oct.Opening.tip (CFMP7.Glue.index i j)))
+@CFMPA.Quant.Rows.Loop.all_uniform : ∀ {d : ℕ},
+  2 ≤ d →
+    Summable ((CFMPA.Quant.Rows.Loop.wheel d).bill []) ∧
+      ∑' (n : ℕ), (CFMPA.Quant.Rows.Loop.wheel d).bill [] n ≤ 1.028 / ↑d ∧
+        ∀ (n : ℕ),
+          have q := (CFMPA.Quant.Rows.Loop.wheel d).stage [] (n + 1);
+          q.1.valid (0.34 / ↑d * 0.46 ^ n) ∧ CFMPA.Quant.Rows.Valid (0.34 / ↑d * 0.46 ^ n) q.2
+CFMPA.Volume.upper_ftc : ∀ (v : ℝ) {x : CFMPA.Volume.Six} {a b : ℝ},
+  x ∈ CFMPA.Volume.Box a b →
+    CFMPA.Volume.baseZ ≤ a →
+      b < 2 →
+        (∑ i : Fin 6, CFMPA.Volume.F v (CFMPA.Volume.diag (x i))) / 6 - CFMPA.Volume.F v x =
+          ∫ (t : ℝ) in a..b, CFMPA.Volume.upperSum x t
+CFMPA.Review.Words.six_spaces : ∃ (M : CFMPA.Kojima.WordSpace CFMPA.Review.Words.first) (N :
+  CFMPA.Kojima.WordSpace CFMPA.Review.Words.second),
+  CompactSpace M.Space ∧
+    CompactSpace N.Space ∧
+      ConnectedSpace M.Space ∧
+        ConnectedSpace N.Space ∧
+          ConnectedSpace ↑M.bd ∧
+            ConnectedSpace ↑N.bd ∧
+              CompleteSpace M.Space ∧
+                CompleteSpace N.Space ∧
+                  (∀ (x : M.Space), CFMP7.Spec.LocalChart M.bd x) ∧
+                    (∀ (x : N.Space), CFMP7.Spec.LocalChart N.bd x) ∧
+                      CFMPA.physical (CFMPA.Family.pairing CFMPA.Review.Words.first) M.L = CFMPA.Family.V 6 3 ∧
+                        CFMPA.physical (CFMPA.Family.pairing CFMPA.Review.Words.second) N.L = CFMPA.Family.V 6 3 ∧
+                          (CFMPA.Review.Volume.markedMeasure ⋯) Set.univ = ENNReal.ofReal (CFMPA.Family.V 6 3) ∧
+                            (CFMPA.Review.Volume.markedMeasure ⋯) Set.univ = ENNReal.ofReal (CFMPA.Family.V 6 3) ∧
+                              ¬Nonempty (M.Space ≃ₜ N.Space)
+CFMPA.Review.Words.six_cores : ¬Nonempty
+    (CFMP7.Kernel.FixedCore (CFMPA.Family.pairing CFMPA.Review.Words.first) ≃ₜ
+      CFMP7.Kernel.FixedCore (CFMPA.Family.pairing CFMPA.Review.Words.second))
+@CFMPA.Global.Schur.schur : ∀ {a : ℝ},
+  1 < a →
+    ∀ (b c p q f : ℝ),
+      CFMPA.Global.Schur.diag f -
+          Matrix.transpose (CFMPA.Global.Schur.off b c p q) * (CFMPA.Global.Schur.diag a)⁻¹ *
+            CFMPA.Global.Schur.off b c p q =
+        CFMPA.Global.Schur.result a b c p q f
+@CFMPA.Sharp.from_local_chart : ∀ {X : Type} [inst : MetricSpace X] {bd : Set X} {x : X},
+  CFMP7.Spec.LocalChart bd x → CFMPA.Sharp.LocalHalfSpace bd x
+CFMPA.Hessian.trace_origin : ∀ (y : CFMP7.Cell.Six),
+  (CFMPA.Hessian.dualGram 0 * (CFMPA.Hessian.sqGram y - CFMPA.Hessian.lengthGram 0)).trace =
+    (CFMPA.Hessian.C (y 0) - 1 + (CFMPA.Hessian.C (y 1) - 1) + (CFMPA.Hessian.C (y 2) - 1) +
+            (CFMPA.Hessian.C (y 3) - 1) +
+          (CFMPA.Hessian.C (y 4) - 1) +
+        (CFMPA.Hessian.C (y 5) - 1)) /
+      2
+CFMPA.Hessian.C_entire : AnalyticOnNhd ℝ CFMPA.Hessian.C Set.univ
+CFMPA.Review.Witness.example_175 :
+  ∃ (Q : CFMP7.Realization.Pairing (Fin 175)),
+    (∃ (ε : Fin 175 → ℤˣ),
+        ∀ (t : Fin 175) (i : CFMP7.Realization.Idx), ε (Q.mate t i) * Equiv.Perm.sign (Q.label t i) = -ε t) ∧
+      CFMP7.Spec.Orientation.RegularOrientation Q ∧
+        CompactSpace (CFMP7.Kernel.FixedCore Q) ∧
+          T2Space (CFMP7.Kernel.FixedCore Q) ∧
+            SecondCountableTopology (CFMP7.Kernel.FixedCore Q) ∧
+              ConnectedSpace (CFMP7.Kernel.FixedCore Q) ∧
+                (∀ (x : CFMP7.Kernel.FixedCore Q),
+                    ∃ (U : Set (CFMP7.Kernel.FixedCore Q)) (r : ℝ) (_ : IsOpen U) (hx : x ∈ U) (_ : 0 < r) (e :
+                      ↑U ≃ₜ
+                        ↑{v : Fin 3 → ℝ | v 0 ^ 2 + v 1 ^ 2 + v 2 ^ 2 < r ^ 2 ∧ (x ∈ CFMP7.Spec.boundary ⋯ → 0 ≤ v 2)}),
+                      ↑(e ⟨x, hx⟩) = 0 ∧
+                        ∀ (z : ↑U), ↑z ∈ CFMP7.Spec.boundary ⋯ ↔ x ∈ CFMP7.Spec.boundary ⋯ ∧ ↑(e z) 2 = 0) ∧
+                  IsConnected (CFMP7.Spec.boundary ⋯) ∧
+                    (∃ (a : Fin 175 × Fin 6 → ℝ),
+                        (∀ (s : Fin 175 × Fin 6), 0 < a s) ∧
+                          (∀ (e : CFMP7.Spec.Edge Q), ∑ s ∈ CFMP7.Spec.slots Q e, a s = 2 * Real.pi) ∧
+                            ∀ (x : Fin 175 × Fin 4),
+                              ∑ s : Fin 175 × Fin 6 with
+                                  x.1 = s.1 ∧ (x.2 = (CFMP7.Slot.endpoints s.2).1 ∨ x.2 = (CFMP7.Slot.endpoints s.2).2),
+                                  a s <
+                                Real.pi) ∧
+                      (∃ (w : CFMP7.Spec.Edge Q ≃ Fin 147),
+                          ∀ (e : CFMP7.Spec.Edge Q),
+                            (CFMP7.Spec.slots Q e).card = if ↑(w e) < 144 then 6 else if ↑(w e) = 144 then 20 else 83) ∧
+                        ¬∃ (L : CFMP7.Spec.Edge Q → ℝ), CFMPA.Review.Measured Q L
+CFMPA.B175.flat_solution :
+  ∃ (L : CFMP7.Spec.Edge CFMPA.B175.P → ℝ),
+    CFMPA.Equations CFMPA.B175.P L ∧
+      ∃ (s : CFMP7.Spec.SlotAt CFMPA.B175.Tet), CFMP7.Spec.dihedral CFMPA.B175.P (Real.cosh ∘ L) s ∉ Set.Ioo 0 Real.pi
+CFMPA.B175.sharp : IsLeast {n : ℕ | CFMPA.Sharp.ManifoldGuarantees n} 7
+SharpValence.main : SharpValence.MainStatement
+SharpValence.sharp : SharpValence.Sharpness

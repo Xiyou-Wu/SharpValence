@@ -14,22 +14,27 @@ We prove that an ideal triangulation of a compact connected $3$-manifold with no
 
 **Corollary 1.2.** The bound $7$ is sharp even for orientable manifolds with connected boundary and triangulations admitting a strict angle structure. The [counterexample](docs/Example175.md) has 175 tetrahedra and minimum edge valence $6$.
 
-## Entry points
+## Where to start
 
-- [`Review/Expected.lean`](Review/Expected.lean#L50) states the main theorem in terms of face pairings and edge lengths.
-- [`CFMPA/Main.lean`](CFMPA/Main.lean#L33) proves existence and uniqueness. [`Review/Manifold.lean`](Review/Manifold.lean#L73) derives the theorem from the manifold hypotheses.
-- [`Review/Witness175.lean`](Review/Witness175.lean#L16) verifies the counterexample used in [the proof of sharpness](CFMPA/Sharp/Expanded.lean#L13).
-- [`CFMPA.lean`](CFMPA.lean) imports the proof library.
-- [`Tests/Acceptance.lean`](Tests/Acceptance.lean#L28) checks the proved results against independently stated claims.
+| File | Contents |
+| --- | --- |
+| [`Showcase.lean`](Showcase.lean) | Statements of Theorem 1.1 and Corollary 1.2 in Lean |
+| [`Showcase_WithProofs.lean`](Showcase_WithProofs.lean) | Proofs of both statements and their axiom dependencies |
+| [`Lean_Code.lean`](Lean_Code.lean) | Imports the complete [proof library](Lean_Code) |
+| [`docs/Results.md`](docs/Results.md) | All 27 numbered results, with links to the Lean declarations |
+
+The proof of [Theorem 1.1](Lean_Code/MainTheorem.lean#L33) combines existence on the oriented cover, descent and uniqueness. The [manifold formulation](Lean_Code/Interfaces/Manifold.lean#L73) derives the edge condition used in the showcase. For [Corollary 1.2](Lean_Code/Proofs/Sharp/Expanded.lean#L13), see the [175-tetrahedron witness](Lean_Code/Interfaces/Witness175.lean#L16).
 
 ## Build
 
-With [elan](https://github.com/leanprover/elan) installed, run these commands from the repository root.
+With [elan](https://github.com/leanprover/elan) installed, run the following from the repository root.
 
 ```sh
 lake exe cache get
 lake build
-lake env lean Tests/Acceptance.lean
+lake env lean Showcase_WithProofs.lean
 ```
 
-The project uses Lean 4.28.0 and the Mathlib revision in [`lake-manifest.json`](lake-manifest.json). See the [verification record](evidence/README.md) for the full axiom audit and kernel replay, and [mathematical scope](docs/Scope.md) for the proof conventions.
+The project uses Lean 4.28.0 and the Mathlib revision in [`lake-manifest.json`](lake-manifest.json). The last command prints the axioms used by both showcase theorems.
+
+For a full kernel replay and axiom audit, run `python3 verification/verify.py --full --frozen`. The [server verification record](verification/evidence/README.md) includes the clean build log and instructions for checking the archived results. See [mathematical scope](docs/Scope.md) for the source layout and the conventions used in the proofs.

@@ -1,0 +1,1720 @@
+✔ [3297/4645] Built Lean_Code.Proofs.B175.OneTable (292ms)
+✔ [3298/4645] Built Lean_Code.Foundations.Descent.Fiber (1.3s)
+✔ [3299/4645] Built Lean_Code.Foundations.Flow.Basic (1.4s)
+✔ [3300/4645] Built Lean_Code.Foundations.Annulus.Margin (2.6s)
+✔ [3301/4645] Built Lean_Code.Foundations.Winding.LongAxis (2.1s)
+✔ [3302/4645] Built Lean_Code.Foundations.Descent.Metric (2.0s)
+✔ [3303/4645] Built Lean_Code.Foundations.Combinatorics.Layer (1.0s)
+✔ [3304/4645] Built Lean_Code.Foundations.Combinatorics.Star (1.9s)
+✔ [3305/4645] Built Lean_Code.Foundations.Shared.Chart (2.6s)
+✔ [3306/4645] Built Lean_Code.Foundations.Winding.Sectors (2.6s)
+✔ [3307/4645] Built Lean_Code.Interfaces.UniformCover (2.4s)
+✔ [3308/4645] Built Lean_Code.Foundations.Combinatorics.Flags (2.8s)
+✔ [3309/4645] Built Lean_Code.Foundations.Flow.Branch (1.7s)
+✔ [3310/4645] Built Lean_Code.Proofs.B175.Center (2.9s)
+✔ [3311/4645] Built Lean_Code.Proofs.Sharp.FTC (3.1s)
+✔ [3312/4645] Built Lean_Code.Proofs.CubeDegree (3.0s)
+✔ [3313/4645] Built Lean_Code.Foundations.Shared.Seven (3.3s)
+✔ [3314/4645] Built Lean_Code.Proofs.Volume.EdgeIntegral (3.4s)
+✔ [3315/4645] Built Lean_Code.Proofs.Volume.Semicircle (3.2s)
+✔ [3316/4645] Built Lean_Code.Proofs.Descent.Cylinder (3.6s)
+✔ [3317/4645] Built Lean_Code.Foundations.Descent.Deck (1.0s)
+✔ [3318/4645] Built Lean_Code.Foundations.Geometry.Gram (4.2s)
+✔ [3319/4645] Built Lean_Code.Foundations.Combinatorics.Exhaustion (2.0s)
+✔ [3320/4645] Built Lean_Code.Foundations.Winding.Cross (2.6s)
+✔ [3321/4645] Built Lean_Code.Proofs.Lobachevsky (3.0s)
+✔ [3322/4645] Built Lean_Code.Foundations.Annulus.Data (2.9s)
+✔ [3323/4645] Built Lean_Code.Foundations.Annulus.Series (3.4s)
+✔ [3324/4645] Built Lean_Code.Foundations.Shared.Ball (2.8s)
+✔ [3325/4645] Built Lean_Code.Foundations.Descent.Chart (2.8s)
+✔ [3326/4645] Built Lean_Code.Foundations.Combinatorics.Slot (2.6s)
+✔ [3327/4645] Built Lean_Code.Proofs.Local.Twins (2.9s)
+✔ [3328/4645] Built Lean_Code.Foundations.Winding.Sweep (3.0s)
+✔ [3329/4645] Built Lean_Code.Foundations.Descent.Rigidity (3.1s)
+✔ [3330/4645] Built Lean_Code.Foundations.Descent.LocalMetric (3.1s)
+✔ [3331/4645] Built Lean_Code.Proofs.Sharp.Surface (3.0s)
+✔ [3332/4645] Built Lean_Code.Proofs.CubeFixed (3.4s)
+✔ [3333/4645] Built Lean_Code.Proofs.Volume.HyperArea (3.1s)
+✔ [3334/4645] Built Lean_Code.Foundations.Winding.Lift (2.6s)
+✔ [3335/4645] Built Lean_Code.Foundations.Flow.Tariff (5.9s)
+✔ [3336/4645] Built Lean_Code.Proofs.Propagation (3.4s)
+✔ [3337/4645] Built Lean_Code.Proofs.Sharp.Opposite (3.4s)
+✔ [3338/4645] Built Lean_Code.Proofs.Volume.Pairs (3.4s)
+✔ [3339/4645] Built Lean_Code.Proofs.Family.Cert.Cosine (3.7s)
+✔ [3340/4645] Built Lean_Code.Foundations.Winding.TangentAngles (2.9s)
+✔ [3341/4645] Built Lean_Code.Proofs.Hessian.Gram (3.9s)
+✔ [3342/4645] Built Lean_Code.Foundations.Geometry.Bounds (4.0s)
+⚠ [3343/4645] Built Lean_Code.Proofs.Sharp.NineTrig (3.0s)
+warning: Lean_Code/Proofs/Sharp/NineTrig.lean:15:22: `Set.left_mem_Ici` has been deprecated: Use `Set.self_mem_Ici` instead
+✔ [3344/4645] Built Lean_Code.Proofs.Quant.Split (3.1s)
+✔ [3345/4645] Built Lean_Code.Foundations.Annulus.Disk (3.0s)
+✔ [3346/4645] Built Lean_Code.Foundations.Descent.LogDisk (3.2s)
+✔ [3347/4645] Built Lean_Code.Foundations.Flow.LinkTracks (2.9s)
+ℹ [3348/4645] Built Lean_Code.Interfaces.NineMono (4.2s)
+info: Lean_Code/Interfaces/NineMono.lean:102:0: 'CFMPA.Review.Nine.raise_to_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3349/4645] Built Lean_Code.Proofs.Volume.Trig (4.3s)
+✔ [3350/4645] Built Lean_Code.Foundations.Geometry.Block (4.4s)
+✔ [3351/4645] Built Lean_Code.Foundations.Combinatorics.Shellable (2.9s)
+✔ [3352/4645] Built Lean_Code.Proofs.Quant.Conjugate (3.8s)
+✔ [3353/4645] Built Lean_Code.Proofs.Volume.Det (4.0s)
+✔ [3354/4645] Built Lean_Code.Proofs.Global.LinkCap (3.7s)
+✔ [3355/4645] Built Lean_Code.Foundations.Combinatorics.Cap (3.6s)
+✔ [3356/4645] Built Lean_Code.Foundations.Combinatorics.Cover (1.8s)
+✔ [3357/4645] Built Lean_Code.Foundations.Annulus.Conjugate (4.4s)
+✔ [3358/4645] Built Lean_Code.Foundations.Winding.Perron (3.9s)
+✔ [3359/4645] Built Lean_Code.Foundations.Combinatorics.InnerLink (3.0s)
+✔ [3360/4645] Built Lean_Code.Proofs.Global.LinkHinge (4.4s)
+✔ [3361/4645] Built Lean_Code.Foundations.Combinatorics.Hinge (4.7s)
+✔ [3362/4645] Built Lean_Code.Proofs.Sharp.Subdivide (2.8s)
+✔ [3363/4645] Built Lean_Code.Foundations.Winding.Principal (2.5s)
+✔ [3364/4645] Built Lean_Code.Proofs.Sharp.Turn (2.8s)
+✔ [3365/4645] Built Lean_Code.Proofs.Volume.ArcOrder (3.1s)
+✔ [3366/4645] Built Lean_Code.Foundations.Descent.Volume (4.5s)
+✔ [3367/4645] Built Lean_Code.Foundations.Descent.LogSupport (3.1s)
+✔ [3368/4645] Built Lean_Code.Foundations.Flow.LinkRotate (3.0s)
+✔ [3369/4645] Built Lean_Code.Foundations.Winding.PunctureLift (3.7s)
+✔ [3370/4645] Built Lean_Code.Proofs.Brouwer (3.8s)
+✔ [3371/4645] Built Lean_Code.Proofs.Volume.Clamp (3.4s)
+✔ [3372/4645] Built Lean_Code.Foundations.Descent.Linear (4.3s)
+✔ [3373/4645] Built Lean_Code.Foundations.Flow.Local (3.9s)
+✔ [3374/4645] Built Lean_Code.Foundations.Combinatorics.Examples (5.0s)
+✔ [3375/4645] Built Lean_Code.Foundations.Geometry.Packing (3.0s)
+✔ [3376/4645] Built Lean_Code.Foundations.Annulus.Area (3.4s)
+✔ [3377/4645] Built Lean_Code.Foundations.Shared.Glue (3.2s)
+✔ [3378/4645] Built Lean_Code.Foundations.Combinatorics.CapBody (2.0s)
+✔ [3379/4645] Built Lean_Code.Foundations.Combinatorics.Periphery (3.4s)
+✔ [3380/4645] Built Lean_Code.Foundations.Geometry.Kernel (3.8s)
+✔ [3381/4645] Built Lean_Code.Proofs.Tilt (3.0s)
+✔ [3382/4645] Built Lean_Code.Proofs.Sharp.Nine (4.0s)
+✔ [3383/4645] Built Lean_Code.Foundations.Winding.Bridge (2.2s)
+✔ [3384/4645] Built Lean_Code.Foundations.Combinatorics.OrientedLink (2.9s)
+✔ [3385/4645] Built Lean_Code.Foundations.Geometry.Realization (4.4s)
+✔ [3386/4645] Built Lean_Code.Foundations.Combinatorics.HingeBody (2.0s)
+✔ [3387/4645] Built Lean_Code.Foundations.Flow.Adjacency (1.7s)
+✔ [3388/4645] Built Lean_Code.Foundations.Flow.Trace (1.7s)
+✔ [3389/4645] Built Lean_Code.Foundations.Winding.Radii (3.9s)
+✔ [3390/4645] Built Lean_Code.Proofs.Volume.HyperTriangle (2.8s)
+✔ [3391/4645] Built Lean_Code.Proofs.Sharp.Sheet (2.0s)
+✔ [3392/4645] Built Lean_Code.Foundations.Geometry.Length (6.2s)
+✔ [3393/4645] Built Lean_Code.Foundations.Descent.LogFlux (2.9s)
+✔ [3394/4645] Built Lean_Code.Foundations.Flow.LinkTriangle (2.9s)
+✔ [3395/4645] Built Lean_Code.Proofs.Quant.Groups (4.3s)
+✔ [3396/4645] Built Lean_Code.Proofs.Volume.Mixed (4.0s)
+ℹ [3397/4645] Built Lean_Code.Interfaces.Nine (5.8s)
+info: Lean_Code/Interfaces/Nine.lean:121:0: 'CFMPA.Review.Nine.spoke' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3398/4645] Built Lean_Code.Foundations.Annulus.Certificate (4.4s)
+✔ [3399/4645] Built Lean_Code.Foundations.Winding.PunctureCube (3.4s)
+✔ [3400/4645] Built Lean_Code.Foundations.Shared.Edges (2.7s)
+ℹ [3401/4645] Built Lean_Code.Interfaces.NoPush (4.2s)
+info: Lean_Code/Interfaces/NoPush.lean:83:0: 'CFMPA.Review.Walls.no_outpush' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3402/4645] Built Lean_Code.Foundations.Flow.Star (1.8s)
+warning: Lean_Code/Foundations/Flow/Star.lean:29:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3403/4645] Built Lean_Code.Foundations.Geometry.Rays (3.5s)
+✔ [3404/4645] Built Lean_Code.Foundations.Geometry.Metric (3.5s)
+✔ [3405/4645] Built Lean_Code.Foundations.Winding.SphereEdges (10s)
+✔ [3406/4645] Built Lean_Code.Foundations.Combinatorics.LinkStrip (3.5s)
+✔ [3407/4645] Built Lean_Code.Proofs.Local.Sandwich (2.7s)
+✔ [3408/4645] Built Lean_Code.Foundations.Geometry.Limit (2.9s)
+⚠ [3409/4645] Built Lean_Code.Foundations.Flow.LinkFlat (2.8s)
+warning: Lean_Code/Foundations/Flow/LinkFlat.lean:89:28: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [raised,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lean_Code/Foundations/Flow/LinkFlat.lean:93:28: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [̵r̵a̵i̵s̵e̵d̵,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵a̵b̵s̵_̵s̵u̵b̵_̵c̵o̵m̵m̵[̲r̲a̲i̲s̲e̲d̲,̲ ̲a̲b̲s̲_̲s̲u̲b̲_̲c̲o̲m̲m̲ (d i) (d j)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [3410/4645] Built Lean_Code.Proofs.Sharp.Degree (3.1s)
+✔ [3411/4645] Built Lean_Code.Foundations.Combinatorics.InitialBall (3.8s)
+✔ [3412/4645] Built Lean_Code.Foundations.Winding.TangentTransport (3.5s)
+✔ [3413/4645] Built Lean_Code.Proofs.Volume.Vertices (3.3s)
+✔ [3414/4645] Built Lean_Code.Foundations.Annulus.Projection (2.9s)
+✔ [3415/4645] Built Lean_Code.Foundations.Winding.Orientation (4.3s)
+✔ [3416/4645] Built Lean_Code.Foundations.Flow.Transport (1.0s)
+✔ [3417/4645] Built Lean_Code.Foundations.Descent.Feet (5.7s)
+✔ [3418/4645] Built Lean_Code.Foundations.Winding.PunctureLocal (2.8s)
+✔ [3419/4645] Built Lean_Code.Proofs.Global.Angle (2.6s)
+✔ [3420/4645] Built Lean_Code.Proofs.B175.Tables (2.7s)
+✔ [3421/4645] Built Lean_Code.Foundations.Shared.Spec (2.9s)
+✔ [3422/4645] Built Lean_Code.Interfaces.Input (2.8s)
+✔ [3423/4645] Built Lean_Code.Foundations.Combinatorics.Orient (2.0s)
+✔ [3424/4645] Built Lean_Code.Proofs.Cover.FrameSteps (2.0s)
+✔ [3425/4645] Built Lean_Code.Proofs.Volume.Model (6.3s)
+✔ [3426/4645] Built Lean_Code.Proofs.Sharp.Transfer (3.3s)
+✔ [3427/4645] Built Lean_Code.Foundations.Geometry.Orientation (3.7s)
+✔ [3428/4645] Built Lean_Code.Proofs.Family.Pairing (3.8s)
+✔ [3429/4645] Built Lean_Code.Foundations.Flow.Examples (1.9s)
+✔ [3430/4645] Built Lean_Code.Proofs.Local.LogDisk (2.7s)
+✔ [3431/4645] Built Lean_Code.Foundations.Geometry.Rim (3.9s)
+✔ [3432/4645] Built Lean_Code.Proofs.Quant.Row (12s)
+✔ [3433/4645] Built Lean_Code.Foundations.Shared.Paths (2.8s)
+✔ [3434/4645] Built Lean_Code.Proofs.B175.Scan (2.8s)
+✔ [3435/4645] Built Lean_Code.Proofs.Global.Reindex (2.0s)
+✔ [3436/4645] Built Lean_Code.Foundations.Descent.GlueMetric (3.1s)
+✔ [3437/4645] Built Lean_Code.Proofs.Volume.InteriorAngles (3.6s)
+✔ [3438/4645] Built Lean_Code.Foundations.Descent.RoundDef (3.1s)
+✔ [3439/4645] Built Lean_Code.Foundations.Winding.PunctureArc (3.4s)
+✔ [3440/4645] Built Lean_Code.Proofs.FlatBox (3.5s)
+ℹ [3441/4645] Built Lean_Code.Interfaces.Ends (3.2s)
+info: Lean_Code/Interfaces/Ends.lean:85:0: 'CFMPA.Review.noReturn_iff_coherent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Ends.lean:86:0: 'CFMPA.Review.noReturn_iff_two_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3442/4645] Built Lean_Code.Foundations.Winding.Trace (3.5s)
+✔ [3443/4645] Built Lean_Code.Foundations.Geometry.Frame (4.5s)
+✔ [3444/4645] Built Lean_Code.Foundations.Geometry.SeamFiber (3.3s)
+✔ [3445/4645] Built Lean_Code.Foundations.Descent.HausdorffVolume (3.7s)
+✔ [3446/4645] Built Lean_Code.Foundations.Assembly.Atlas (3.0s)
+ℹ [3447/4645] Built Lean_Code.Interfaces.Expected (4.0s)
+info: Lean_Code/Interfaces/Expected.lean:69:0: 'CFMPA.Review.measured_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Expected.lean:70:0: 'CFMPA.Review.expected_implies_unique_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3448/4645] Built Lean_Code.Foundations.Assembly.Regular (4.1s)
+✔ [3449/4645] Built Lean_Code.Foundations.Flow.LinkCap (4.0s)
+✔ [3450/4645] Built Lean_Code.Foundations.Combinatorics.LinkChain (5.3s)
+✔ [3451/4645] Built Lean_Code.Proofs.Local.Segment (4.6s)
+✔ [3452/4645] Built Lean_Code.Proofs.Volume.Local (3.4s)
+✔ [3453/4645] Built Lean_Code.Foundations.Winding.Centering (5.3s)
+✔ [3454/4645] Built Lean_Code.Proofs.Hessian.Jacobian (4.8s)
+✔ [3455/4645] Built Lean_Code.Proofs.Global.Rigidity (4.9s)
+✔ [3456/4645] Built Lean_Code.Foundations.Descent.Planes (5.1s)
+✔ [3457/4645] Built Lean_Code.Foundations.Geometry.OrbitLabels (3.3s)
+✔ [3458/4645] Built Lean_Code.Proofs.Sharp.Boundary (3.0s)
+✔ [3459/4645] Built Lean_Code.Proofs.Sharp.Strict (3.5s)
+✔ [3460/4645] Built Lean_Code.Proofs.Cover.Basic (3.1s)
+✔ [3461/4645] Built Lean_Code.Proofs.Local.Separation (3.1s)
+✔ [3462/4645] Built Lean_Code.Proofs.Quant.Bilinear (2.8s)
+✔ [3463/4645] Built Lean_Code.Foundations.Assembly.Finite (3.0s)
+✔ [3464/4645] Built Lean_Code.Proofs.B175.Cert.Table (2.0s)
+⚠ [3465/4645] Built Lean_Code.Foundations.Flow.Routing (3.1s)
+warning: Lean_Code/Foundations/Flow/Routing.lean:81:62: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3466/4645] Built Lean_Code.Foundations.Geometry.OrientationLine (3.8s)
+✔ [3467/4645] Built Lean_Code.Proofs.B175.OneCheck (3.3s)
+✔ [3468/4645] Built Lean_Code.Proofs.Local.Average (3.2s)
+✔ [3469/4645] Built Lean_Code.Proofs.Sharp.Null (3.1s)
+✔ [3470/4645] Built Lean_Code.Proofs.Global.Energy (3.4s)
+✔ [3471/4645] Built Lean_Code.Proofs.Volume.AreaLift (3.3s)
+✔ [3472/4645] Built Lean_Code.Proofs.Family.Paths (4.6s)
+✔ [3473/4645] Built Lean_Code.Foundations.Winding.Cochain (3.2s)
+✔ [3474/4645] Built Lean_Code.Foundations.Descent.ModelPatch (3.0s)
+✔ [3475/4645] Built Lean_Code.Proofs.Descent.Marking (3.2s)
+✔ [3476/4645] Built Lean_Code.Proofs.B175.Raw (4.4s)
+✔ [3477/4645] Built Lean_Code.Foundations.Geometry.Short (3.8s)
+✔ [3478/4645] Built Lean_Code.Foundations.Geometry.ClosedSeam (3.5s)
+✔ [3479/4645] Built Lean_Code.Foundations.Geometry.AffineCore (3.6s)
+✔ [3480/4645] Built Showcase (3.1s)
+✔ [3482/4645] Built Lean_Code.Foundations.Geometry.Normals (3.8s)
+✔ [3483/4645] Built Lean_Code.Proofs.Sharp.LocalTurn (3.3s)
+✔ [3484/4645] Built Lean_Code.Foundations.Assembly.Lifts (3.9s)
+✔ [3485/4645] Built Lean_Code.Foundations.Winding.EdgePuncture (4.0s)
+✔ [3486/4645] Built Lean_Code.Proofs.Local.Connected (3.9s)
+✔ [3487/4645] Built Lean_Code.Proofs.Cover.Fiber (2.9s)
+✔ [3488/4645] Built Lean_Code.Proofs.Hessian.Scalar (3.4s)
+✔ [3489/4645] Built Lean_Code.Foundations.Combinatorics.Seal (4.0s)
+✔ [3490/4645] Built Lean_Code.Foundations.Winding.SupportCones (4.0s)
+✔ [3491/4645] Built Lean_Code.Foundations.Descent.Marked (3.7s)
+✔ [3492/4645] Built Lean_Code.Proofs.Hessian.Nonsingular (3.7s)
+✔ [3493/4645] Built Lean_Code.Proofs.Cover.Transport (3.6s)
+✔ [3494/4645] Built Lean_Code.Proofs.B175.FlatWitness (6.3s)
+✔ [3495/4645] Built Lean_Code.Proofs.Volume.GaussBonnet (3.1s)
+✔ [3496/4645] Built Lean_Code.Proofs.B175.Cert.Totals (4.8s)
+✔ [3497/4645] Built Lean_Code.Foundations.Geometry.TopOrient (3.9s)
+✔ [3498/4645] Built Lean_Code.Foundations.Flow.Finish (4.1s)
+✔ [3499/4645] Built Lean_Code.Proofs.Volume.Global (3.8s)
+✔ [3500/4645] Built Lean_Code.Proofs.Hessian.Window (3.8s)
+✔ [3501/4645] Built Lean_Code.Proofs.Family.Edges (3.9s)
+✔ [3502/4645] Built Lean_Code.Proofs.Global.Schur (7.2s)
+✔ [3503/4645] Built Lean_Code.Foundations.Winding.Homology (4.1s)
+✔ [3504/4645] Built Lean_Code.Foundations.Winding.Handoff (3.0s)
+✔ [3505/4645] Built Lean_Code.Proofs.Local.Invert (4.8s)
+✔ [3506/4645] Built Lean_Code.Foundations.Descent.PatchComparison (3.9s)
+✔ [3507/4645] Built Lean_Code.Foundations.Annulus.Routes (4.4s)
+✔ [3508/4645] Built Lean_Code.Foundations.Geometry.ExternalCore (4.0s)
+✔ [3509/4645] Built Lean_Code.Foundations.Assembly.LiftCompact (4.7s)
+✔ [3510/4645] Built Lean_Code.Foundations.Combinatorics.LiftData (4.7s)
+✔ [3511/4645] Built Lean_Code.Foundations.Winding.EdgeConnected (4.8s)
+✔ [3512/4645] Built Lean_Code.Foundations.Geometry.Center (5.4s)
+✔ [3513/4645] Built Lean_Code.Proofs.B175.OnePoly (7.0s)
+⚠ [3514/4645] Built Lean_Code.Foundations.Assembly.Descent (5.2s)
+warning: Lean_Code/Foundations/Assembly/Descent.lean:11:0: automatically included section variable(s) unused in theorem `CFMP7.Assembly.ordinary_of_delta`:
+  [Fintype T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [3515/4645] Built Lean_Code.Proofs.B175.Data (6.7s)
+info: Lean_Code/Proofs/B175/Data.lean:81:0: 'CFMPA.B175.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3516/4645] Built Lean_Code.Foundations.Descent.IdealCover (4.6s)
+✔ [3517/4645] Built Lean_Code.Foundations.Descent.WallEstimate (5.1s)
+✔ [3518/4645] Built Lean_Code.Proofs.Cover.NoFlip (4.6s)
+✔ [3519/4645] Built Lean_Code.Proofs.Sharp.Regular (4.4s)
+✔ [3520/4645] Built Lean_Code.Foundations.Winding.SupportContacts (4.8s)
+✔ [3521/4645] Built Lean_Code.Proofs.Volume.AreaMetric (5.2s)
+✔ [3522/4645] Built Lean_Code.Foundations.Geometry.TopOrientAffine (5.2s)
+✔ [3523/4645] Built Lean_Code.Proofs.Hessian.Origin (5.8s)
+✔ [3524/4645] Built Lean_Code.Proofs.Volume.Qua (5.1s)
+✔ [3525/4645] Built Lean_Code.Proofs.Hessian.EdgeRegular (4.4s)
+✔ [3526/4645] Built Lean_Code.Foundations.Flow.Front (5.6s)
+✔ [3527/4645] Built Lean_Code.Proofs.Hessian.Taylor (6.4s)
+⚠ [3528/4645] Built Lean_Code.Proofs.Family.Lengths (4.9s)
+warning: Lean_Code/Proofs/Family/Lengths.lean:11:0: automatically included section variable(s) unused in theorem `CFMPA.Family.lengths_at`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Lean_Code/Proofs/Family/Lengths.lean:23:0: automatically included section variable(s) unused in theorem `CFMPA.Family.lengths_pos`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [3529/4645] Built Lean_Code.Foundations.Assembly.Sources (3.7s)
+✔ [3530/4645] Built Lean_Code.Foundations.Geometry.ExternalAtlas (4.4s)
+✔ [3531/4645] Built Lean_Code.Foundations.Winding.Support (6.0s)
+✔ [3532/4645] Built Lean_Code.Foundations.Annulus.Packing (4.7s)
+✔ [3533/4645] Built Lean_Code.Foundations.Combinatorics.Development (5.4s)
+⚠ [3534/4645] Built Lean_Code.Foundations.Assembly.Rigid (4.4s)
+warning: Lean_Code/Foundations/Assembly/Rigid.lean:61:0: automatically included section variable(s) unused in theorem `CFMP7.Assembly.develops`:
+  [Fintype T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [3535/4645] Built Lean_Code.Proofs.B175.Fiber (4.7s)
+✔ [3536/4645] Built Lean_Code.Foundations.Geometry.Concentric (6.1s)
+✔ [3537/4645] Built Lean_Code.Foundations.Winding.RelativeChains (7.7s)
+✔ [3538/4645] Built Lean_Code.Proofs.B175.One (5.8s)
+✔ [3539/4645] Built Lean_Code.Proofs.B175.OneBox (6.5s)
+✔ [3540/4645] Built Lean_Code.Proofs.Sharp.Puncture (5.1s)
+✔ [3541/4645] Built Lean_Code.Proofs.Local.Interiors (4.9s)
+✔ [3542/4645] Built Lean_Code.Foundations.Geometry.PieceChart (7.8s)
+✔ [3543/4645] Built Lean_Code.Proofs.Cover.Return (5.3s)
+✔ [3544/4645] Built Lean_Code.Proofs.B175.Cert.Rows2 (15s)
+✔ [3545/4645] Built Lean_Code.Proofs.B175.Cert.Rows0 (15s)
+✔ [3546/4645] Built Lean_Code.Proofs.Sharp.Model (5.1s)
+✔ [3547/4645] Built Lean_Code.Foundations.Geometry.TopOrientPieces (4.8s)
+✔ [3548/4645] Built Lean_Code.Proofs.B175.Cert.Rows4 (16s)
+✔ [3549/4645] Built Lean_Code.Proofs.B175.Cert.Rows1 (16s)
+✔ [3550/4645] Built Lean_Code.Proofs.Hessian.Positive (4.6s)
+✔ [3551/4645] Built Lean_Code.Proofs.Volume.AreaAngle (6.0s)
+✔ [3552/4645] Built Lean_Code.Foundations.Geometry.DevelopBound (8.5s)
+✔ [3553/4645] Built Lean_Code.Foundations.Descent.CapPacking (6.8s)
+✔ [3554/4645] Built Lean_Code.Proofs.Hessian.Correction (5.0s)
+✔ [3555/4645] Built Lean_Code.Foundations.Flow.Selection (4.2s)
+✔ [3556/4645] Built Lean_Code.Foundations.Combinatorics.Construction (14s)
+✔ [3557/4645] Built Lean_Code.Proofs.B175.Cert.Rows3 (17s)
+✔ [3558/4645] Built Lean_Code.Foundations.Annulus.PlaneIntegral (3.3s)
+✔ [3559/4645] Built Lean_Code.Foundations.Assembly.Exhaust (4.8s)
+✔ [3560/4645] Built Lean_Code.Proofs.Local.Contract (6.6s)
+✔ [3561/4645] Built Lean_Code.Foundations.Annulus.Chart (3.6s)
+✔ [3562/4645] Built Lean_Code.Foundations.Flow.Evolution (4.1s)
+✔ [3563/4645] Built Lean_Code.Proofs.Quant.Propagation (19s)
+✔ [3564/4645] Built Lean_Code.Foundations.Combinatorics.Component (3.8s)
+✔ [3565/4645] Built Lean_Code.Proofs.Hessian.Surface (2.0s)
+✔ [3566/4645] Built Lean_Code.Proofs.B175.Paper (10s)
+✔ [3567/4645] Built Lean_Code.Foundations.Winding.RelativeIncidence (3.5s)
+ℹ [3568/4645] Built Lean_Code.Proofs.B175.Degree (3.6s)
+info: Lean_Code/Proofs/B175/Degree.lean:16:0: 'CFMPA.B175.checkDegree_ok' depends on axioms: [propext, Quot.sound]
+✔ [3569/4645] Built Lean_Code.Proofs.Sharp.Homeo (3.9s)
+✔ [3570/4645] Built Lean_Code.Proofs.Local.OpenMeasure (3.3s)
+✔ [3571/4645] Built Lean_Code.Proofs.Cover.Converse (3.4s)
+✔ [3572/4645] Built Lean_Code.Proofs.Local.SegmentSide (3.2s)
+✔ [3573/4645] Built Lean_Code.Foundations.Winding.Axial (4.4s)
+✔ [3574/4645] Built Lean_Code.Proofs.Sharp.Parabolic (3.4s)
+ℹ [3575/4645] Built Lean_Code.Proofs.B175.Left (5.4s)
+info: Lean_Code/Proofs/B175/Left.lean:58:0: 'CFMPA.B175.checkLeft_ok' depends on axioms: [propext, Quot.sound]
+✔ [3576/4645] Built Lean_Code.Proofs.Volume.DirMetric (3.0s)
+✔ [3577/4645] Built Lean_Code.Proofs.B175.Simple (5.9s)
+✔ [3578/4645] Built Lean_Code.Proofs.Hessian.DirDisk (3.9s)
+✔ [3579/4645] Built Lean_Code.Foundations.Geometry.TopOrientSeam (3.5s)
+ℹ [3580/4645] Built Lean_Code.Proofs.B175.Right (5.9s)
+info: Lean_Code/Proofs/B175/Right.lean:163:0: 'CFMPA.B175.checkRight_ok' depends on axioms: [propext, Quot.sound]
+✔ [3581/4645] Built Lean_Code.Proofs.Volume.TangentRay (3.5s)
+✔ [3582/4645] Built Lean_Code.Foundations.Geometry.FaceFrame (5.2s)
+✔ [3583/4645] Built Lean_Code.Proofs.Descent.DirPair (4.3s)
+✔ [3584/4645] Built Lean_Code.Proofs.Global.Line (4.1s)
+✔ [3585/4645] Built Lean_Code.Proofs.B175.Cert.Proof (3.1s)
+✔ [3586/4645] Built Lean_Code.Foundations.Combinatorics.Enlarge (3.4s)
+ℹ [3587/4645] Built Lean_Code.Proofs.B175.Tree (7.1s)
+info: Lean_Code/Proofs/B175/Tree.lean:58:0: 'CFMPA.B175.checkTree_ok' depends on axioms: [propext, Quot.sound]
+✔ [3588/4645] Built Lean_Code.Foundations.Annulus.PlanePacking (3.0s)
+✔ [3589/4645] Built Lean_Code.Foundations.Flow.ReducedStages (3.7s)
+✔ [3590/4645] Built Lean_Code.Foundations.Descent.LogCarpet (3.7s)
+✔ [3591/4645] Built Lean_Code.Proofs.Hessian.Inverse (4.4s)
+✔ [3592/4645] Built Lean_Code.Foundations.Flow.Handoff (3.0s)
+✔ [3593/4645] Built Lean_Code.Proofs.Hessian.RemovePoints (2.8s)
+✔ [3594/4645] Built Lean_Code.Proofs.Hessian.Matrices (5.9s)
+✔ [3595/4645] Built Lean_Code.Foundations.Flow.PortMatching (3.5s)
+✔ [3596/4645] Built Lean_Code.Proofs.B175.Core (2.9s)
+✔ [3597/4645] Built Lean_Code.Foundations.Combinatorics.Monodromy (3.3s)
+✔ [3598/4645] Built Lean_Code.Foundations.Flow.SingleRoutes (4.1s)
+✔ [3599/4645] Built Lean_Code.Proofs.Global.LinkFace (5.5s)
+✔ [3600/4645] Built Lean_Code.Foundations.Geometry.AxisDisks (4.5s)
+✔ [3601/4645] Built Lean_Code.Foundations.Winding.RelativeFill (3.6s)
+✔ [3602/4645] Built Lean_Code.Proofs.Cover.Cycle (2.0s)
+✔ [3603/4645] Built Lean_Code.Foundations.Annulus.Handoff (4.8s)
+✔ [3604/4645] Built Lean_Code.Proofs.Sharp.Seam (3.9s)
+✔ [3605/4645] Built Lean_Code.Proofs.Local.Star (3.7s)
+✔ [3606/4645] Built Lean_Code.Proofs.Local.GluedArea (4.2s)
+ℹ [3607/4645] Built Lean_Code.Interfaces.Circuit (4.1s)
+info: Lean_Code/Interfaces/Circuit.lean:89:0: 'CFMPA.Review.Circuit.exists_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Circuit.lean:90:0: 'CFMPA.Review.Circuit.fixesEnds_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3608/4645] Built Lean_Code.Foundations.Winding.StarSum (5.2s)
+✔ [3609/4645] Built Lean_Code.Foundations.Winding.PackingFrame (4.3s)
+✔ [3610/4645] Built Lean_Code.Proofs.Global.ConeAngle (3.4s)
+✔ [3611/4645] Built Lean_Code.Proofs.Hessian.DirMatch (3.8s)
+✔ [3612/4645] Built Lean_Code.Foundations.Winding.SectorCone (4.6s)
+✔ [3613/4645] Built Lean_Code.Foundations.Descent.IdealRay (16s)
+✔ [3614/4645] Built Lean_Code.Proofs.Sharp.Bisectors (3.9s)
+✔ [3615/4645] Built Lean_Code.Proofs.Hessian.DirCell (3.9s)
+ℹ [3616/4645] Built Lean_Code.Proofs.B175.Tag (11s)
+info: Lean_Code/Proofs/B175/Tag.lean:106:0: 'CFMPA.B175.checkTag_ok' depends on axioms: [propext, Quot.sound]
+✔ [3617/4645] Built Lean_Code.Proofs.Global.Rectangle (3.5s)
+✔ [3618/4645] Built Lean_Code.Proofs.Hessian.Cauchy (3.3s)
+✔ [3619/4645] Built Lean_Code.Foundations.Geometry.Seam (3.7s)
+✔ [3620/4645] Built Lean_Code.Proofs.Volume.Chord (3.0s)
+✔ [3621/4645] Built Lean_Code.Foundations.Geometry.DevelopLayout (9.3s)
+✔ [3622/4645] Built Lean_Code.Foundations.Geometry.TopOrientRecovery (4.9s)
+✔ [3623/4645] Built Lean_Code.Proofs.Sharp.Triangle (3.8s)
+✔ [3624/4645] Built Lean_Code.Proofs.Volume.Minor (3.1s)
+✔ [3625/4645] Built Lean_Code.Proofs.Descent.DirVertex (4.4s)
+✔ [3626/4645] Built Lean_Code.Proofs.Global.Density (4.8s)
+✔ [3627/4645] Built Lean_Code.Foundations.Descent.LineGaps (4.0s)
+✔ [3628/4645] Built Lean_Code.Proofs.Family.ConeAxis (6.4s)
+✔ [3629/4645] Built Lean_Code.Proofs.Hessian.Normal (3.5s)
+✔ [3630/4645] Built Lean_Code.Proofs.Quant.Turn (5.5s)
+✔ [3631/4645] Built Lean_Code.Foundations.Flow.LinkSeeds (3.6s)
+✔ [3632/4645] Built Lean_Code.Proofs.Global.LinkAxis (3.3s)
+✔ [3633/4645] Built Lean_Code.Foundations.Flow.SuccessorMass (4.3s)
+✔ [3634/4645] Built Lean_Code.Proofs.Cover.Spoke (3.5s)
+✔ [3635/4645] Built Lean_Code.Proofs.Sharp.Mate (3.5s)
+✔ [3636/4645] Built Lean_Code.Foundations.Annulus.ContactsFromAxes (3.8s)
+✔ [3637/4645] Built Lean_Code.Foundations.Assembly.Reduction (3.9s)
+✔ [3638/4645] Built Lean_Code.Proofs.Local.AreaChart (3.3s)
+✔ [3639/4645] Built Lean_Code.Proofs.Sharp.Branch (4.7s)
+ℹ [3640/4645] Built Lean_Code.Interfaces.Affine (3.9s)
+info: Lean_Code/Interfaces/Affine.lean:101:0: 'CFMPA.Review.FaceData.unique' depends on axioms: [propext, Quot.sound]
+info: Lean_Code/Interfaces/Affine.lean:102:0: 'CFMPA.Review.FaceData.affine_on_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Affine.lean:103:0: 'CFMPA.Review.FaceData.affine_omitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Affine.lean:104:0: 'CFMPA.Review.FaceData.realizable_of_expected' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3641/4645] Built Lean_Code.Foundations.Descent.IdealRatio (3.6s)
+✔ [3642/4645] Built Lean_Code.Foundations.Flow.ActiveGaps (5.7s)
+✔ [3643/4645] Built Lean_Code.Proofs.Local.Polygon (4.4s)
+✔ [3644/4645] Built Lean_Code.Proofs.Hessian.DirPoly (3.9s)
+✔ [3645/4645] Built Lean_Code.Foundations.Winding.ShellStep (5.2s)
+✔ [3646/4645] Built Lean_Code.Foundations.Descent.KleinMetric (4.1s)
+✔ [3647/4645] Built Lean_Code.Proofs.Global.ConeCircle (4.4s)
+ℹ [3648/4645] Built Lean_Code.Proofs.B175.Edges (3.5s)
+info: Lean_Code/Proofs/B175/Edges.lean:95:0: 'CFMPA.B175.weight_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Proofs/B175/Edges.lean:96:0: 'CFMPA.B175.degree_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Proofs/B175/Edges.lean:97:0: 'CFMPA.B175.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Proofs/B175/Edges.lean:98:0: 'CFMPA.B175.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Proofs/B175/Edges.lean:99:0: 'CFMPA.B175.regular_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Proofs/B175/Edges.lean:100:0: 'CFMPA.B175.sum_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3649/4645] Built Lean_Code.Foundations.Winding.Bary (4.0s)
+✔ [3650/4645] Built Lean_Code.Foundations.Winding.Cut (3.9s)
+✔ [3651/4645] Built Lean_Code.Foundations.Winding.PlaneCircles (5.0s)
+✔ [3652/4645] Built Lean_Code.Proofs.Hessian.Series (4.1s)
+✔ [3653/4645] Built Lean_Code.Proofs.Volume.Parabolic (4.3s)
+✔ [3654/4645] Built Lean_Code.Proofs.Local.Projective (3.8s)
+✔ [3655/4645] Built Lean_Code.Foundations.Geometry.DevelopCone (3.5s)
+✔ [3656/4645] Built Lean_Code.Foundations.Geometry.FacePatch (4.0s)
+✔ [3657/4645] Built Lean_Code.Interfaces.Germs (3.9s)
+✔ [3658/4645] Built Lean_Code.Foundations.Assembly.Canonical (2.9s)
+✔ [3659/4645] Built Lean_Code.Proofs.Hessian.Response (3.7s)
+✔ [3660/4645] Built Lean_Code.Proofs.Hessian.AtZero (9.3s)
+✔ [3661/4645] Built Lean_Code.Proofs.Global.Potential (4.5s)
+✔ [3662/4645] Built Lean_Code.Foundations.Descent.WallCaps (7.2s)
+✔ [3663/4645] Built Lean_Code.Proofs.Sharp.Sides (3.5s)
+✔ [3664/4645] Built Lean_Code.Proofs.Global.Field (4.6s)
+✔ [3665/4645] Built Lean_Code.Proofs.Local.IdealFrame (5.4s)
+✔ [3666/4645] Built Lean_Code.Foundations.Descent.FluxStep (4.4s)
+✔ [3667/4645] Built Lean_Code.Foundations.Descent.IdealSpan (3.2s)
+✔ [3668/4645] Built Lean_Code.Proofs.Sharp.Opening (3.8s)
+✔ [3669/4645] Built Lean_Code.Proofs.Local.DirMeasure (3.4s)
+✔ [3670/4645] Built Lean_Code.Foundations.Flow.BilledLayers (3.3s)
+✔ [3671/4645] Built Lean_Code.Proofs.Sharp.FanFacts (3.2s)
+✔ [3672/4645] Built Lean_Code.Proofs.Descent.DirIncidence (3.4s)
+✔ [3673/4645] Built Lean_Code.Proofs.Quant.Limit (4.2s)
+✔ [3674/4645] Built Lean_Code.Foundations.Descent.KleinRetract (3.4s)
+✔ [3675/4645] Built Lean_Code.Foundations.Descent.KleinDistortion (3.3s)
+✔ [3676/4645] Built Lean_Code.Proofs.Hessian.DirCover (3.6s)
+✔ [3677/4645] Built Lean_Code.Proofs.Global.LinkDisk (5.1s)
+✔ [3678/4645] Built Lean_Code.Foundations.Winding.ShellConnected (3.4s)
+✔ [3679/4645] Built Lean_Code.Foundations.Winding.ShellExact (3.5s)
+✔ [3680/4645] Built Lean_Code.Foundations.Winding.ShellBoundary (4.0s)
+✔ [3681/4645] Built Lean_Code.Proofs.B175.Counts (2.8s)
+✔ [3682/4645] Built Lean_Code.Foundations.Combinatorics.ShellDegree (3.4s)
+✔ [3683/4645] Built Lean_Code.Proofs.Global.ConeSum (3.7s)
+✔ [3684/4645] Built Lean_Code.Foundations.Assembly.Main (2.9s)
+✔ [3685/4645] Built Lean_Code.Foundations.Winding.FlatCenters (3.5s)
+✔ [3686/4645] Built Lean_Code.Foundations.Winding.ShellPrimitive (5.1s)
+✔ [3687/4645] Built Lean_Code.Foundations.Geometry.QuotientPatch (3.6s)
+✔ [3688/4645] Built Lean_Code.Proofs.Global.Jacobi (3.3s)
+✔ [3689/4645] Built Lean_Code.Proofs.Change (3.6s)
+✔ [3690/4645] Built Lean_Code.Foundations.Winding.ConeDisjoint (4.4s)
+✔ [3691/4645] Built Lean_Code.Proofs.Sharp.Geodesic (3.0s)
+✔ [3692/4645] Built Lean_Code.Foundations.Descent.WallNull (3.8s)
+✔ [3693/4645] Built Lean_Code.Proofs.Hessian.Coercive (3.0s)
+✔ [3694/4645] Built Lean_Code.Foundations.Combinatorics.Window (4.0s)
+✔ [3695/4645] Built Lean_Code.Proofs.Global.Gradient (3.9s)
+✔ [3696/4645] Built Lean_Code.Foundations.Descent.FluxStepArc (3.6s)
+✔ [3697/4645] Built Lean_Code.Proofs.Local.Horosphere (3.9s)
+✔ [3698/4645] Built Lean_Code.Foundations.Geometry.EdgeFrame (4.6s)
+✔ [3699/4645] Built Lean_Code.Foundations.Flow.SuccessorBills (3.1s)
+✔ [3700/4645] Built Lean_Code.Foundations.Winding.CutFrame (5.3s)
+✔ [3701/4645] Built Lean_Code.Foundations.Descent.IdealAction (3.9s)
+✔ [3702/4645] Built Lean_Code.Proofs.Volume.Taylor (21s)
+ℹ [3703/4645] Built Lean_Code.Interfaces.SeamSign (5.4s)
+info: Lean_Code/Interfaces/SeamSign.lean:66:0: 'CFMPA.Review.Germs.seam_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3704/4645] Built Lean_Code.Proofs.Descent.DirCounts (3.3s)
+✔ [3705/4645] Built Lean_Code.Proofs.Quant.Iterations (3.3s)
+✔ [3706/4645] Built Lean_Code.Proofs.Sharp.Paving (3.6s)
+✔ [3707/4645] Built Lean_Code.Proofs.Cover.Throughput (3.7s)
+✔ [3708/4645] Built Lean_Code.Foundations.Winding.ShellPaths (3.3s)
+✔ [3709/4645] Built Lean_Code.Foundations.Assembly.Disks (3.2s)
+✔ [3710/4645] Built Lean_Code.Foundations.Combinatorics.Built (3.3s)
+✔ [3711/4645] Built Lean_Code.Proofs.LengthBudget (4.8s)
+✔ [3712/4645] Built Lean_Code.Proofs.Quant.Radial (4.1s)
+✔ [3713/4645] Built Lean_Code.Foundations.Geometry.FaceDescent (3.2s)
+✔ [3714/4645] Built Lean_Code.Proofs.Global.Cone (4.0s)
+✔ [3715/4645] Built Lean_Code.Foundations.Geometry.DevelopStages (3.5s)
+✔ [3716/4645] Built Lean_Code.Proofs.Global.Box (3.3s)
+✔ [3717/4645] Built Lean_Code.Proofs.Global.Change (3.6s)
+✔ [3718/4645] Built Lean_Code.Foundations.Descent.KleinStep (4.5s)
+✔ [3719/4645] Built Lean_Code.Proofs.Sharp.Measured (3.7s)
+✔ [3720/4645] Built Lean_Code.Proofs.B175.Cert.Bound (3.7s)
+✔ [3721/4645] Built Lean_Code.Foundations.Combinatorics.WindowRead (3.7s)
+✔ [3722/4645] Built Lean_Code.Foundations.Descent.BlockWalls (4.0s)
+✔ [3723/4645] Built Lean_Code.Foundations.Flow.SuccessorReads (3.4s)
+✔ [3724/4645] Built Lean_Code.Proofs.Local.Six (3.7s)
+✔ [3725/4645] Built Lean_Code.Foundations.Descent.IdealDeck (2.0s)
+✔ [3726/4645] Built Lean_Code.Foundations.Geometry.EdgeMatch (3.6s)
+✔ [3727/4645] Built Lean_Code.Foundations.Winding.Flag (3.9s)
+✔ [3728/4645] Built Lean_Code.Foundations.Descent.FluxStepPlane (4.8s)
+✔ [3729/4645] Built Lean_Code.Foundations.Winding.PlanarIndex (6.1s)
+✔ [3730/4645] Built Lean_Code.Foundations.Combinatorics.ShellOrientation (3.1s)
+✔ [3731/4645] Built Lean_Code.Proofs.Cyclic (3.6s)
+✔ [3732/4645] Built Lean_Code.Foundations.Geometry.SlotWidth (5.1s)
+✔ [3733/4645] Built Lean_Code.Proofs.Descent.DirDarts (3.6s)
+✔ [3734/4645] Built Lean_Code.Proofs.Quant.Choices (3.6s)
+✔ [3735/4645] Built Lean_Code.Proofs.Cover.FlowCost (3.7s)
+✔ [3736/4645] Built Lean_Code.Foundations.Geometry.FaceBall (3.3s)
+✔ [3737/4645] Built Lean_Code.Proofs.Sharp.Slice (3.1s)
+ℹ [3738/4645] Built Lean_Code.Interfaces.LocalOrientation (4.8s)
+info: Lean_Code/Interfaces/LocalOrientation.lean:122:0: 'CFMPA.Review.Germs.mid_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/LocalOrientation.lean:123:0: 'CFMPA.Review.Germs.slot_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/LocalOrientation.lean:124:0: 'CFMPA.Review.Germs.noReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3739/4645] Built Lean_Code.Proofs.Global.FixedRegion (3.7s)
+✔ [3740/4645] Built Lean_Code.Proofs.Volume.Fan (11s)
+✔ [3741/4645] Built Lean_Code.Foundations.Combinatorics.Growing (3.3s)
+✔ [3742/4645] Built Lean_Code.Proofs.AnnulusCost (4.1s)
+✔ [3743/4645] Built Lean_Code.Foundations.Winding.CutSum (6.4s)
+ℹ [3744/4645] Built Lean_Code.Proofs.B175.Cert.Residual (3.7s)
+info: Lean_Code/Proofs/B175/Cert/Residual.lean:21:0: 'CFMPA.B175.Cert.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3745/4645] Built Lean_Code.Foundations.Descent.KleinUniform (4.0s)
+✔ [3746/4645] Built Lean_Code.Proofs.Global.CornerChart (4.4s)
+✔ [3747/4645] Built Lean_Code.Proofs.Quant.Star (4.9s)
+✔ [3748/4645] Built Lean_Code.Foundations.Geometry.EdgeAngles (4.2s)
+✔ [3749/4645] Built Lean_Code.Foundations.Winding.CutExtension (3.8s)
+✔ [3750/4645] Built Lean_Code.Foundations.Combinatorics.BuildStep (6.0s)
+⚠ [3751/4645] Built Lean_Code.Foundations.Flow.LocalCharges (11s)
+warning: Lean_Code/Foundations/Flow/LocalCharges.lean:77:0: automatically included section variable(s) unused in theorem `CFMP7.Flow.Schedule.Binary.charges`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [3752/4645] Built Lean_Code.Foundations.Descent.FluxStepSum (3.8s)
+✔ [3753/4645] Built Lean_Code.Foundations.Winding.PlanarFaces (3.5s)
+✔ [3754/4645] Built Lean_Code.Proofs.Cover.Subflow (3.1s)
+✔ [3755/4645] Built Lean_Code.Proofs.Descent.DirEuler (3.4s)
+✔ [3756/4645] Built Lean_Code.Proofs.Quant.Visits (3.4s)
+✔ [3757/4645] Built Lean_Code.Proofs.Sharp.Incidence (2.9s)
+✔ [3758/4645] Built Lean_Code.Proofs.Local.Sector (3.8s)
+✔ [3759/4645] Built Lean_Code.Foundations.Geometry.RegularBall (3.4s)
+✔ [3760/4645] Built Lean_Code.Foundations.Geometry.DevelopLabels (2.9s)
+✔ [3761/4645] Built Lean_Code.Foundations.Combinatorics.RingOrder (3.1s)
+✔ [3762/4645] Built Lean_Code.Foundations.Geometry.EdgeCenter (6.1s)
+✔ [3763/4645] Built Lean_Code.Proofs.Sharp.Star (3.6s)
+✔ [3764/4645] Built Lean_Code.Foundations.Combinatorics.FlagCycle (3.4s)
+⚠ [3765/4645] Built Lean_Code.Proofs.UniformCycle (4.8s)
+warning: Lean_Code/Proofs/UniformCycle.lean:54:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Lean_Code/Proofs/UniformCycle.lean:84:46: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Lean_Code/Proofs/UniformCycle.lean:88:46: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Lean_Code/Proofs/UniformCycle.lean:103:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3766/4645] Built Lean_Code.Proofs.Volume.FanRay (3.8s)
+warning: Lean_Code/Proofs/Volume/FanRay.lean:24:92: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Lean_Code/Proofs/Volume/FanRay.lean:42:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Lean_Code/Proofs/Volume/FanRay.lean:49:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Lean_Code/Proofs/Volume/FanRay.lean:49:60: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3767/4645] Built Lean_Code.Proofs.AnnulusGroup (3.7s)
+ℹ [3768/4645] Built Lean_Code.Interfaces.Hyperboloid (5.2s)
+info: Lean_Code/Interfaces/Hyperboloid.lean:139:0: 'CFMPA.Review.Hyperboloid.polar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Hyperboloid.lean:140:0: 'CFMPA.Review.Hyperboloid.compact_solid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Hyperboloid.lean:141:0: 'CFMPA.Review.Hyperboloid.metric_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3769/4645] Built Lean_Code.Proofs.Family.ConeCoords (4.3s)
+warning: Lean_Code/Proofs/Family/ConeCoords.lean:56:51: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Lean_Code/Proofs/Family/ConeCoords.lean:63:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Lean_Code/Proofs/Family/ConeCoords.lean:63:47: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Lean_Code/Proofs/Family/ConeCoords.lean:67:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Lean_Code/Proofs/Family/ConeCoords.lean:67:47: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Lean_Code/Proofs/Family/ConeCoords.lean:79:79: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3770/4645] Built Lean_Code.Proofs.Global.CornerGlue (3.7s)
+✔ [3771/4645] Built Lean_Code.Proofs.Volume.HalfAngle (4.2s)
+✔ [3772/4645] Built Lean_Code.Foundations.Combinatorics.OrientedConstruction (3.2s)
+⚠ [3773/4645] Built Lean_Code.Proofs.Hessian.Trial (26s)
+warning: Lean_Code/Proofs/Hessian/Trial.lean:74:4: 'change cosh (minus (diag t) i) = cosh (minus (diag t) 0)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [3774/4645] Built Lean_Code.Foundations.Combinatorics.LongConstruction (3.3s)
+✔ [3775/4645] Built Lean_Code.Foundations.Winding.CutRim (4.7s)
+✔ [3776/4645] Built Lean_Code.Foundations.Winding.CutPath (3.9s)
+✔ [3777/4645] Built Lean_Code.Proofs.Quant.Coupling (3.1s)
+✔ [3778/4645] Built Lean_Code.Foundations.Flow.WaistSteps (4.2s)
+✔ [3779/4645] Built Lean_Code.Proofs.Sharp.Balance (3.3s)
+✔ [3780/4645] Built Lean_Code.Foundations.Winding.PlanarFan (3.0s)
+✔ [3781/4645] Built Lean_Code.Foundations.Descent.FluxStepLines (4.6s)
+✔ [3782/4645] Built Lean_Code.Foundations.Geometry.DevelopAdjacent (3.6s)
+✔ [3783/4645] Built Lean_Code.Foundations.Descent.TileAction (3.7s)
+✔ [3784/4645] Built Lean_Code.Foundations.Flow.SingleFront (4.9s)
+✔ [3785/4645] Built Lean_Code.Foundations.Descent.WallSeparation (10s)
+✔ [3786/4645] Built Lean_Code.Proofs.Local.Spoke (4.1s)
+✔ [3787/4645] Built Lean_Code.Proofs.Family.Vertex (3.8s)
+✔ [3788/4645] Built Lean_Code.Proofs.Sharp.QuotStar (3.4s)
+✔ [3789/4645] Built Lean_Code.Foundations.Geometry.EdgeSlice (3.6s)
+✔ [3790/4645] Built Lean_Code.Foundations.Combinatorics.FlagAngle (3.6s)
+✔ [3791/4645] Built Lean_Code.Proofs.AnnulusPair (3.5s)
+✔ [3792/4645] Built Lean_Code.Foundations.Flow.LinkPatch (3.5s)
+✔ [3793/4645] Built Lean_Code.Foundations.Winding.CutEuler (3.6s)
+✔ [3794/4645] Built Lean_Code.Proofs.Volume.Trial (4.1s)
+✔ [3795/4645] Built Lean_Code.Proofs.Family.ConeGerm (4.7s)
+✔ [3796/4645] Built Lean_Code.Proofs.Volume.Displacement (4.4s)
+✔ [3797/4645] Built Lean_Code.Foundations.Combinatorics.AxisPath (7.3s)
+✔ [3798/4645] Built Lean_Code.Proofs.Sharp.Index (3.3s)
+✔ [3799/4645] Built Lean_Code.Proofs.Hessian.Cube (4.5s)
+⚠ [3800/4645] Built Lean_Code.Foundations.Geometry.DevelopFaith (2.0s)
+warning: Lean_Code/Foundations/Geometry/DevelopFaith.lean:78:53: unused variable `hu`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [3801/4645] Built Lean_Code.Foundations.Winding.PlanarStars (3.4s)
+✔ [3802/4645] Built Lean_Code.Foundations.Descent.DevelopedLimit (3.3s)
+✔ [3803/4645] Built Lean_Code.Foundations.Flow.LinkFront (3.6s)
+✔ [3804/4645] Built Lean_Code.Foundations.Geometry.EdgeBelt (3.5s)
+✔ [3805/4645] Built Lean_Code.Foundations.Combinatorics.ReadRing (3.5s)
+✔ [3806/4645] Built Lean_Code.Foundations.Descent.IdealCircle (4.1s)
+✔ [3807/4645] Built Lean_Code.Proofs.AnnulusFlow (3.2s)
+✔ [3808/4645] Built Lean_Code.Foundations.Winding.CutFan (3.7s)
+✔ [3809/4645] Built Lean_Code.Proofs.Family.ConeLift (3.4s)
+✔ [3810/4645] Built Lean_Code.Foundations.Combinatorics.Added (3.4s)
+✔ [3811/4645] Built Lean_Code.Proofs.Hessian.Dual (3.4s)
+✔ [3812/4645] Built Lean_Code.Proofs.Sharp.Propagate (3.5s)
+✔ [3813/4645] Built Lean_Code.Proofs.Volume.Coordinates (3.5s)
+✔ [3814/4645] Built Lean_Code.Proofs.Volume.Ceiling (3.9s)
+✔ [3815/4645] Built Lean_Code.Foundations.Geometry.FaceLift (3.5s)
+✔ [3816/4645] Built Lean_Code.Foundations.Winding.PlanarPerturb (3.4s)
+✔ [3817/4645] Built Lean_Code.Foundations.Flow.StarPositions (3.2s)
+✔ [3818/4645] Built Lean_Code.Foundations.Winding.CutRow (7.0s)
+✔ [3819/4645] Built Lean_Code.Foundations.Combinatorics.GrowingTower (2.9s)
+✔ [3820/4645] Built Lean_Code.Foundations.Flow.LinkCurvature (5.2s)
+✔ [3821/4645] Built Lean_Code.Foundations.Geometry.EdgeTransport (3.3s)
+✔ [3822/4645] Built Lean_Code.Proofs.AnnulusPay (3.4s)
+✔ [3823/4645] Built Lean_Code.Foundations.Descent.KleinExtension (3.7s)
+✔ [3824/4645] Built Lean_Code.Proofs.Volume.Grouping (3.7s)
+✔ [3825/4645] Built Lean_Code.Foundations.Descent.CircleGenerators (3.8s)
+✔ [3826/4645] Built Lean_Code.Proofs.Family.Cone (3.1s)
+✔ [3827/4645] Built Lean_Code.Foundations.Combinatorics.OrientedStep (10s)
+✔ [3828/4645] Built Lean_Code.Proofs.Sharp.Tangent (3.3s)
+✔ [3829/4645] Built Lean_Code.Proofs.Volume.Legendre (3.4s)
+✔ [3830/4645] Built Lean_Code.Foundations.Winding.DiskData (3.2s)
+✔ [3831/4645] Built Lean_Code.Foundations.Assembly.StageSequence (3.1s)
+✔ [3832/4645] Built Lean_Code.Foundations.Flow.HallSeeds (3.6s)
+✔ [3833/4645] Built Lean_Code.Foundations.Combinatorics.WindowMap (3.4s)
+✔ [3834/4645] Built Lean_Code.Foundations.Flow.LinkChords (3.5s)
+✔ [3835/4645] Built Lean_Code.Foundations.Descent.BoundaryMap (2.0s)
+✔ [3836/4645] Built Lean_Code.Foundations.Descent.BoundaryDeck (2.8s)
+✔ [3837/4645] Built Lean_Code.Foundations.Geometry.EdgeInjective (3.6s)
+✔ [3838/4645] Built Lean_Code.Proofs.Hessian.Relabel (4.8s)
+✔ [3839/4645] Built Lean_Code.Proofs.Volume.GroupCharge (3.0s)
+✔ [3840/4645] Built Lean_Code.Proofs.AnnulusTravel (3.7s)
+✔ [3841/4645] Built Lean_Code.Proofs.Sharp.DirArea (3.2s)
+✔ [3842/4645] Built Lean_Code.Foundations.Descent.VisualStep (4.3s)
+✔ [3843/4645] Built Lean_Code.Proofs.Sharp.Lemma72 (3.3s)
+✔ [3844/4645] Built Lean_Code.Foundations.Winding.Bipolar (3.2s)
+✔ [3845/4645] Built Lean_Code.Proofs.Global.SideGerm (3.7s)
+✔ [3846/4645] Built Lean_Code.Foundations.Flow.WaveNode (2.9s)
+✔ [3847/4645] Built Lean_Code.Foundations.Flow.ShortSpokes (3.3s)
+✔ [3848/4645] Built Lean_Code.Foundations.Descent.BoundaryRigid (3.1s)
+✔ [3849/4645] Built Lean_Code.Foundations.Geometry.EdgeDescent (3.3s)
+✔ [3850/4645] Built Lean_Code.Foundations.Descent.AmbientMetric (3.5s)
+✔ [3851/4645] Built Lean_Code.Proofs.Volume.Grouped (3.3s)
+⚠ [3852/4645] Built Lean_Code.Proofs.AnnulusPaths (3.2s)
+warning: Lean_Code/Proofs/AnnulusPaths.lean:62:23: This simp argument is unused:
+  sum_add_distrib
+
+Hint: Omit it from the simp argument list.
+  simp only [← m̵u̵l̵_̵s̵u̵m̵,̵s̵u̵m̵_̵a̵d̵d̵_̵d̵i̵s̵t̵r̵i̵b̵,̵s̵u̵m̵_̵s̵u̵b̵_̵d̵i̵s̵t̵r̵i̵b̵,̵c̵o̵u̵n̵t̵_̵s̵u̵m̵]̵m̲u̲l̲_̲s̲u̲m̲,̲ ̲s̲u̲m̲_̲s̲u̲b̲_̲d̲i̲s̲t̲r̲i̲b̲,̲ ̲c̲o̲u̲n̲t̲_̲s̲u̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lean_Code/Proofs/AnnulusPaths.lean:65:0: automatically included section variable(s) unused in theorem `CFMPA.Annulus.Flow.lam_sum`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [3853/4645] Built Lean_Code.Foundations.Descent.WallRegion (3.6s)
+✔ [3854/4645] Built Lean_Code.Proofs.Hessian.Gradient (4.1s)
+✔ [3855/4645] Built Lean_Code.Foundations.Winding.SphereOrder (2.9s)
+✔ [3856/4645] Built Lean_Code.Proofs.Sharp.Source (3.1s)
+✔ [3857/4645] Built Lean_Code.Foundations.Combinatorics.FanFill (6.0s)
+✔ [3858/4645] Built Lean_Code.Foundations.Flow.WavePeer (3.2s)
+✔ [3859/4645] Built Lean_Code.Foundations.Assembly.BoundaryRoute (3.0s)
+✔ [3860/4645] Built Lean_Code.Foundations.Geometry.EdgeBall (2.9s)
+✔ [3861/4645] Built Lean_Code.Foundations.Flow.ShortControl (3.3s)
+✔ [3862/4645] Built Lean_Code.Foundations.Descent.AmbientProper (2.8s)
+✔ [3863/4645] Built Lean_Code.Foundations.Descent.BoundaryCross (3.5s)
+✔ [3864/4645] Built Lean_Code.Proofs.Global.IsoSpan (3.3s)
+✔ [3865/4645] Built Lean_Code.Foundations.Descent.VisualCenter (3.6s)
+✔ [3866/4645] Built Lean_Code.Proofs.AnnulusProjection (3.5s)
+✔ [3867/4645] Built Lean_Code.Foundations.Descent.WallDomain (3.6s)
+✔ [3868/4645] Built Lean_Code.Proofs.Volume.Positive (3.6s)
+✔ [3869/4645] Built Lean_Code.Foundations.Winding.PeelGraph (3.7s)
+✔ [3870/4645] Built Lean_Code.Foundations.Combinatorics.Gaps (3.6s)
+✔ [3871/4645] Built Lean_Code.Foundations.Flow.WaveFan (3.1s)
+✔ [3872/4645] Built Lean_Code.Foundations.Geometry.OrbitRing (2.8s)
+✔ [3873/4645] Built Lean_Code.Proofs.Sharp.Develop (2.0s)
+✔ [3874/4645] Built Lean_Code.Foundations.Winding.MarkedSurface (4.5s)
+✔ [3875/4645] Built Lean_Code.Foundations.Flow.FiveCode (3.9s)
+✔ [3876/4645] Built Lean_Code.Foundations.Descent.VisualSeparation (3.2s)
+✔ [3877/4645] Built Lean_Code.Proofs.Global.ExtendIso (3.5s)
+✔ [3878/4645] Built Lean_Code.Proofs.Descent.Interpolation (3.4s)
+✔ [3879/4645] Built Lean_Code.Proofs.Local.ClampFTC (3.2s)
+✔ [3880/4645] Built Lean_Code.Foundations.Descent.PlanePairs (5.1s)
+✔ [3881/4645] Built Lean_Code.Proofs.Annulus (4.6s)
+✔ [3882/4645] Built Lean_Code.Foundations.Combinatorics.Roof (3.6s)
+✔ [3883/4645] Built Lean_Code.Foundations.Flow.WaveHop (3.4s)
+✔ [3884/4645] Built Lean_Code.Proofs.Hessian.Germ (3.1s)
+⚠ [3885/4645] Built Lean_Code.Proofs.Sharp.ModelSpace (3.3s)
+warning: Lean_Code/Proofs/Sharp/ModelSpace.lean:15:6: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3886/4645] Built Lean_Code.Foundations.Winding.ShellEuler (17s)
+warning: Lean_Code/Foundations/Winding/ShellEuler.lean:125:29: This simp argument is unused:
+  and_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [̵a̵n̵d̵_̵a̵s̵s̵o̵c̵,̵a̵n̵d̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵a̵n̵d̵_̵c̵o̵m̵m̵,̵n̵e̵_̵c̵o̵m̵m̵]̵[̲a̲n̲d̲_̲a̲s̲s̲o̲c̲,̲ ̲a̲n̲d̲_̲c̲o̲m̲m̲,̲ ̲n̲e̲_̲c̲o̲m̲m̲]̲ at ho
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lean_Code/Foundations/Winding/ShellEuler.lean:125:52: This simp argument is unused:
+  ne_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [and_assoc, ̲and_left_comm, ̲and_comm,̵n̵e̵_̵c̵o̵m̵m̵] at ho
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [3887/4645] Built Lean_Code.Foundations.Winding.SurfaceLinks (3.5s)
+✔ [3888/4645] Built Lean_Code.Proofs.Sharp.UniformRadius (3.6s)
+✔ [3889/4645] Built Lean_Code.Foundations.Combinatorics.SurfaceCard (3.7s)
+✔ [3890/4645] Built Lean_Code.Proofs.Global.GoodChart (3.2s)
+✔ [3891/4645] Built Lean_Code.Foundations.Descent.VisualMiddle (3.5s)
+✔ [3892/4645] Built Lean_Code.Proofs.Descent.SmallBall (3.3s)
+✔ [3893/4645] Built Lean_Code.Foundations.Flow.FiveAngle (4.0s)
+✔ [3894/4645] Built Lean_Code.Foundations.Descent.PairDescent (3.3s)
+✔ [3895/4645] Built Lean_Code.Foundations.Descent.FluxStepMap (3.4s)
+✔ [3896/4645] Built Lean_Code.Foundations.Flow.WaveTransport (3.0s)
+✔ [3897/4645] Built Lean_Code.Foundations.Winding.MarkedOrder (2.9s)
+✔ [3898/4645] Built Lean_Code.Proofs.Sharp.Component (2.9s)
+✔ [3899/4645] Built Lean_Code.Foundations.Winding.ShellFan (3.0s)
+✔ [3900/4645] Built Lean_Code.Foundations.Winding.ShellGraph (3.2s)
+ℹ [3901/4645] Built Lean_Code.Proofs.Volume.SevenAnnulus (4.8s)
+info: Lean_Code/Proofs/Volume/SevenAnnulus.lean:41:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [3902/4645] Built Lean_Code.Foundations.Combinatorics.Expansion (3.6s)
+✔ [3903/4645] Built Lean_Code.Proofs.Global.TransportWall (3.2s)
+✔ [3904/4645] Built Lean_Code.Foundations.Combinatorics.Ridge (4.5s)
+✔ [3905/4645] Built Lean_Code.Foundations.Flow.FiveControl (3.0s)
+✔ [3906/4645] Built Lean_Code.Foundations.Flow.WaveLift (2.0s)
+✔ [3907/4645] Built Lean_Code.Foundations.Descent.WalledLimit (3.6s)
+✔ [3908/4645] Built Lean_Code.Foundations.Descent.AngleLiftStrip (3.6s)
+✔ [3909/4645] Built Lean_Code.Foundations.Winding.ShellCounts (2.8s)
+✔ [3910/4645] Built Lean_Code.Proofs.Sharp.Restriction (3.3s)
+✔ [3911/4645] Built Lean_Code.Foundations.Descent.WallStepAxis (4.8s)
+✔ [3912/4645] Built Lean_Code.Proofs.Global.HalfUnique (3.2s)
+✔ [3913/4645] Built Lean_Code.Foundations.Winding.MixedCorners (4.1s)
+✔ [3914/4645] Built Lean_Code.Foundations.Combinatorics.Collar (3.2s)
+✔ [3915/4645] Built Lean_Code.Foundations.Flow.ExceptionReduction (2.0s)
+✔ [3916/4645] Built Lean_Code.Foundations.Flow.WaveFlag (2.0s)
+✔ [3917/4645] Built Lean_Code.Foundations.Descent.AngleLift (3.2s)
+✔ [3918/4645] Built Lean_Code.Foundations.Descent.WallGeodesic (3.6s)
+✔ [3919/4645] Built Lean_Code.Foundations.Winding.RimRegularity (2.9s)
+✔ [3920/4645] Built Lean_Code.Foundations.Combinatorics.PrivateDegree (3.1s)
+✔ [3921/4645] Built Lean_Code.Foundations.Combinatorics.ExpandCollar (3.2s)
+✔ [3922/4645] Built Lean_Code.Foundations.Descent.WallStepChart (3.8s)
+✔ [3923/4645] Built Lean_Code.Foundations.Flow.ThreeControl (3.8s)
+⚠ [3924/4645] Built Lean_Code.Foundations.Flow.WaveChords (2.9s)
+warning: Lean_Code/Foundations/Flow/WaveChords.lean:63:19: unused variable `hl`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [3925/4645] Built Lean_Code.Proofs.Local.TwinPatch (3.2s)
+✔ [3926/4645] Built Lean_Code.Proofs.Descent.PathMetric (3.3s)
+✔ [3927/4645] Built Lean_Code.Foundations.Descent.PatchGeodesic (3.3s)
+✔ [3928/4645] Built Lean_Code.Proofs.Hessian.Develop (3.3s)
+✔ [3929/4645] Built Lean_Code.Foundations.Winding.Frontier (3.3s)
+✔ [3930/4645] Built Lean_Code.Proofs.Hessian.Support (7.6s)
+✔ [3931/4645] Built Lean_Code.Foundations.Combinatorics.TipDegree (3.1s)
+✔ [3932/4645] Built Lean_Code.Foundations.Assembly.LocalRoute (2.9s)
+✔ [3933/4645] Built Lean_Code.Foundations.Combinatorics.Paint (3.9s)
+✔ [3934/4645] Built Lean_Code.Foundations.Flow.SevenCode (3.4s)
+✔ [3935/4645] Built Lean_Code.Foundations.Flow.WaveClique (3.4s)
+✔ [3936/4645] Built Lean_Code.Foundations.Winding.CutBrief (3.9s)
+✔ [3937/4645] Built Lean_Code.Foundations.Descent.WallStepDisks (4.7s)
+✔ [3938/4645] Built Lean_Code.Foundations.Descent.Overlap (3.4s)
+✔ [3939/4645] Built Lean_Code.Foundations.Descent.WallStepVisual (5.3s)
+✔ [3940/4645] Built Lean_Code.Proofs.Local.TwinMetric (3.5s)
+✔ [3941/4645] Built Lean_Code.Foundations.Winding.PeelSurface (3.1s)
+✔ [3942/4645] Built Lean_Code.Foundations.Winding.FaceCounts (3.0s)
+✔ [3943/4645] Built Lean_Code.Foundations.Combinatorics.PaintMap (3.2s)
+✔ [3944/4645] Built Lean_Code.Foundations.Flow.WaveSeeds (2.9s)
+✔ [3945/4645] Built Lean_Code.Foundations.Combinatorics.PaintTravel (3.5s)
+✔ [3946/4645] Built Lean_Code.Foundations.Winding.CutControl (3.2s)
+✔ [3947/4645] Built Lean_Code.Proofs.Local.Doubling (2.0s)
+✔ [3948/4645] Built Lean_Code.Foundations.Winding.Incident (3.1s)
+✔ [3949/4645] Built Lean_Code.Foundations.Descent.LocalControl (10s)
+✔ [3950/4645] Built Lean_Code.Foundations.Descent.WallStepCarpet (4.7s)
+✔ [3951/4645] Built Lean_Code.Foundations.Flow.WaveNeighbors (3.2s)
+✔ [3952/4645] Built Lean_Code.Foundations.Combinatorics.PaintFan (3.0s)
+✔ [3953/4645] Built Lean_Code.Foundations.Assembly.ShellRoute (2.7s)
+✔ [3954/4645] Built Lean_Code.Foundations.Flow.SevenCorners (7.0s)
+✔ [3955/4645] Built Lean_Code.Foundations.Winding.ShellPacking (2.7s)
+✔ [3956/4645] Built Lean_Code.Foundations.Descent.BlockControl (3.0s)
+✔ [3957/4645] Built Lean_Code.Foundations.Combinatorics.PaintHinge (3.3s)
+✔ [3958/4645] Built Lean_Code.Foundations.Flow.WaveOptions (3.5s)
+✔ [3959/4645] Built Lean_Code.Foundations.Flow.SevenBound (3.3s)
+✔ [3960/4645] Built Lean_Code.Foundations.Descent.WallStepMap (5.0s)
+✔ [3961/4645] Built Lean_Code.Foundations.Descent.UniformScalar (3.6s)
+⚠ [3962/4645] Built Lean_Code.Foundations.Descent.Round (10s)
+warning: Lean_Code/Foundations/Descent/Round.lean:14:5: unused variable `hx`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [3963/4645] Built Lean_Code.Foundations.Flow.WaveLayout (3.2s)
+✔ [3964/4645] Built Lean_Code.Foundations.Flow.NestedControl (3.1s)
+✔ [3965/4645] Built Lean_Code.Foundations.Descent.WallStepData (3.3s)
+✔ [3966/4645] Built Lean_Code.Foundations.Descent.ChangeControl (3.3s)
+✔ [3967/4645] Built Lean_Code.Foundations.Descent.MixedCover (4.6s)
+✔ [3968/4645] Built Lean_Code.Foundations.Geometry.ClosedAtlas (3.3s)
+✔ [3969/4645] Built Lean_Code.Foundations.Flow.DoubleStepGeometry (2.8s)
+✔ [3970/4645] Built Lean_Code.Foundations.Flow.ShellCritical (2.6s)
+⚠ [3971/4645] Built Lean_Code.Foundations.Flow.SingleStepProjection (3.2s)
+warning: Lean_Code/Foundations/Flow/SingleStepProjection.lean:56:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3972/4645] Built Lean_Code.Foundations.Combinatorics.ShellPath (26s)
+✔ [3973/4645] Built Lean_Code.Foundations.Descent.FillHoles (3.4s)
+✔ [3974/4645] Built Lean_Code.Proofs.Descent.Morphism (3.0s)
+✔ [3975/4645] Built Lean_Code.Foundations.Assembly.ClosedRoute (3.3s)
+✔ [3976/4645] Built Lean_Code.Proofs.Sharp.Round (3.3s)
+✔ [3977/4645] Built Lean_Code.Foundations.Descent.FormGap (3.0s)
+✔ [3978/4645] Built Lean_Code.Foundations.Combinatorics.ShortCollar (2.7s)
+✔ [3979/4645] Built Lean_Code.Foundations.Flow.SingleStepLayer (3.1s)
+✔ [3980/4645] Built Lean_Code.Foundations.Flow.DoubleStepArms (4.1s)
+✔ [3981/4645] Built Lean_Code.Foundations.Assembly.WindowLimit (2.8s)
+✔ [3982/4645] Built Lean_Code.Proofs.Descent.ProjectedAtlas (3.1s)
+✔ [3983/4645] Built Lean_Code.Foundations.Descent.GapBound (3.1s)
+✔ [3984/4645] Built Lean_Code.Foundations.Combinatorics.StepPaint (3.6s)
+✔ [3985/4645] Built Lean_Code.Foundations.Flow.SingleStepFresh (3.2s)
+✔ [3986/4645] Built Lean_Code.Foundations.Combinatorics.PortBoundary (3.5s)
+✔ [3987/4645] Built Lean_Code.Proofs.Descent.Double (2.0s)
+✔ [3988/4645] Built Lean_Code.Proofs.Sharp.Charts (6.1s)
+✔ [3989/4645] Built Lean_Code.Foundations.Descent.GapMetric (3.3s)
+✔ [3990/4645] Built Lean_Code.Foundations.Flow.DoubleStepSchedule (5.5s)
+✔ [3991/4645] Built Lean_Code.Foundations.Flow.SingleStepCorner (3.5s)
+✔ [3992/4645] Built Lean_Code.Foundations.Combinatorics.FlowCollar (3.5s)
+✔ [3993/4645] Built Lean_Code.Foundations.Combinatorics.PortBoundarySides (3.5s)
+✔ [3994/4645] Built Lean_Code.Foundations.Combinatorics.StepChain (3.6s)
+✔ [3995/4645] Built Lean_Code.Proofs.Cover.Slits (3.1s)
+✔ [3996/4645] Built Lean_Code.Foundations.Descent.BlockComparison (3.1s)
+✔ [3997/4645] Built Lean_Code.Foundations.Flow.DoubleStepLayout (3.5s)
+✔ [3998/4645] Built Lean_Code.Foundations.Combinatorics.Stone (2.0s)
+✔ [3999/4645] Built Lean_Code.Foundations.Flow.SingleStepShared (3.4s)
+✔ [4000/4645] Built Lean_Code.Foundations.Combinatorics.PortBoundaryTips (3.3s)
+✔ [4001/4645] Built Lean_Code.Foundations.Combinatorics.FlowCollarStep (3.4s)
+✔ [4002/4645] Built Lean_Code.Foundations.Combinatorics.SeedStar (3.7s)
+✔ [4003/4645] Built Lean_Code.Foundations.Combinatorics.StepOrder (3.7s)
+✔ [4004/4645] Built Lean_Code.Proofs.Cover.SlitLift (3.2s)
+✔ [4005/4645] Built Lean_Code.Foundations.Descent.Tile (3.4s)
+✔ [4006/4645] Built Lean_Code.Foundations.Flow.DoubleStepCharges (3.4s)
+✔ [4007/4645] Built Lean_Code.Foundations.Combinatorics.StoneOrbit (3.4s)
+✔ [4008/4645] Built Lean_Code.Foundations.Flow.SingleStepPaths (3.2s)
+✔ [4009/4645] Built Lean_Code.Foundations.Combinatorics.OrderedControl (2.9s)
+✔ [4010/4645] Built Lean_Code.Proofs.Quant.Track (3.3s)
+✔ [4011/4645] Built Lean_Code.Foundations.Combinatorics.StepWindow (3.4s)
+✔ [4012/4645] Built Lean_Code.Foundations.Combinatorics.SeedStarDouble (3.4s)
+✔ [4013/4645] Built Lean_Code.Proofs.Cover.Section (3.4s)
+✔ [4014/4645] Built Lean_Code.Proofs.Volume.StraightData (3.3s)
+✔ [4015/4645] Built Lean_Code.Foundations.Descent.TileFinite (3.7s)
+✔ [4016/4645] Built Lean_Code.Foundations.Flow.DoubleStepReopen (3.3s)
+✔ [4017/4645] Built Lean_Code.Foundations.Combinatorics.StoneGallery (3.3s)
+✔ [4018/4645] Built Lean_Code.Foundations.Flow.SingleStepFrame (3.3s)
+✔ [4019/4645] Built Lean_Code.Proofs.Quant.Begin (3.3s)
+✔ [4020/4645] Built Lean_Code.Proofs.Cover.Lane (4.5s)
+✔ [4021/4645] Built Lean_Code.Foundations.Geometry.DevelopTiles (6.0s)
+✔ [4022/4645] Built Lean_Code.Proofs.Descent.StraightTile (2.0s)
+✔ [4023/4645] Built Lean_Code.Foundations.Descent.TileMap (3.1s)
+✔ [4024/4645] Built Lean_Code.Proofs.Volume.StraightCone (3.5s)
+✔ [4025/4645] Built Lean_Code.Foundations.Combinatorics.Recenter (3.1s)
+✔ [4026/4645] Built Lean_Code.Foundations.Flow.DoubleStep (3.6s)
+⚠ [4027/4645] Built Lean_Code.Foundations.Flow.SingleStepSeed (3.3s)
+warning: Lean_Code/Foundations/Flow/SingleStepSeed.lean:51:0: automatically included section variable(s) unused in theorem `CFMP7.Flow.Wave.Start.line`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [4028/4645] Built Lean_Code.Proofs.Cover.Layers (3.4s)
+✔ [4029/4645] Built Lean_Code.Proofs.Quant.Program (3.5s)
+✔ [4030/4645] Built Lean_Code.Proofs.Hessian.Belt (3.7s)
+✔ [4031/4645] Built Lean_Code.Proofs.Cover.Spur (3.2s)
+✔ [4032/4645] Built Lean_Code.Foundations.Geometry.DevelopRead (3.1s)
+✔ [4033/4645] Built Lean_Code.Foundations.Descent.TileDeck (3.4s)
+✔ [4034/4645] Built Lean_Code.Proofs.Volume.StraightPoint (3.4s)
+✔ [4035/4645] Built Lean_Code.Foundations.Flow.SingleStep (3.1s)
+✔ [4036/4645] Built Lean_Code.Proofs.Cover.Projection (3.2s)
+✔ [4037/4645] Built Lean_Code.Proofs.Quant.Overlap (3.4s)
+✔ [4038/4645] Built Lean_Code.Proofs.Cover.Stellar (3.0s)
+✔ [4039/4645] Built Lean_Code.Proofs.Cover.Ends (3.3s)
+✔ [4040/4645] Built Lean_Code.Foundations.Flow.DoubleNextRates (5.1s)
+✔ [4041/4645] Built Lean_Code.Proofs.Hessian.Spokes (4.4s)
+✔ [4042/4645] Built Lean_Code.Foundations.Descent.TileBasis (3.4s)
+✔ [4043/4645] Built Lean_Code.Proofs.Cover.Growth (3.1s)
+✔ [4044/4645] Built Lean_Code.Foundations.Descent.GenericSegment (3.8s)
+✔ [4045/4645] Built Lean_Code.Proofs.Volume.Straight (3.7s)
+✔ [4046/4645] Built Lean_Code.Proofs.Quant.Encounter (3.2s)
+✔ [4047/4645] Built Lean_Code.Proofs.Cover.Diagonal (3.4s)
+✔ [4048/4645] Built Lean_Code.Proofs.Cover.Track (3.5s)
+✔ [4049/4645] Built Lean_Code.Foundations.Flow.SingleNextTicket (4.0s)
+✔ [4050/4645] Built Lean_Code.Proofs.Hessian.GapStart (3.2s)
+✔ [4051/4645] Built Lean_Code.Foundations.Descent.TileTransfer (2.7s)
+✔ [4052/4645] Built Lean_Code.Foundations.Descent.TileAcross (3.2s)
+✔ [4053/4645] Built Lean_Code.Proofs.Cover.Occurrences (2.9s)
+✔ [4054/4645] Built Lean_Code.Proofs.Volume.Classify (3.2s)
+✔ [4055/4645] Built Lean_Code.Proofs.Quant.Across (2.0s)
+✔ [4056/4645] Built Lean_Code.Foundations.Descent.ConeUnion (3.9s)
+✔ [4057/4645] Built Lean_Code.Proofs.Cover.Fans (3.2s)
+✔ [4058/4645] Built Lean_Code.Foundations.Combinatorics.RecenterEdge (10s)
+✔ [4059/4645] Built Lean_Code.Foundations.Flow.SingleNextBills (4.3s)
+✔ [4060/4645] Built Lean_Code.Proofs.Cover.Truncated (3.4s)
+✔ [4061/4645] Built Lean_Code.Proofs.Quant.Advance (2.7s)
+✔ [4062/4645] Built Lean_Code.Foundations.Flow.DoubleNextLedger (8.1s)
+✔ [4063/4645] Built Lean_Code.Proofs.Cover.Quadrilaterals (2.9s)
+✔ [4064/4645] Built Lean_Code.Foundations.Descent.TileStar (3.4s)
+✔ [4065/4645] Built Lean_Code.Foundations.Combinatorics.RecenterTransfer (3.3s)
+✔ [4066/4645] Built Lean_Code.Proofs.Cover.Near (3.1s)
+✔ [4067/4645] Built Lean_Code.Foundations.Flow.SingleNextSeed (3.5s)
+✔ [4068/4645] Built Lean_Code.Proofs.Quant.Root (3.4s)
+✔ [4069/4645] Built Lean_Code.Proofs.Cover.Panels (3.5s)
+✔ [4070/4645] Built Lean_Code.Foundations.Flow.DoubleNextSlots (3.4s)
+✔ [4071/4645] Built Lean_Code.Foundations.Descent.TilePropagate (3.4s)
+✔ [4072/4645] Built Lean_Code.Proofs.Cover.Transfer (3.8s)
+✔ [4073/4645] Built Lean_Code.Foundations.Combinatorics.FollowEdge (3.2s)
+✔ [4074/4645] Built Lean_Code.Foundations.Flow.SeedPanelOrigin (3.3s)
+✔ [4075/4645] Built Lean_Code.Proofs.Cover.Peel (5.3s)
+✔ [4076/4645] Built Lean_Code.Proofs.Cover.System (3.3s)
+✔ [4077/4645] Built Lean_Code.Proofs.Quant.Tower (2.9s)
+✔ [4078/4645] Built Lean_Code.Foundations.Flow.SingleNextRing (3.7s)
+✔ [4079/4645] Built Lean_Code.Proofs.Cover.Exhaust (3.4s)
+✔ [4080/4645] Built Lean_Code.Foundations.Flow.DoubleNextPaths (3.7s)
+✔ [4081/4645] Built Lean_Code.Proofs.Cover.Subdivision (3.2s)
+✔ [4082/4645] Built Lean_Code.Foundations.Descent.TileCover (3.3s)
+✔ [4083/4645] Built Lean_Code.Foundations.Flow.SeedPanelOrder (3.4s)
+✔ [4084/4645] Built Lean_Code.Proofs.Cover.Attach (3.3s)
+✔ [4085/4645] Built Lean_Code.Proofs.Cover.Sheets (3.2s)
+✔ [4086/4645] Built Lean_Code.Proofs.Cover.LocalFinite (3.0s)
+✔ [4087/4645] Built Lean_Code.Foundations.Flow.SingleNextWall (3.6s)
+✔ [4088/4645] Built Lean_Code.Foundations.Descent.TilePacking (3.2s)
+✔ [4089/4645] Built Lean_Code.Foundations.Flow.DoubleNextJump (3.3s)
+✔ [4090/4645] Built Lean_Code.Proofs.Descent.Development (3.5s)
+✔ [4091/4645] Built Lean_Code.Foundations.Flow.SeedPanel (3.3s)
+✔ [4092/4645] Built Lean_Code.Proofs.Quant.Cone (3.7s)
+✔ [4093/4645] Built Lean_Code.Proofs.Cover.Moves (4.3s)
+✔ [4094/4645] Built Lean_Code.Proofs.Cover.Shell (3.6s)
+✔ [4095/4645] Built Lean_Code.Proofs.Quant.Style (6.2s)
+✔ [4096/4645] Built Lean_Code.Proofs.Cover.Coordinates (3.3s)
+✔ [4097/4645] Built Lean_Code.Foundations.Descent.TileMembers (2.7s)
+⚠ [4098/4645] Built Lean_Code.Foundations.Descent.WallStep (3.0s)
+warning: Lean_Code/Foundations/Descent/WallStep.lean:72:0: automatically included section variable(s) unused in theorem `CFMP7.Assembly.Lifts.MarkedCarpets.closed`:
+  [Nonempty T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [4099/4645] Built Lean_Code.Foundations.Flow.SingleNextSite (3.6s)
+✔ [4100/4645] Built Lean_Code.Proofs.Cover.Reindex (3.3s)
+✔ [4101/4645] Built Lean_Code.Proofs.Quant.Share (3.1s)
+✔ [4102/4645] Built Lean_Code.Proofs.Cover.Tiles (3.2s)
+✔ [4103/4645] Built Lean_Code.Proofs.Global.LayerBall (3.8s)
+✔ [4104/4645] Built Lean_Code.Foundations.Geometry.DevelopPair (2.8s)
+✔ [4105/4645] Built Lean_Code.Foundations.Descent.FluxStepMarked (2.8s)
+✔ [4106/4645] Built Lean_Code.Foundations.Flow.DoubleNextSeed (6.7s)
+✔ [4107/4645] Built Lean_Code.Proofs.Cover.Front (3.0s)
+✔ [4108/4645] Built Lean_Code.Proofs.Cover.ActualFlow (3.1s)
+✔ [4109/4645] Built Lean_Code.Proofs.RadialTable (3.6s)
+✔ [4110/4645] Built Lean_Code.Proofs.Quant.Axis (7.9s)
+✔ [4111/4645] Built Lean_Code.Foundations.Assembly.FullFaces (2.0s)
+✔ [4112/4645] Built Lean_Code.Proofs.Quant.Stable (4.1s)
+✔ [4113/4645] Built Lean_Code.Foundations.Descent.DeckLift (3.3s)
+✔ [4114/4645] Built Lean_Code.Foundations.Descent.AngleLiftMarked (3.2s)
+✔ [4115/4645] Built Lean_Code.Foundations.Descent.MixedCoords (3.5s)
+✔ [4116/4645] Built Lean_Code.Foundations.Flow.DoubleNext (3.5s)
+✔ [4117/4645] Built Lean_Code.Foundations.Flow.PanelModeLabels (3.5s)
+✔ [4118/4645] Built Lean_Code.Proofs.Cover.CenterFlow (3.2s)
+✔ [4119/4645] Built Lean_Code.Foundations.Geometry.FaceLiftPair (2.7s)
+✔ [4120/4645] Built Lean_Code.Proofs.Cover.Incidence (6.7s)
+✔ [4121/4645] Built Lean_Code.Proofs.Quant.Paths (3.3s)
+✔ [4122/4645] Built Lean_Code.Proofs.Quant.Kernel (2.0s)
+✔ [4123/4645] Built Lean_Code.Foundations.Descent.MixedApply (3.2s)
+ℹ [4124/4645] Built Lean_Code.Proofs.RadialMass (4.4s)
+info: Lean_Code/Proofs/RadialMass.lean:55:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [4125/4645] Built Lean_Code.Foundations.Flow.SinglePinsPaths (3.5s)
+✔ [4126/4645] Built Lean_Code.Proofs.Cover.Positions (2.0s)
+✔ [4127/4645] Built Lean_Code.Foundations.Flow.RiseMenu (4.0s)
+✔ [4128/4645] Built Lean_Code.Proofs.Cover.Distinct (3.2s)
+✔ [4129/4645] Built Lean_Code.Foundations.Assembly.CheckTower (3.6s)
+✔ [4130/4645] Built Lean_Code.Proofs.Quant.Color (3.2s)
+✔ [4131/4645] Built Lean_Code.Proofs.Cover.Separated (4.0s)
+✔ [4132/4645] Built Lean_Code.Proofs.Quant.Leg (3.7s)
+✔ [4133/4645] Built Lean_Code.Foundations.Assembly.BackcheckWalls (3.0s)
+✔ [4134/4645] Built Lean_Code.Foundations.Flow.SinglePinsPolicy (3.2s)
+✔ [4135/4645] Built Lean_Code.Proofs.Cover.Partition (3.0s)
+✔ [4136/4645] Built Lean_Code.Proofs.Hessian.Tickets (5.5s)
+✔ [4137/4645] Built Lean_Code.Foundations.Flow.RisePrivatePort (3.5s)
+✔ [4138/4645] Built Lean_Code.Proofs.Quant.Dye (2.8s)
+✔ [4139/4645] Built Lean_Code.Foundations.Geometry.DeckRead (3.2s)
+✔ [4140/4645] Built Lean_Code.Proofs.Cover.Gallery (3.3s)
+✔ [4141/4645] Built Lean_Code.Proofs.Hessian.Caps (4.4s)
+✔ [4142/4645] Built Lean_Code.Proofs.Cover.Rotation (3.9s)
+✔ [4143/4645] Built Lean_Code.Foundations.Flow.RiseRead (5.3s)
+✔ [4144/4645] Built Lean_Code.Foundations.Flow.SinglePins (3.2s)
+✔ [4145/4645] Built Lean_Code.Proofs.Cover.FlowBudget (3.5s)
+✔ [4146/4645] Built Lean_Code.Foundations.Assembly.ActualTower (2.8s)
+✔ [4147/4645] Built Lean_Code.Proofs.Cover.Compatible (2.0s)
+✔ [4148/4645] Built Lean_Code.Proofs.Hessian.Initial (4.5s)
+✔ [4149/4645] Built Lean_Code.Proofs.Volume.Swap (4.3s)
+✔ [4150/4645] Built Lean_Code.Foundations.Flow.RisePair (3.8s)
+✔ [4151/4645] Built Lean_Code.Foundations.Flow.RiseDisplay (3.9s)
+✔ [4152/4645] Built Lean_Code.Foundations.Assembly.ActualCarpets (2.0s)
+✔ [4153/4645] Built Lean_Code.Foundations.Assembly.BackcheckTower (3.3s)
+✔ [4154/4645] Built Lean_Code.Proofs.Cover.RadialTicket (3.8s)
+✔ [4155/4645] Built Lean_Code.Proofs.Cover.Universal (3.6s)
+✔ [4156/4645] Built Lean_Code.Foundations.Flow.PanelRun (3.3s)
+✔ [4157/4645] Built Lean_Code.Proofs.Cover.RadialSupport (2.6s)
+✔ [4158/4645] Built Lean_Code.Foundations.Flow.RisePrivate (3.5s)
+✔ [4159/4645] Built Lean_Code.Foundations.Flow.RiseContract (3.6s)
+✔ [4160/4645] Built Lean_Code.Foundations.Descent.DeckRigid (3.4s)
+✔ [4161/4645] Built Lean_Code.Foundations.Flow.SeedSpokesBase (3.8s)
+✔ [4162/4645] Built Lean_Code.Foundations.Flow.RiseModeBase (4.0s)
+✔ [4163/4645] Built Lean_Code.Foundations.Flow.PanelChartBase (4.1s)
+✔ [4164/4645] Built Lean_Code.Proofs.Quant.Compat (16s)
+✔ [4165/4645] Built Lean_Code.Foundations.Assembly.ActualClosed (2.7s)
+✔ [4166/4645] Built Lean_Code.Proofs.RadialPartition (3.3s)
+✔ [4167/4645] Built Lean_Code.Foundations.Flow.RiseOptions (3.3s)
+✔ [4168/4645] Built Lean_Code.Foundations.Flow.SeedSpokesChart (3.1s)
+✔ [4169/4645] Built Lean_Code.Foundations.Flow.RiseMode (2.9s)
+✔ [4170/4645] Built Lean_Code.Proofs.Cover.RadialLocation (3.5s)
+✔ [4171/4645] Built Lean_Code.Foundations.Flow.RiseTip (3.4s)
+✔ [4172/4645] Built Lean_Code.Foundations.Flow.PanelChartWall (3.8s)
+✔ [4173/4645] Built Lean_Code.Foundations.Flow.RisePrice (3.0s)
+✔ [4174/4645] Built Lean_Code.Proofs.Quant.Kind (3.6s)
+✔ [4175/4645] Built Lean_Code.Proofs.Cover.RadialLeg (2.0s)
+✔ [4176/4645] Built Lean_Code.Foundations.Flow.RisePolicy (3.2s)
+✔ [4177/4645] Built Lean_Code.Foundations.Flow.SeedSpokesStart (3.5s)
+✔ [4178/4645] Built Lean_Code.Foundations.Flow.PanelModeBase (3.9s)
+⚠ [4179/4645] Built Lean_Code.Foundations.Flow.PanelChartSafe (3.4s)
+warning: Lean_Code/Foundations/Flow/PanelChartSafe.lean:50:80: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Lean_Code/Foundations/Flow/PanelChartSafe.lean:51:80: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [4180/4645] Built Lean_Code.Proofs.Quant.Origin (3.4s)
+✔ [4181/4645] Built Lean_Code.Proofs.Quant.Colored (17s)
+✔ [4182/4645] Built Lean_Code.Proofs.Cover.RadialFlow (2.0s)
+✔ [4183/4645] Built Lean_Code.Proofs.Volume.GroupCap (4.0s)
+✔ [4184/4645] Built Lean_Code.Foundations.Flow.RiseSort (3.0s)
+✔ [4185/4645] Built Lean_Code.Foundations.Flow.SeedSpokes (3.0s)
+✔ [4186/4645] Built Lean_Code.Proofs.RadialMatch (3.1s)
+✔ [4187/4645] Built Lean_Code.Proofs.Quant.Charges (4.2s)
+✔ [4188/4645] Built Lean_Code.Foundations.Flow.PanelChart (4.3s)
+✔ [4189/4645] Built Lean_Code.Proofs.Cover.RadialFirst (2.0s)
+✔ [4190/4645] Built Lean_Code.Foundations.Flow.RiseComplete (2.0s)
+✔ [4191/4645] Built Lean_Code.Proofs.RadialBudget (3.3s)
+✔ [4192/4645] Built Lean_Code.Foundations.Flow.PanelBits (3.2s)
+✔ [4193/4645] Built Lean_Code.Proofs.Quant.Allocation (3.3s)
+⚠ [4194/4645] Built Lean_Code.Proofs.Cover.RadialLinear (3.5s)
+warning: Lean_Code/Proofs/Cover/RadialLinear.lean:136:4: 'change (∑ x : X 1, if (ticket s b u j : X 1) = x then coeff u j * f x else 0) = _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [4195/4645] Built Lean_Code.Foundations.Assembly.ActualSingle (3.1s)
+✔ [4196/4645] Built Lean_Code.Foundations.Flow.PanelCover (3.2s)
+✔ [4197/4645] Built Lean_Code.Proofs.Quant.Spoke (3.9s)
+✔ [4198/4645] Built Lean_Code.Proofs.Quant.Sums (3.4s)
+✔ [4199/4645] Built Lean_Code.Proofs.Cover.RadialSum (3.4s)
+✔ [4200/4645] Built Lean_Code.Foundations.Flow.PanelMode (4.1s)
+✔ [4201/4645] Built Lean_Code.Proofs.Quant.Frame (4.0s)
+✔ [4202/4645] Built Lean_Code.Proofs.Quant.Potential (3.3s)
+✔ [4203/4645] Built Lean_Code.Proofs.Quant.Rule (3.4s)
+✔ [4204/4645] Built Lean_Code.Proofs.Cover.RadialIdentity (3.5s)
+✔ [4205/4645] Built Lean_Code.Foundations.Assembly.Original (2.7s)
+✔ [4206/4645] Built Lean_Code.Proofs.Quant.Seed (4.4s)
+✔ [4207/4645] Built Lean_Code.Foundations (2.0s)
+✔ [4208/4645] Built Lean_Code.Proofs.Cover.Existence (3.1s)
+✔ [4209/4645] Built Lean_Code.Proofs.Quant.Budgets (4.0s)
+⚠ [4210/4645] Built Lean_Code.Proofs.Bridge (3.3s)
+warning: Lean_Code/Proofs/Bridge.lean:26:0: automatically included section variable(s) unused in theorem `CFMPA.length_coordinates`:
+  [Fintype T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [4211/4645] Built Lean_Code.Proofs.Quant.Actual (3.5s)
+✔ [4212/4645] Built Lean_Code.Proofs.Quant.Routes (3.5s)
+✔ [4213/4645] Built Lean_Code.Proofs.RadialGroups (2.9s)
+✔ [4214/4645] Built Lean_Code.Proofs.Quant.Mixed (3.1s)
+✔ [4215/4645] Built Lean_Code.Proofs.Sharp.Obstruction (3.4s)
+✔ [4216/4645] Built Lean_Code.Proofs.Descent.Existence (3.5s)
+✔ [4217/4645] Built Lean_Code.Proofs.Family.Construction (3.3s)
+✔ [4218/4645] Built Lean_Code.Proofs.Global.Unique (3.4s)
+✔ [4219/4645] Built Lean_Code.Proofs.Quant.ActualLimit (3.2s)
+✔ [4220/4645] Built Lean_Code.Proofs.Global.Two (3.6s)
+✔ [4221/4645] Built Lean_Code.Proofs.Descent.Actual (3.5s)
+✔ [4222/4645] Built Lean_Code.Proofs.Volume.Expansion (3.8s)
+✔ [4223/4645] Built Lean_Code.Proofs.Global.Normalization (4.2s)
+✔ [4224/4645] Built Lean_Code.MainTheorem (2.7s)
+✔ [4225/4645] Built Lean_Code.Proofs.Quant.ColoredBudget (3.4s)
+✔ [4226/4645] Built Lean_Code.Proofs.B175.Near (3.1s)
+✔ [4227/4645] Built Lean_Code.Proofs.Family.Iso (3.2s)
+✔ [4228/4645] Built Lean_Code.Proofs.Quant.Reserve (4.1s)
+✔ [4229/4645] Built Lean_Code.Proofs.Sharp.Tile (3.3s)
+✔ [4230/4645] Built Lean_Code.Proofs.Descent.LiftLabels (3.6s)
+✔ [4231/4645] Built Lean_Code.Proofs.Volume.Dominance (3.5s)
+✔ [4232/4645] Built Lean_Code.Proofs.Local.TwoAngles (3.0s)
+✔ [4233/4645] Built Lean_Code.Proofs.Volume.Transfer (3.5s)
+✔ [4234/4645] Built Lean_Code.Proofs.Family.Tail (4.0s)
+✔ [4235/4645] Built Lean_Code.Proofs.Global.Integral (3.0s)
+✔ [4236/4645] Built Lean_Code.Proofs.Cover.Direction (4.1s)
+✔ [4237/4645] Built Lean_Code.Proofs.RadialFinal (2.9s)
+✔ [4238/4645] Built Lean_Code.Proofs.Sharp.Threshold (3.3s)
+✔ [4239/4645] Built Lean_Code.Proofs.Sharp.Manifold (3.3s)
+✔ [4240/4645] Built Lean_Code.Proofs.Family.Match (3.3s)
+✔ [4241/4645] Built Lean_Code.Proofs.Cover.Buckets (3.2s)
+✔ [4242/4645] Built Lean_Code.Proofs.B175.Root (3.1s)
+✔ [4243/4645] Built Lean_Code.Proofs.Descent.Intrinsic (3.4s)
+✔ [4244/4645] Built Lean_Code.Proofs.Local.Nine (3.6s)
+⚠ [4245/4645] Built Lean_Code.Proofs.Family.Recognize (3.2s)
+warning: Lean_Code/Proofs/Family/Recognize.lean:22:0: automatically included section variable(s) unused in theorem `CFMPA.Family.step_eq`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [4246/4645] Built Lean_Code.Proofs.Quant.Dihedral (3.6s)
+✔ [4247/4645] Built Lean_Code.Proofs.Local.Asymptotic (3.6s)
+✔ [4248/4645] Built Lean_Code.Proofs.Descent.Deck (3.8s)
+✔ [4249/4645] Built Lean_Code.Proofs.Family.Symmetry (3.3s)
+✔ [4250/4645] Built Lean_Code.Proofs.Quant.Detour (3.6s)
+✔ [4251/4645] Built Lean_Code.Proofs.Sharp.Lifted (4.0s)
+✔ [4252/4645] Built Lean_Code.Proofs.Quant.ReserveCost (4.3s)
+✔ [4253/4645] Built Lean_Code.Proofs.Volume.Recursion (3.8s)
+✔ [4254/4645] Built Lean_Code.Proofs.Local.Two (3.8s)
+✔ [4255/4645] Built Lean_Code.Proofs.Descent.Flux (3.4s)
+✔ [4256/4645] Built Lean_Code.Proofs.Volume.Regular (3.9s)
+✔ [4257/4645] Built Lean_Code.Proofs.Global.GramPath (3.7s)
+✔ [4258/4645] Built Lean_Code.Proofs.Quant.Upper (3.2s)
+✔ [4259/4645] Built Lean_Code.Proofs.Descent.Radial (3.5s)
+✔ [4260/4645] Built Lean_Code.Proofs.Descent.Connected (3.4s)
+✔ [4261/4645] Built Lean_Code.Proofs.Family.Link (3.6s)
+✔ [4262/4645] Built Lean_Code.Proofs.Minimum (3.3s)
+✔ [4263/4645] Built Lean_Code.Proofs.Cover.Splitting (3.7s)
+✔ [4264/4645] Built Lean_Code.Proofs.Family.Energy (3.6s)
+✔ [4265/4645] Built Lean_Code.Proofs.Family.Anchor (3.8s)
+✔ [4266/4645] Built Lean_Code.Proofs.Quant.Uniform (3.9s)
+✔ [4267/4645] Built Lean_Code.Proofs.Quant.Omega (3.3s)
+✔ [4268/4645] Built Lean_Code.Proofs.Octahedron (5.6s)
+✔ [4269/4645] Built Lean_Code.Proofs.Sharp.FourPlanes (3.7s)
+✔ [4270/4645] Built Lean_Code.Proofs.Hessian.Majorant (3.8s)
+✔ [4271/4645] Built Lean_Code.Proofs.Hessian.Scale (3.7s)
+✔ [4272/4645] Built Lean_Code.Proofs.Hessian.First (3.7s)
+✔ [4273/4645] Built Lean_Code.Proofs.Volume.SlotBound (3.8s)
+✔ [4274/4645] Built Lean_Code.Proofs.Cover.Trunc (3.4s)
+✔ [4275/4645] Built Lean_Code.Proofs.Family.Patterns (5.1s)
+✔ [4276/4645] Built Lean_Code.Proofs.Local.Tilts (3.8s)
+ℹ [4277/4645] Built Lean_Code.Interfaces.External (9.1s)
+info: Lean_Code/Interfaces/External.lean:72:0: 'CFMPA.Review.Germs.center_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/External.lean:73:0: 'CFMPA.Review.Germs.of_euclidean_orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/External.lean:74:0: 'CFMPA.Review.Germs.external_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4278/4645] Built Lean_Code.Proofs.Descent.Null (3.0s)
+✔ [4279/4645] Built Lean_Code.Proofs.Volume.Disagreement (3.7s)
+✔ [4280/4645] Built Lean_Code.Proofs.Envelope (4.0s)
+✔ [4281/4645] Built Lean_Code.Proofs.PlaneField (4.4s)
+ℹ [4282/4645] Built Lean_Code.Interfaces.Locality (5.1s)
+info: Lean_Code/Interfaces/Locality.lean:105:0: 'CFMPA.Volume.Series.w_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Locality.lean:106:0: 'CFMPA.Volume.Series.w_valences' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Locality.lean:107:0: 'CFMPA.Volume.Series.w_eqOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4283/4645] Built Lean_Code.Proofs.Family.Rotation (3.1s)
+✔ [4284/4645] Built Lean_Code.Proofs.Hessian.Flux (3.8s)
+✔ [4285/4645] Built Lean_Code.Proofs.Klein (3.0s)
+✔ [4286/4645] Built Lean_Code.Proofs.Family.Regular (5.3s)
+✔ [4287/4645] Built Lean_Code.Proofs.Differences (3.7s)
+✔ [4288/4645] Built Lean_Code.Proofs.Quant.ReserveGeometry (4.2s)
+✔ [4289/4645] Built Lean_Code.Proofs.Descent.Germ (4.3s)
+ℹ [4290/4645] Built Lean_Code.Proofs.B175.Final (7.9s)
+info: Lean_Code/Proofs/B175/Final.lean:47:0: 'CFMPA.B175.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4291/4645] Built Lean_Code.Proofs.Quant.Box (4.4s)
+✔ [4292/4645] Built Lean_Code.Proofs.Quant.Visual (4.4s)
+✔ [4293/4645] Built Lean_Code.Proofs.Sharp.Feet (3.7s)
+✔ [4294/4645] Built Lean_Code.Proofs.Hessian.Polynomial (3.5s)
+✔ [4295/4645] Built Lean_Code.Proofs.Family.Two (3.5s)
+✔ [4296/4645] Built Lean_Code.Proofs.Cover.Integral (3.7s)
+✔ [4297/4645] Built Lean_Code.Proofs.Volume.TermBound (3.9s)
+✔ [4298/4645] Built Lean_Code.Proofs.Local.Across (4.1s)
+✔ [4299/4645] Built Lean_Code.Proofs.Descent.Section (3.6s)
+✔ [4300/4645] Built Lean_Code.Proofs.Volume.Defect (3.0s)
+⚠ [4301/4645] Built Lean_Code.Proofs.Termwise (4.1s)
+warning: Lean_Code/Proofs/Termwise.lean:18:0: automatically included section variable(s) unused in theorem `CFMPA.Series.W_bound`:
+  [Fintype T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [4302/4645] Built Lean_Code.Interfaces.Branch (4.5s)
+info: Lean_Code/Interfaces/Branch.lean:127:0: 'CFMPA.Review.Branch.cover_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4303/4645] Built Lean_Code.Proofs.Family.Fixed (4.2s)
+✔ [4304/4645] Built Lean_Code.Proofs.Quant.ReserveLimit (3.9s)
+⚠ [4305/4645] Built Lean_Code.Proofs.Family.Gap (4.1s)
+warning: Lean_Code/Proofs/Family/Gap.lean:60:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [4306/4645] Built Lean_Code.Proofs.Descent.LocalPotential (3.0s)
+✔ [4307/4645] Built Lean_Code.Proofs.Quant.Walk (3.6s)
+✔ [4308/4645] Built Lean_Code.Proofs.Sharp.Ring (3.7s)
+ℹ [4309/4645] Built Lean_Code.Interfaces.LocalPolynomial (3.5s)
+info: Lean_Code/Interfaces/LocalPolynomial.lean:37:0: 'CFMPA.Volume.Series.local_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4310/4645] Built Lean_Code.Proofs.Descent.Fubini (3.3s)
+✔ [4311/4645] Built Lean_Code.Proofs.Sharp.Straight (4.6s)
+✔ [4312/4645] Built Lean_Code.Proofs.Local.Ray (3.6s)
+✔ [4313/4645] Built Lean_Code.Proofs.Volume.Coefficient (3.9s)
+✔ [4314/4645] Built Lean_Code.Proofs.Local.Germ (19s)
+✔ [4315/4645] Built Lean_Code.Proofs.KleinMap (7.2s)
+✔ [4316/4645] Built Lean_Code.Proofs.Family.Count (3.5s)
+✔ [4317/4645] Built Lean_Code.Proofs.Volume.Quadratic (4.9s)
+⚠ [4318/4645] Built Lean_Code.Interfaces.SmallAngle (6.5s)
+warning: Lean_Code/Interfaces/SmallAngle.lean:88:57: unused variable `hf`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: Lean_Code/Interfaces/SmallAngle.lean:129:0: 'CFMPA.Review.angle_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4319/4645] Built Lean_Code.Interfaces.BranchAxis (4.9s)
+info: Lean_Code/Interfaces/BranchAxis.lean:147:0: 'CFMPA.Review.Branch.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4320/4645] Built Lean_Code.Proofs.Descent.Incidence (3.4s)
+✔ [4321/4645] Built Lean_Code.Proofs.Family.Window (3.9s)
+✔ [4322/4645] Built Lean_Code.Proofs.Descent.Rebase (3.6s)
+✔ [4323/4645] Built Lean_Code.Proofs.Sharp.DetFace (4.3s)
+ℹ [4324/4645] Built Lean_Code.Proofs.Sharp.Expanded (8.8s)
+info: Lean_Code/Proofs/Sharp/Expanded.lean:41:0: 'CFMPA.Sharp.sharp_expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4325/4645] Built Lean_Code.Proofs.Hessian.OctMoments (4.3s)
+✔ [4326/4645] Built Lean_Code.Proofs.Local.Exposure (4.0s)
+✔ [4327/4645] Built Lean_Code.Proofs.Quant.Project (5.5s)
+✔ [4328/4645] Built Lean_Code.Proofs.Volume.Lp (4.5s)
+✔ [4329/4645] Built Lean_Code.Proofs.Family.Stabilizer (3.5s)
+✔ [4330/4645] Built Lean_Code.Proofs.Local.Variation (4.2s)
+✔ [4331/4645] Built Lean_Code.Proofs.Family.AtVertex (3.2s)
+✔ [4332/4645] Built Lean_Code.Proofs.Quant.Lower (3.5s)
+✔ [4333/4645] Built Lean_Code.Proofs.Hessian.North (4.1s)
+ℹ [4334/4645] Built Lean_Code.Interfaces.BranchLift (3.7s)
+info: Lean_Code/Interfaces/BranchLift.lean:137:0: 'CFMPA.Review.Branch.agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4335/4645] Built Lean_Code.Proofs.Family.Colors (3.7s)
+✔ [4336/4645] Built Lean_Code.Proofs.Descent.LinkChart (3.9s)
+✔ [4337/4645] Built Lean_Code.Proofs.Volume.Loss (4.2s)
+ℹ [4338/4645] Built Lean_Code.Interfaces.Free (4.1s)
+info: Lean_Code/Interfaces/Free.lean:86:0: 'CFMPA.Review.Branch.isCovering' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4339/4645] Built Lean_Code.Proofs.Descent.Divergence (3.7s)
+✔ [4340/4645] Built Lean_Code.Proofs.Sharp.Cycle (3.6s)
+✔ [4341/4645] Built Lean_Code.Proofs.Descent.OctOpen (5.9s)
+✔ [4342/4645] Built Lean_Code.Proofs.Volume.Cross (4.1s)
+✔ [4343/4645] Built Lean_Code.Proofs.Quant.ProjectedTurn (3.2s)
+✔ [4344/4645] Built Lean_Code.Proofs.Local.Hull (3.7s)
+✔ [4345/4645] Built Lean_Code.Proofs.Hessian.OctBound (3.0s)
+✔ [4346/4645] Built Lean_Code.Proofs.Family.Moebius (3.2s)
+✔ [4347/4645] Built Lean_Code.Proofs.Family.Automorphism (3.8s)
+✔ [4348/4645] Built Lean_Code.Proofs.Introduction (3.0s)
+✔ [4349/4645] Built Lean_Code.Proofs.Local.Gap (4.4s)
+✔ [4350/4645] Built Lean_Code.Proofs.Descent.Transport (3.6s)
+ℹ [4351/4645] Built Lean_Code.Interfaces.Witness175 (6.3s)
+info: Lean_Code/Interfaces/Witness175.lean:54:0: 'CFMPA.Review.Witness.example_175' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4352/4645] Built Lean_Code.Proofs.Descent.Extend (4.3s)
+✔ [4353/4645] Built Lean_Code.Proofs.Family.Side (4.6s)
+✔ [4354/4645] Built Lean_Code.Proofs.Global.Simplex (3.3s)
+✔ [4355/4645] Built Lean_Code.Proofs.Descent.FixedFlux (3.3s)
+ℹ [4356/4645] Built Lean_Code.Interfaces.Sheets (4.3s)
+info: Lean_Code/Interfaces/Sheets.lean:88:0: 'CFMPA.Review.hasSheets' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4357/4645] Built Lean_Code.Proofs.Hessian.Floor (4.5s)
+✔ [4358/4645] Built Lean_Code.Proofs.Descent.Plane (3.7s)
+✔ [4359/4645] Built Lean_Code.Proofs.Hessian.NorthJac (5.5s)
+✔ [4360/4645] Built Lean_Code.Proofs.Sharp.Loop (3.9s)
+✔ [4361/4645] Built Lean_Code.Proofs.Family.Examples (3.5s)
+✔ [4362/4645] Built Lean_Code.Interfaces.Annular (4.1s)
+✔ [4363/4645] Built Lean_Code.Proofs.Local.Facets (4.0s)
+✔ [4364/4645] Built Lean_Code.Proofs.Family.Observer (4.6s)
+✔ [4365/4645] Built Lean_Code.Proofs.Descent.OctFace (6.3s)
+✔ [4366/4645] Built Lean_Code.Proofs.Local.TrialGap (4.2s)
+✔ [4367/4645] Built Lean_Code.Proofs.Hessian.Height (3.7s)
+ℹ [4368/4645] Built Lean_Code.Interfaces.Manifold (8.4s)
+info: Lean_Code/Interfaces/Manifold.lean:84:0: 'CFMPA.Review.Branch.noReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Manifold.lean:85:0: 'CFMPA.Review.manifold_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4369/4645] Built Lean_Code.Interfaces.Transit (3.8s)
+info: Lean_Code/Interfaces/Transit.lean:94:0: 'CFMPA.Review.Sheets.project_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4370/4645] Built Lean_Code.Proofs.Global.Shell (3.0s)
+✔ [4371/4645] Built Lean_Code.Proofs.Volume.Pivot (3.7s)
+✔ [4372/4645] Built Lean_Code.Proofs.Descent.PlaneNull (3.9s)
+✔ [4373/4645] Built Lean_Code.Proofs.Hessian.Uniform (4.5s)
+✔ [4374/4645] Built Lean_Code.Proofs.Local.Tiling (3.2s)
+✔ [4375/4645] Built Lean_Code.Proofs.Descent.Classification (4.8s)
+⚠ [4376/4645] Built Lean_Code.Proofs.Hessian.Spacing (20s)
+warning: Lean_Code/Proofs/Hessian/Spacing.lean:43:48: unused variable `hc`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [4377/4645] Built Lean_Code.Proofs.Hessian.Rays (4.3s)
+✔ [4378/4645] Built Lean_Code.Interfaces.DiskGap (3.6s)
+✔ [4379/4645] Built Lean_Code.Proofs.Family.ObserverWalk (4.3s)
+⚠ [4380/4645] Built Lean_Code.Proofs.Family.Valid (6.7s)
+warning: Lean_Code/Proofs/Family/Valid.lean:45:0: automatically included section variable(s) unused in theorem `CFMPA.Descent.Link.ker_rank`:
+  [Fintype T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: Lean_Code/Proofs/Family/Valid.lean:69:0: 'CFMPA.Descent.Link.valid_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4381/4645] Built Lean_Code.Proofs.Descent.OctGlue (3.7s)
+✔ [4382/4645] Built Lean_Code.Proofs.Volume.Resum (17s)
+✔ [4383/4645] Built Lean_Code.Proofs.Cover.Hit (3.4s)
+✔ [4384/4645] Built Lean_Code.Proofs.Descent.Combine (3.6s)
+✔ [4385/4645] Built Lean_Code.Proofs.Volume.EdgeTerm (3.5s)
+✔ [4386/4645] Built Lean_Code.Proofs.Descent.PlaneSection (3.4s)
+✔ [4387/4645] Built Lean_Code.Proofs.Global.Regularized (3.7s)
+✔ [4388/4645] Built Lean_Code.Proofs.Local.Variance (4.3s)
+✔ [4389/4645] Built Lean_Code.Proofs.Hessian.OctIntegral (3.4s)
+✔ [4390/4645] Built Lean_Code.Proofs.Local.Canonical (3.7s)
+✔ [4391/4645] Built Lean_Code.Proofs.Family.Pairs (3.8s)
+✔ [4392/4645] Built Lean_Code.Proofs.Descent.Multiplicity (3.8s)
+✔ [4393/4645] Built Lean_Code.Proofs.Hessian.Closed (4.0s)
+✔ [4394/4645] Built Lean_Code.Interfaces.DiskStep (3.7s)
+✔ [4395/4645] Built Lean_Code.Proofs.Hessian.Disagreement (4.3s)
+✔ [4396/4645] Built Lean_Code.Proofs.Family.ObserverLayer (3.7s)
+✔ [4397/4645] Built Lean_Code.Proofs.Descent.OctOpening (3.2s)
+✔ [4398/4645] Built Lean_Code.Proofs.Volume.Converge (3.7s)
+✔ [4399/4645] Built Lean_Code.Proofs.Global.Wall (3.5s)
+✔ [4400/4645] Built Lean_Code.Proofs.Descent.PlaneFubini (3.6s)
+✔ [4401/4645] Built Lean_Code.Proofs.Descent.Euler (3.3s)
+✔ [4402/4645] Built Lean_Code.Proofs.Local.Lifting (3.5s)
+ℹ [4403/4645] Built Lean_Code.Interfaces.Marked (8.2s)
+info: Lean_Code/Interfaces/Marked.lean:58:0: 'CFMPA.Review.noReturn_of_presentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Marked.lean:59:0: 'CFMPA.Review.marked_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4404/4645] Built Lean_Code.Proofs.Volume.Lateral (4.0s)
+✔ [4405/4645] Built Lean_Code.Proofs.Hessian.ClosedChart (4.0s)
+✔ [4406/4645] Built Lean_Code.Interfaces.PoleStep (4.0s)
+✔ [4407/4645] Built Lean_Code.Proofs.Global.RimStep (3.1s)
+✔ [4408/4645] Built Lean_Code.Proofs.Global.Bent (3.3s)
+✔ [4409/4645] Built Lean_Code.Proofs.Volume.Branch (3.3s)
+✔ [4410/4645] Built Lean_Code.Proofs.Descent.OctPinch (3.9s)
+✔ [4411/4645] Built Lean_Code.Proofs.Descent.PlaneDivergence (3.5s)
+✔ [4412/4645] Built Lean_Code.Proofs.Family.Weak (3.5s)
+✔ [4413/4645] Built Lean_Code.Proofs.Local.Lift (3.9s)
+✔ [4414/4645] Built Lean_Code.Proofs.Family.LiftUnique (3.9s)
+✔ [4415/4645] Built Lean_Code.Proofs.Global.Chamber (3.9s)
+✔ [4416/4645] Built Lean_Code.Proofs.Hessian.ClosedPositive (3.4s)
+✔ [4417/4645] Built Lean_Code.Proofs.WallPair (3.6s)
+✔ [4418/4645] Built Lean_Code.Interfaces.DiskFlow (3.7s)
+✔ [4419/4645] Built Lean_Code.Proofs.Volume.WallSum (4.1s)
+✔ [4420/4645] Built Lean_Code.Proofs.Global.RimTree (3.6s)
+✔ [4421/4645] Built Lean_Code.Proofs.Global.BentBound (4.3s)
+✔ [4422/4645] Built Lean_Code.Proofs.Volume.ComplexPower (3.5s)
+✔ [4423/4645] Built Lean_Code.Proofs.Volume.All (3.7s)
+✔ [4424/4645] Built Lean_Code.Proofs.Descent.PlaneFlux (3.7s)
+ℹ [4425/4645] Built Lean_Code.Proofs.Family.ObserverLoop (9.2s)
+info: Lean_Code/Proofs/Family/ObserverLoop.lean:118:0: 'CFMPA.Quant.Axis.Poles.actual_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Proofs/Family/ObserverLoop.lean:119:0: 'CFMPA.Quant.Axis.Poles.viewed_winding' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4426/4645] Built Lean_Code.Proofs.Global.Compactify (3.6s)
+✔ [4427/4645] Built Lean_Code.Proofs.Descent.Strict (4.1s)
+✔ [4428/4645] Built Lean_Code.Proofs.Family.LiftSystem (3.7s)
+✔ [4429/4645] Built Lean_Code.Proofs.Local.WallIso (3.9s)
+✔ [4430/4645] Built Lean_Code.Proofs.Volume.RadialBase (3.5s)
+ℹ [4431/4645] Built Lean_Code.Interfaces.Walls (4.2s)
+info: Lean_Code/Interfaces/Walls.lean:114:0: 'CFMPA.Review.Walls.permute' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4432/4645] Built Lean_Code.Proofs.Hessian.DirModel (4.3s)
+✔ [4433/4645] Built Lean_Code.Proofs.Global.Detour (3.7s)
+✔ [4434/4645] Built Lean_Code.Proofs.Volume.ComplexFixed (3.5s)
+✔ [4435/4645] Built Lean_Code.Proofs.Global.BentSwing (3.0s)
+✔ [4436/4645] Built Lean_Code.Proofs.SchlafliSum (3.3s)
+✔ [4437/4645] Built Lean_Code.Proofs.Family.Radial (3.0s)
+✔ [4438/4645] Built Lean_Code.Proofs.Descent.Nearby (3.4s)
+✔ [4439/4645] Built Lean_Code.Proofs.Local.Transport (3.4s)
+✔ [4440/4645] Built Lean_Code.Proofs.ConeOverlap (3.4s)
+✔ [4441/4645] Built Lean_Code.Proofs.Volume.RadialConditional (3.4s)
+✔ [4442/4645] Built Lean_Code.Proofs.Hessian.Frame (3.7s)
+✔ [4443/4645] Built Lean_Code.Proofs.Descent.FullWalls (3.6s)
+✔ [4444/4645] Built Lean_Code.Proofs.Global.Onto (4.2s)
+ℹ [4445/4645] Built Lean_Code.Interfaces.Displace (7.4s)
+info: Lean_Code/Interfaces/Displace.lean:114:0: 'CFMPA.Quant.Axis.actual_displace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4446/4645] Built Lean_Code.Interfaces.LiftPiece (4.6s)
+info: Lean_Code/Interfaces/LiftPiece.lean:61:0: 'CFMPA.Kojima.lift_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/LiftPiece.lean:62:0: 'CFMPA.Kojima.lift_piece_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4447/4645] Built Lean_Code.Proofs.Local.Coarse (4.7s)
+✔ [4448/4645] Built Lean_Code.Proofs.Hessian.DirDeck (4.6s)
+✔ [4449/4645] Built Lean_Code.Proofs.Global.FrameCol (5.4s)
+✔ [4450/4645] Built Lean_Code.Proofs.Global.Moving (3.6s)
+✔ [4451/4645] Built Lean_Code.Proofs.Global.BentTurn (4.1s)
+✔ [4452/4645] Built Lean_Code.Proofs.Volume.ClosedDisc (4.9s)
+✔ [4453/4645] Built Lean_Code.Proofs.Family.WeakRadial (3.5s)
+✔ [4454/4645] Built Lean_Code.Proofs.Cover.WallDeck (3.2s)
+✔ [4455/4645] Built Lean_Code.Proofs.Local.Cellular (3.3s)
+✔ [4456/4645] Built Lean_Code.Proofs.Volume.RadialAverage (3.4s)
+ℹ [4457/4645] Built Lean_Code.Interfaces.Frontier (6.9s)
+info: Lean_Code/Interfaces/Frontier.lean:134:0: 'CFMPA.Review.Walls.frontier_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Frontier.lean:135:0: 'CFMPA.Review.Walls.permute_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4458/4645] Built Lean_Code.Proofs.Sharp.WallExtraction (3.5s)
+✔ [4459/4645] Built Lean_Code.Interfaces.TowerLift (3.4s)
+✔ [4460/4645] Built Lean_Code.Proofs.Hessian.DirAtlas (3.1s)
+✔ [4461/4645] Built Lean_Code.Proofs.Physical (3.5s)
+✔ [4462/4645] Built Lean_Code.Proofs.Local.Modulus (4.5s)
+✔ [4463/4645] Built Lean_Code.Proofs.Global.OrientedSides (4.2s)
+✔ [4464/4645] Built Lean_Code.Proofs.Global.MaxVolume (3.8s)
+✔ [4465/4645] Built Lean_Code.Proofs.Volume.RealDisc (3.3s)
+✔ [4466/4645] Built Lean_Code.Proofs.Cover.WallPanel (3.8s)
+ℹ [4467/4645] Built Lean_Code.Proofs.Family.Projection (7.9s)
+info: Lean_Code/Proofs/Family/Projection.lean:56:0: 'CFMPA.Family.word_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4468/4645] Built Lean_Code.Interfaces.TowerStart (3.5s)
+✔ [4469/4645] Built Lean_Code.Proofs.Local.ReadSeams (4.5s)
+⚠ [4470/4645] Built Lean_Code.Proofs.Sharp.Developed (4.1s)
+warning: Lean_Code/Proofs/Sharp/Developed.lean:17:0: automatically included section variable(s) unused in theorem `CFMPA.Development.bd_closed`:
+  [CompactSpace Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: Lean_Code/Proofs/Sharp/Developed.lean:73:0: 'CFMPA.Development.developed' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4471/4645] Built Lean_Code.Proofs.Sharp.DirSurface (3.6s)
+⚠ [4472/4645] Built Lean_Code.Proofs.SecondVariation (3.8s)
+warning: Lean_Code/Proofs/SecondVariation.lean:14:0: automatically included section variable(s) unused in theorem `CFMPA.Global.hess_positive`:
+  [Fintype (Edge P)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype (Edge P)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [4473/4645] Built Lean_Code.Proofs.Local.Ideal (3.7s)
+✔ [4474/4645] Built Lean_Code.Proofs.Distribution (3.9s)
+✔ [4475/4645] Built Lean_Code.Proofs.Cover.Identify (3.1s)
+ℹ [4476/4645] Built Lean_Code.Proofs.Family.WeakBuild (7.3s)
+info: Lean_Code/Proofs/Family/WeakBuild.lean:77:0: 'CFMPA.Family.Weak.exists_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4477/4645] Built Lean_Code.Proofs.Cover.WallLift (3.3s)
+✔ [4478/4645] Built Lean_Code.Proofs.Global.SideRay (4.4s)
+✔ [4479/4645] Built Lean_Code.Proofs.Global.Projective (4.8s)
+✔ [4480/4645] Built Lean_Code.Proofs.Hessian.DirTangent (5.1s)
+✔ [4481/4645] Built Lean_Code.Proofs.Volume.RegularTaylor (5.3s)
+✔ [4482/4645] Built Lean_Code.Interfaces.DiskIndex (3.5s)
+✔ [4483/4645] Built Lean_Code.Proofs.Family.BeltRead (3.5s)
+✔ [4484/4645] Built Lean_Code.Proofs.Local.Chamber (3.5s)
+✔ [4485/4645] Built Lean_Code.Proofs.Cover.Branches (3.7s)
+✔ [4486/4645] Built Lean_Code.Proofs.Local.WordSpace (3.7s)
+ℹ [4487/4645] Built Lean_Code.Interfaces.Measure (5.9s)
+info: Lean_Code/Interfaces/Measure.lean:95:0: 'CFMPA.Review.Volume.measure_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Measure.lean:96:0: 'CFMPA.Review.Volume.total_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4488/4645] Built Lean_Code.Proofs.Sharp.Metric (3.4s)
+✔ [4489/4645] Built Lean_Code.Proofs.Orders (3.3s)
+✔ [4490/4645] Built Lean_Code.Proofs.Hessian.Orthant (3.9s)
+✔ [4491/4645] Built Lean_Code.Proofs.Mismatch (3.7s)
+✔ [4492/4645] Built Lean_Code.Proofs.DoubleIntegral (3.8s)
+✔ [4493/4645] Built Lean_Code.Proofs.Cover.BoundaryPlanes (3.7s)
+✔ [4494/4645] Built Lean_Code.Proofs.Global.NextCorner (3.5s)
+✔ [4495/4645] Built Lean_Code.Proofs.Global.Transport (3.6s)
+✔ [4496/4645] Built Lean_Code.Proofs.Local.Gallery (3.0s)
+✔ [4497/4645] Built Lean_Code.Interfaces.DiskRoutes (3.2s)
+✔ [4498/4645] Built Lean_Code.Proofs.Cover.WallPath (4.1s)
+✔ [4499/4645] Built Lean_Code.Proofs.Quant.Matched (3.4s)
+✔ [4500/4645] Built Lean_Code.Proofs.Family.Belt (3.5s)
+✔ [4501/4645] Built Lean_Code.Proofs.Local.Classification (3.2s)
+✔ [4502/4645] Built Lean_Code.Proofs.Cover.BranchSum (3.4s)
+✔ [4503/4645] Built Lean_Code.Proofs.Global.Geometric (3.0s)
+✔ [4504/4645] Built Lean_Code.Proofs.Family.Deck (3.6s)
+✔ [4505/4645] Built Lean_Code.Proofs.Local.Visual (5.4s)
+✔ [4506/4645] Built Lean_Code.Proofs.Hessian.Walls (4.6s)
+✔ [4507/4645] Built Lean_Code.Proofs.Sharp.SurfaceMap (3.5s)
+⚠ [4508/4645] Built Lean_Code.Interfaces.Seams (5.7s)
+warning: Lean_Code/Interfaces/Seams.lean:26:31: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: Lean_Code/Interfaces/Seams.lean:113:0: 'CFMPA.Review.Volume.skeleton_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Seams.lean:114:0: 'CFMPA.Review.Volume.boundary_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4509/4645] Built Lean_Code.Proofs.Hessian.ClosedLoss (4.1s)
+✔ [4510/4645] Built Lean_Code.Proofs.Global.SidePositions (3.7s)
+✔ [4511/4645] Built Lean_Code.Proofs.Cover.StraightLift (3.3s)
+✔ [4512/4645] Built Lean_Code.Proofs.Global.Packing (3.4s)
+✔ [4513/4645] Built Lean_Code.Proofs.Local.Development (3.5s)
+✔ [4514/4645] Built Lean_Code.Interfaces.DiskBranch (3.7s)
+✔ [4515/4645] Built Lean_Code.Proofs.Cover.BranchLength (3.3s)
+✔ [4516/4645] Built Lean_Code.Proofs.Family.Fibers (3.5s)
+✔ [4517/4645] Built Lean_Code.Proofs.Quant.ActualLaw (3.8s)
+✔ [4518/4645] Built Lean_Code.Proofs.Family.UniformCover (3.3s)
+✔ [4519/4645] Built Lean_Code.Proofs.Local.Carpets (4.3s)
+✔ [4520/4645] Built Lean_Code.Proofs.Global.CornerOrder (3.6s)
+✔ [4521/4645] Built Lean_Code.Proofs.Global.Minimal (3.4s)
+✔ [4522/4645] Built Lean_Code.Proofs.Descent.Avoid (3.4s)
+✔ [4523/4645] Built Lean_Code.Proofs.Global.TileChange (3.6s)
+ℹ [4524/4645] Built Lean_Code.Interfaces.MeasureChart (5.0s)
+info: Lean_Code/Interfaces/MeasureChart.lean:90:0: 'CFMPA.Review.Volume.image_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/MeasureChart.lean:91:0: 'CFMPA.Review.Volume.local_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4525/4645] Built Lean_Code.Proofs.Family.Uniform (4.5s)
+info: Lean_Code/Proofs/Family/Uniform.lean:75:0: 'CFMPA.Family.uniform_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4526/4645] Built Lean_Code.Proofs.Family.Orientation (8.4s)
+info: Lean_Code/Proofs/Family/Orientation.lean:98:0: 'CFMPA.Family.Oriented.orientation_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4527/4645] Built Lean_Code.Interfaces.DiskMoves (5.8s)
+info: Lean_Code/Interfaces/DiskMoves.lean:39:0: 'CFMPA.Quant.Physical.Tower.Address.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4528/4645] Built Lean_Code.Proofs.Sharp.VertexMap (3.2s)
+✔ [4529/4645] Built Lean_Code.Proofs.Global.ModelHit (3.4s)
+✔ [4530/4645] Built Lean_Code.Proofs.Descent.Boundary (3.9s)
+✔ [4531/4645] Built Lean_Code.Proofs.Sequence (4.0s)
+ℹ [4532/4645] Built Lean_Code.Interfaces.Pullback (4.8s)
+info: Lean_Code/Interfaces/Pullback.lean:75:0: 'CFMPA.Review.pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Pullback.lean:76:0: 'CFMPA.Review.pullback_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Pullback.lean:77:0: 'CFMPA.Review.complexity_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4533/4645] Built Lean_Code.Proofs.Family.Counts (7.9s)
+info: Lean_Code/Proofs/Family/Counts.lean:68:0: 'CFMPA.Family.fiber_refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4534/4645] Built Lean_Code.Proofs.Family.OrientedAtlas (3.2s)
+✔ [4535/4645] Built Lean_Code.Proofs.Family.UniformGeneral (3.6s)
+✔ [4536/4645] Built Lean_Code.Proofs.Local.Straighten (4.2s)
+✔ [4537/4645] Built Lean_Code.Interfaces.DiskTower (3.5s)
+✔ [4538/4645] Built Lean_Code.Proofs.Family.SourceVertex (3.4s)
+✔ [4539/4645] Built Lean_Code.Proofs.Global.ModelBound (3.0s)
+✔ [4540/4645] Built Lean_Code.Proofs.TwoSheets (3.5s)
+✔ [4541/4645] Built Lean_Code.Proofs.Relative (3.0s)
+✔ [4542/4645] Built Lean_Code.Proofs.Family.SourceLemma (3.1s)
+✔ [4543/4645] Built Lean_Code.Proofs.Local.Equivariance (3.7s)
+✔ [4544/4645] Built Lean_Code.Proofs.Quant.SplittingStrong (3.7s)
+✔ [4545/4645] Built Lean_Code.Proofs.Global.Orientable (3.3s)
+✔ [4546/4645] Built Lean_Code.Proofs.FullModel (3.2s)
+✔ [4547/4645] Built Lean_Code.Proofs.Family.SourceEdges (3.4s)
+✔ [4548/4645] Built Lean_Code.Proofs.Quant.Representatives (3.1s)
+✔ [4549/4645] Built Lean_Code.Proofs.Quant.CycleRoot (3.2s)
+✔ [4550/4645] Built Lean_Code.Proofs.Descent.Chamber (3.5s)
+✔ [4551/4645] Built Lean_Code.Proofs.Local.Rigidity (3.6s)
+✔ [4552/4645] Built Lean_Code.Proofs.Minimality (3.5s)
+ℹ [4553/4645] Built Lean_Code.Proofs.Family.ObserverHomotopy (4.9s)
+info: Lean_Code/Proofs/Family/ObserverHomotopy.lean:95:0: 'CFMPA.Quant.Axis.Poles.observer_homotopy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4554/4645] Built Lean_Code.Interfaces.DiskCap (8.7s)
+info: Lean_Code/Interfaces/DiskCap.lean:57:0: 'CFMPA.Quant.Physical.Tower.marked_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/DiskCap.lean:58:0: 'CFMPA.Quant.Physical.Tower.MarkedTurn.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4555/4645] Built Lean_Code.Proofs.Quant.CycleShare (3.1s)
+✔ [4556/4645] Built Lean_Code.Proofs.Quant.Joint (3.3s)
+✔ [4557/4645] Built Lean_Code.Proofs.Hessian.CycleStart (3.4s)
+✔ [4558/4645] Built Lean_Code.Proofs.Descent.ChamberLift (3.4s)
+✔ [4559/4645] Built Lean_Code.Proofs.Local.General (3.8s)
+✔ [4560/4645] Built Lean_Code.Proofs.Family.ObserverWindow (3.1s)
+✔ [4561/4645] Built Lean_Code.Proofs.Cover.DetourPlan (3.7s)
+ℹ [4562/4645] Built Lean_Code.Proofs.Family.Chamber (5.5s)
+info: Lean_Code/Proofs/Family/Chamber.lean:175:0: 'CFMPA.Descent.Marking.Chamber.of_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4563/4645] Built Lean_Code.Proofs.Quant.CycleKind (3.3s)
+✔ [4564/4645] Built Lean_Code.Proofs.Quant.ExampleData (3.6s)
+✔ [4565/4645] Built Lean_Code.Proofs.Descent.ChamberTile (3.3s)
+✔ [4566/4645] Built Lean_Code.Proofs.Local.Geometric (2.0s)
+✔ [4567/4645] Built Lean_Code.Proofs.Local.PairingIso (3.4s)
+ℹ [4568/4645] Built Lean_Code.Interfaces.VerifiedSurface (11s)
+info: Lean_Code/Interfaces/VerifiedSurface.lean:60:0: 'CFMPA.Review.Surface.turn_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedSurface.lean:61:0: 'CFMPA.Sharp.lemma72_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedSurface.lean:62:0: 'CFMPA.Sharp.euler_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedSurface.lean:63:0: 'CFMPA.Development.uniform_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4569/4645] Built Lean_Code.Proofs.Cover.AllDetours (3.2s)
+ℹ [4570/4645] Built Lean_Code.Interfaces.DisplaceActual (7.2s)
+info: Lean_Code/Interfaces/DisplaceActual.lean:62:0: 'CFMPA.Quant.Physical.Tower.marked_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4571/4645] Built Lean_Code.Proofs.Descent.ChamberBase (3.5s)
+✔ [4572/4645] Built Lean_Code.Proofs.Quant.ExampleGap (3.6s)
+✔ [4573/4645] Built Lean_Code.Proofs.Local.RadialMetric (3.5s)
+✔ [4574/4645] Built Lean_Code.Proofs.Local.Corollary (3.1s)
+✔ [4575/4645] Built Lean_Code.Proofs.Quant.CycleCharge (4.6s)
+✔ [4576/4645] Built Lean_Code.Proofs.Cover.Draw (3.7s)
+✔ [4577/4645] Built Lean_Code.Proofs.Cover.SeedLength (3.1s)
+ℹ [4578/4645] Built Lean_Code.Proofs.Family.TurnLift (7.7s)
+info: Lean_Code/Proofs/Family/TurnLift.lean:59:0: 'CFMPA.Quant.Axis.Poles.turn_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4579/4645] Built Lean_Code.Proofs.Descent.TurnMarking (3.1s)
+✔ [4580/4645] Built Lean_Code.Proofs.Quant.ExampleColor (3.2s)
+✔ [4581/4645] Built Lean_Code.Proofs.Local.Opposition (3.5s)
+✔ [4582/4645] Built Lean_Code.Proofs.Quant.CycleSum (3.8s)
+✔ [4583/4645] Built Lean_Code.Proofs.Cover.ActualPath (3.8s)
+ℹ [4584/4645] Built Lean_Code.Interfaces.AnnulusFinal (7.1s)
+info: Lean_Code/Interfaces/AnnulusFinal.lean:22:0: 'CFMPA.Quant.Physical.Tower.turnbound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4585/4645] Built Lean_Code.Proofs.Descent.ChamberLength (3.5s)
+✔ [4586/4645] Built Lean_Code.Proofs.Quant.ExampleEight (3.3s)
+ℹ [4587/4645] Built Lean_Code.Proofs.Family.Homeo (16s)
+info: Lean_Code/Proofs/Family/Homeo.lean:96:0: 'CFMPA.Family.b_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Proofs/Family/Homeo.lean:97:0: 'CFMPA.Family.b_order_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Proofs/Family/Homeo.lean:98:0: 'CFMPA.Family.b_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4588/4645] Built Lean_Code.Proofs.Descent.IdealDisk (4.1s)
+✔ [4589/4645] Built Lean_Code.Proofs.Descent.MaxDisplacement (3.6s)
+✔ [4590/4645] Built Lean_Code.Proofs.Quant.CyclePotential (3.2s)
+✔ [4591/4645] Built Lean_Code.Proofs.Local.MetricBoundary (4.9s)
+ℹ [4592/4645] Built Lean_Code.Proofs.Cover.AngularLower (7.3s)
+info: Lean_Code/Proofs/Cover/AngularLower.lean:27:0: 'CFMPA.Quant.Physical.Tower.angular_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4593/4645] Built Lean_Code.Proofs.Cover.Observers (3.7s)
+✔ [4594/4645] Built Lean_Code.Proofs.Descent.ChamberAtlas (3.4s)
+✔ [4595/4645] Built Lean_Code.Proofs.Cover.Chamber (3.6s)
+✔ [4596/4645] Built Lean_Code.Proofs.Family.Genus (3.7s)
+✔ [4597/4645] Built Lean_Code.Proofs.Descent.UniqueMarking (3.3s)
+✔ [4598/4645] Built Lean_Code.Proofs.Quant.CycleEnergy (3.4s)
+✔ [4599/4645] Built Lean_Code.Proofs.Local.Valences (3.1s)
+ℹ [4600/4645] Built Lean_Code.Proofs.Family.ObserverDisk (4.4s)
+info: Lean_Code/Proofs/Family/ObserverDisk.lean:135:0: 'CFMPA.Quant.Axis.Poles.wall_disk_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4601/4645] Built Lean_Code.Interfaces.Verified (21s)
+info: Lean_Code/Interfaces/Verified.lean:76:0: 'CFMPA.Review.Verified.measured_quant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Verified.lean:77:0: 'CFMPA.Review.Verified.volume_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Verified.lean:78:0: 'CFMPA.Review.Verified.connected_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Verified.lean:79:0: 'CFMPA.disagreement_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Verified.lean:80:0: 'CFMPA.disagreement_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4602/4645] Built Lean_Code.Interfaces.AnnulusWitness (7.4s)
+info: Lean_Code/Interfaces/AnnulusWitness.lean:62:0: 'CFMPA.Quant.Physical.Tower.annulus_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4603/4645] Built Lean_Code.Proofs.Quant.CycleFrame (3.7s)
+✔ [4604/4645] Built Lean_Code.Proofs.Local.AtlasHull (3.2s)
+✔ [4605/4645] Built Lean_Code.Proofs.Family.ObserverCoordinate (4.1s)
+ℹ [4606/4645] Built Lean_Code.Interfaces.TargetChamber (4.6s)
+info: Lean_Code/Interfaces/TargetChamber.lean:85:0: 'CFMPA.Descent.Marking.MetricTarget.original_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4607/4645] Built Lean_Code.Proofs.Quant.CyclePartition (3.3s)
+✔ [4608/4645] Built Lean_Code.Proofs.Local.TiltCriterion (3.3s)
+ℹ [4609/4645] Built Lean_Code.Interfaces.CycleAdapter (3.0s)
+info: Lean_Code/Interfaces/CycleAdapter.lean:80:0: 'CFMPA.Quant.Physical.Cycle.cyclic_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4610/4645] Built Lean_Code.Proofs.Family.Manuscript (8.4s)
+info: Lean_Code/Proofs/Family/Manuscript.lean:131:0: 'CFMPA.Family.thm_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4611/4645] Built Lean_Code.Proofs.Family.ObserverArcs (3.5s)
+✔ [4612/4645] Built Lean_Code.Proofs.Local.CanonicalGeometry (2.0s)
+✔ [4613/4645] Built Lean_Code.Proofs.Quant.CycleCost (3.2s)
+ℹ [4614/4645] Built Lean_Code.Interfaces.TargetAngle (7.4s)
+info: Lean_Code/Interfaces/TargetAngle.lean:78:0: 'CFMPA.Descent.Marking.MetricTarget.turns_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4615/4645] Built Lean_Code.Proofs.Quant.CycleCap (3.7s)
+ℹ [4616/4645] Built Lean_Code.Interfaces.TransferTree (4.3s)
+info: Lean_Code/Interfaces/TransferTree.lean:107:0: 'CFMPA.Quant.Axis.Poles.pushed_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4617/4645] Built Lean_Code.Proofs.Quant.CycleBounds (3.2s)
+✔ [4618/4645] Built Lean_Code.Proofs.Quant.CycleLaw (3.3s)
+ℹ [4619/4645] Built Lean_Code.Interfaces.TargetTree (7.1s)
+info: Lean_Code/Interfaces/TargetTree.lean:84:0: 'CFMPA.Quant.Axis.Poles.target_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4620/4645] Built Lean_Code.Interfaces.CyclicSetup (7.6s)
+info: Lean_Code/Interfaces/CyclicSetup.lean:68:0: 'CFMPA.Quant.Physical.Cycle.cyclic_setup' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4621/4645] Built Lean_Code.Interfaces.TargetTurn (7.7s)
+info: Lean_Code/Interfaces/TargetTurn.lean:75:0: 'CFMPA.Descent.Marking.MetricTarget.target_turns' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4622/4645] Built Lean_Code.Interfaces.CyclicUpper (7.5s)
+info: Lean_Code/Interfaces/CyclicUpper.lean:27:0: 'CFMPA.Quant.Physical.Cycle.cyclic_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4623/4645] Built Lean_Code.Proofs.Family.ObserverOriginal (3.7s)
+✔ [4624/4645] Built Lean_Code.Proofs.Cover.Raw (3.3s)
+ℹ [4625/4645] Built Lean_Code.Interfaces.Unsigned (7.5s)
+info: Lean_Code/Interfaces/Unsigned.lean:85:0: 'CFMPA.Descent.Marking.MetricTarget.one_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4626/4645] Built Lean_Code.Proofs.Cover.RawMark (3.4s)
+✔ [4627/4645] Built Lean_Code.Proofs.Cover.RawDraw (3.4s)
+ℹ [4628/4645] Built Lean_Code.Interfaces.TargetWinding (7.5s)
+info: Lean_Code/Interfaces/TargetWinding.lean:58:0: 'CFMPA.Descent.Marking.MetricTarget.target_winding' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4629/4645] Built Lean_Code.Proofs.Cover.RawSetup (3.6s)
+⚠ [4630/4645] Built Lean_Code.Proofs.ChartTarget (3.3s)
+warning: Lean_Code/Proofs/ChartTarget.lean:15:0: automatically included section variable(s) unused in theorem `CFMPA.Descent.Marking.rim_nonempty`:
+  [Fintype T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Lean_Code/Proofs/ChartTarget.lean:21:0: automatically included section variable(s) unused in theorem `CFMPA.Descent.Marking.chart_noReturn`:
+  [Nonempty T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Lean_Code/Proofs/ChartTarget.lean:28:0: automatically included section variable(s) unused in theorem `CFMPA.Descent.Marking.chart_connected`:
+  [Fintype T]
+  [Nonempty T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype T] [Nonempty T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [4631/4645] Built Lean_Code.Proofs.Cover.RawArc (3.8s)
+✔ [4632/4645] Built Lean_Code.Proofs.Descent.MarkedRigidity (3.3s)
+✔ [4633/4645] Built Lean_Code.Proofs.Cover.RawJoin (3.2s)
+ℹ [4634/4645] Built Lean_Code.Interfaces.VerifiedWords (57s)
+info: Lean_Code/Interfaces/VerifiedWords.lean:65:0: 'CFMPA.Review.Words.literal' depends on axioms: [propext]
+info: Lean_Code/Interfaces/VerifiedWords.lean:66:0: 'CFMPA.Review.Words.manifold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedWords.lean:67:0: 'CFMPA.Review.Words.minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedWords.lean:68:0: 'CFMPA.Review.Words.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedWords.lean:69:0: 'CFMPA.Review.Words.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedWords.lean:70:0: 'CFMPA.Review.Words.shapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedWords.lean:71:0: 'CFMPA.Review.Words.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedWords.lean:72:0: 'CFMPA.Kojima.WordSpace.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedWords.lean:73:0: 'CFMPA.Family.V_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedWords.lean:74:0: 'CFMPA.Family.V_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedWords.lean:75:0: 'CFMPA.Family.Oriented.action' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedWords.lean:76:0: 'CFMPA.Family.Two.ex_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedWords.lean:77:0: 'CFMPA.Family.b_order_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedWords.lean:78:0: 'CFMPA.Kojima.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedWords.lean:79:0: 'CFMPA.Kojima.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4635/4645] Built Lean_Code.Interfaces.ChartTurns (8.2s)
+info: Lean_Code/Interfaces/ChartTurns.lean:91:0: 'CFMPA.Descent.Marking.chart_turns' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4636/4645] Built Lean_Code.Proofs.Cover.RawTurn (3.3s)
+ℹ [4637/4645] Built Lean_Code.Proofs.Cover.Original (7.4s)
+info: Lean_Code/Proofs/Cover/Original.lean:59:0: 'CFMPA.Quant.Physical.Tower.original_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4638/4645] Built Lean_Code.Interfaces.SixWords (12s)
+info: Lean_Code/Interfaces/SixWords.lean:46:0: 'CFMPA.Review.Words.six_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/SixWords.lean:47:0: 'CFMPA.Review.Words.six_spaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/SixWords.lean:48:0: 'CFMPA.Review.Words.six_cores' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4639/4645] Built Lean_Code.Proofs (2.7s)
+✔ [4640/4645] Built Lean_Code.Interfaces (2.7s)
+ℹ [4641/4645] Built Lean_Code.OriginalPaths (7.0s)
+info: Lean_Code/OriginalPaths.lean:93:0: 'FinalTest.original_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4642/4645] Built Lean_Code (2.6s)
+ℹ [4644/4645] Built Showcase_WithProofs (10s)
+info: Showcase_WithProofs.lean:21:0: 'SharpValence.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Showcase_WithProofs.lean:22:0: 'SharpValence.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4645 jobs).

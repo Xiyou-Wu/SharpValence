@@ -14,13 +14,16 @@
 
 **推论 1.2**　即使要求流形可定向、边界连通，且三角剖分具有严格角结构，价数下界 $7$ 仍然最优。证明所用的[反例](docs/Example175.md)由 175 个四面体组成，最小边价数为 $6$。
 
-## 证明入口
+## 从哪里开始读
 
-- [`Review/Expected.lean`](Review/Expected.lean#L50) 用面配对和边长表述主定理。
-- [`CFMPA/Main.lean`](CFMPA/Main.lean#L33) 证明几何实现的存在性和边长的唯一性。[`Review/Manifold.lean`](Review/Manifold.lean#L73) 从流形假设推出主定理。
-- [`Review/Witness175.lean`](Review/Witness175.lean#L16) 验证[最优性证明](CFMPA/Sharp/Expanded.lean#L13)所用的反例。
-- [`CFMPA.lean`](CFMPA.lean) 导入整个证明库。
-- [`Tests/Acceptance.lean`](Tests/Acceptance.lean#L28) 用独立写出的定理陈述核对证明结果。
+| 文件 | 内容 |
+| --- | --- |
+| [`Showcase.lean`](Showcase.lean) | 定理 1.1 和推论 1.2 的 Lean 命题 |
+| [`Showcase_WithProofs.lean`](Showcase_WithProofs.lean) | 这两个命题的证明及公理依赖 |
+| [`Lean_Code.lean`](Lean_Code.lean) | 导入[完整证明库](Lean_Code) |
+| [`docs/Results.md`](docs/Results.md) | 论文全部 27 个编号结果及其 Lean 声明链接 |
+
+[定理 1.1](Lean_Code/MainTheorem.lean#L33) 的证明将定向覆盖上的存在性、下降论证和唯一性结合起来。[流形版本](Lean_Code/Interfaces/Manifold.lean#L73)从流形假设推出展示文件中的边条件。[推论 1.2](Lean_Code/Proofs/Sharp/Expanded.lean#L13) 使用了 [175 个四面体的反例](Lean_Code/Interfaces/Witness175.lean#L16)。
 
 ## 构建
 
@@ -29,7 +32,9 @@
 ```sh
 lake exe cache get
 lake build
-lake env lean Tests/Acceptance.lean
+lake env lean Showcase_WithProofs.lean
 ```
 
-项目使用 Lean 4.28.0，Mathlib 版本由 [`lake-manifest.json`](lake-manifest.json) 锁定。[验收记录](evidence/README.md)包含完整的公理审计与内核回放结果。[证明范围](docs/Scope.md)说明了形式化采用的数学约定。
+项目使用 Lean 4.28.0，Mathlib 版本由 [`lake-manifest.json`](lake-manifest.json) 锁定。最后一条命令会打印两个展示定理所依赖的公理。
+
+运行 `python3 verification/verify.py --full --frozen` 可执行完整的内核回放与公理审计。[服务器验收记录](verification/evidence/README.md)包含从空项目缓存开始的构建日志和离线核对方法。[证明范围](docs/Scope.md)介绍了源码组织及形式化所用的数学约定。

@@ -111,6 +111,6 @@
       "configFile": "lakefile.toml"
     }
   ],
-  "name": "cfmp_a",
+  "name": "SharpValence",
   "lakeDir": ".lake"
 }

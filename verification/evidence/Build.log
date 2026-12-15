@@ -1,0 +1,485 @@
+⚠ [3132/3228] Replayed Lean_Code.Foundations.Flow.Star
+warning: Lean_Code/Foundations/Flow/Star.lean:29:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3186/3228] Replayed Lean_Code.Foundations.Flow.Routing
+warning: Lean_Code/Foundations/Flow/Routing.lean:81:62: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3316/3505] Replayed Lean_Code.Foundations.Assembly.Descent
+warning: Lean_Code/Foundations/Assembly/Descent.lean:11:0: automatically included section variable(s) unused in theorem `CFMP7.Assembly.ordinary_of_delta`:
+  [Fintype T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3374/3505] Replayed Lean_Code.Foundations.Assembly.Rigid
+warning: Lean_Code/Foundations/Assembly/Rigid.lean:61:0: automatically included section variable(s) unused in theorem `CFMP7.Assembly.develops`:
+  [Fintype T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3404/3505] Replayed Lean_Code.Foundations.Geometry.DevelopFaith
+warning: Lean_Code/Foundations/Geometry/DevelopFaith.lean:78:53: unused variable `hu`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3506/4041] Replayed Lean_Code.Foundations.Descent.Round
+warning: Lean_Code/Foundations/Descent/Round.lean:14:5: unused variable `hx`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3531/4041] Replayed Lean_Code.Foundations.Flow.LocalCharges
+warning: Lean_Code/Foundations/Flow/LocalCharges.lean:77:0: automatically included section variable(s) unused in theorem `CFMP7.Flow.Schedule.Binary.charges`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3555/4041] Replayed Lean_Code.Foundations.Winding.ShellEuler
+warning: Lean_Code/Foundations/Winding/ShellEuler.lean:125:29: This simp argument is unused:
+  and_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [̵a̵n̵d̵_̵a̵s̵s̵o̵c̵,̵a̵n̵d̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵a̵n̵d̵_̵c̵o̵m̵m̵,̵n̵e̵_̵c̵o̵m̵m̵]̵[̲a̲n̲d̲_̲a̲s̲s̲o̲c̲,̲ ̲a̲n̲d̲_̲c̲o̲m̲m̲,̲ ̲n̲e̲_̲c̲o̲m̲m̲]̲ at ho
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lean_Code/Foundations/Winding/ShellEuler.lean:125:52: This simp argument is unused:
+  ne_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [and_assoc, ̲and_left_comm, ̲and_comm,̵n̵e̵_̵c̵o̵m̵m̵] at ho
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3615/4041] Replayed Lean_Code.Foundations.Descent.WallStep
+warning: Lean_Code/Foundations/Descent/WallStep.lean:72:0: automatically included section variable(s) unused in theorem `CFMP7.Assembly.Lifts.MarkedCarpets.closed`:
+  [Nonempty T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3642/4041] Replayed Lean_Code.Foundations.Flow.LinkFlat
+warning: Lean_Code/Foundations/Flow/LinkFlat.lean:89:28: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [raised,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lean_Code/Foundations/Flow/LinkFlat.lean:93:28: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [̵r̵a̵i̵s̵e̵d̵,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵a̵b̵s̵_̵s̵u̵b̵_̵c̵o̵m̵m̵[̲r̲a̲i̲s̲e̲d̲,̲ ̲a̲b̲s̲_̲s̲u̲b̲_̲c̲o̲m̲m̲ (d i) (d j)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3654/4041] Replayed Lean_Code.Foundations.Flow.WaveChords
+warning: Lean_Code/Foundations/Flow/WaveChords.lean:63:19: unused variable `hl`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3660/4041] Replayed Lean_Code.Foundations.Flow.SingleStepProjection
+warning: Lean_Code/Foundations/Flow/SingleStepProjection.lean:56:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3670/4041] Replayed Lean_Code.Foundations.Flow.SingleStepSeed
+warning: Lean_Code/Foundations/Flow/SingleStepSeed.lean:51:0: automatically included section variable(s) unused in theorem `CFMP7.Flow.Wave.Start.line`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3735/4041] Replayed Lean_Code.Foundations.Flow.PanelChartSafe
+warning: Lean_Code/Foundations/Flow/PanelChartSafe.lean:50:80: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Lean_Code/Foundations/Flow/PanelChartSafe.lean:51:80: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3772/4041] Replayed Lean_Code.Proofs.AnnulusPaths
+warning: Lean_Code/Proofs/AnnulusPaths.lean:62:23: This simp argument is unused:
+  sum_add_distrib
+
+Hint: Omit it from the simp argument list.
+  simp only [← m̵u̵l̵_̵s̵u̵m̵,̵s̵u̵m̵_̵a̵d̵d̵_̵d̵i̵s̵t̵r̵i̵b̵,̵s̵u̵m̵_̵s̵u̵b̵_̵d̵i̵s̵t̵r̵i̵b̵,̵c̵o̵u̵n̵t̵_̵s̵u̵m̵]̵m̲u̲l̲_̲s̲u̲m̲,̲ ̲s̲u̲m̲_̲s̲u̲b̲_̲d̲i̲s̲t̲r̲i̲b̲,̲ ̲c̲o̲u̲n̲t̲_̲s̲u̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lean_Code/Proofs/AnnulusPaths.lean:65:0: automatically included section variable(s) unused in theorem `CFMPA.Annulus.Flow.lam_sum`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [3812/4041] Replayed Lean_Code.Proofs.B175.Cert.Residual
+info: Lean_Code/Proofs/B175/Cert/Residual.lean:21:0: 'CFMPA.B175.Cert.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3814/4041] Replayed Lean_Code.Proofs.B175.Data
+info: Lean_Code/Proofs/B175/Data.lean:81:0: 'CFMPA.B175.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3816/4041] Replayed Lean_Code.Proofs.B175.Degree
+info: Lean_Code/Proofs/B175/Degree.lean:16:0: 'CFMPA.B175.checkDegree_ok' depends on axioms: [propext, Quot.sound]
+ℹ [3818/4041] Replayed Lean_Code.Proofs.B175.Left
+info: Lean_Code/Proofs/B175/Left.lean:58:0: 'CFMPA.B175.checkLeft_ok' depends on axioms: [propext, Quot.sound]
+ℹ [3819/4041] Replayed Lean_Code.Proofs.B175.Right
+info: Lean_Code/Proofs/B175/Right.lean:163:0: 'CFMPA.B175.checkRight_ok' depends on axioms: [propext, Quot.sound]
+ℹ [3820/4041] Replayed Lean_Code.Proofs.B175.Tree
+info: Lean_Code/Proofs/B175/Tree.lean:58:0: 'CFMPA.B175.checkTree_ok' depends on axioms: [propext, Quot.sound]
+ℹ [3821/4041] Replayed Lean_Code.Proofs.B175.Tag
+info: Lean_Code/Proofs/B175/Tag.lean:106:0: 'CFMPA.B175.checkTag_ok' depends on axioms: [propext, Quot.sound]
+ℹ [3822/4041] Replayed Lean_Code.Proofs.B175.Edges
+info: Lean_Code/Proofs/B175/Edges.lean:95:0: 'CFMPA.B175.weight_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Proofs/B175/Edges.lean:96:0: 'CFMPA.B175.degree_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Proofs/B175/Edges.lean:97:0: 'CFMPA.B175.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Proofs/B175/Edges.lean:98:0: 'CFMPA.B175.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Proofs/B175/Edges.lean:99:0: 'CFMPA.B175.regular_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Proofs/B175/Edges.lean:100:0: 'CFMPA.B175.sum_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3848/4041] Replayed Lean_Code.Interfaces.Ends
+info: Lean_Code/Interfaces/Ends.lean:85:0: 'CFMPA.Review.noReturn_iff_coherent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Ends.lean:86:0: 'CFMPA.Review.noReturn_iff_two_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3867/4041] Replayed Lean_Code.Interfaces.NineMono
+info: Lean_Code/Interfaces/NineMono.lean:102:0: 'CFMPA.Review.Nine.raise_to_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3868/4041] Replayed Lean_Code.Proofs.Sharp.NineTrig
+warning: Lean_Code/Proofs/Sharp/NineTrig.lean:15:22: `Set.left_mem_Ici` has been deprecated: Use `Set.self_mem_Ici` instead
+ℹ [3869/4041] Replayed Lean_Code.Interfaces.Nine
+info: Lean_Code/Interfaces/Nine.lean:121:0: 'CFMPA.Review.Nine.spoke' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3892/4041] Replayed Lean_Code.Proofs.Sharp.ModelSpace
+warning: Lean_Code/Proofs/Sharp/ModelSpace.lean:15:6: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3921/4041] Replayed Lean_Code.Proofs.Hessian.Trial
+warning: Lean_Code/Proofs/Hessian/Trial.lean:74:4: 'change cosh (minus (diag t) i) = cosh (minus (diag t) 0)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [3934/4041] Replayed Lean_Code.Proofs.Family.Lengths
+warning: Lean_Code/Proofs/Family/Lengths.lean:11:0: automatically included section variable(s) unused in theorem `CFMPA.Family.lengths_at`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Lean_Code/Proofs/Family/Lengths.lean:23:0: automatically included section variable(s) unused in theorem `CFMPA.Family.lengths_pos`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [3938/4041] Replayed Lean_Code.Interfaces.NoPush
+info: Lean_Code/Interfaces/NoPush.lean:83:0: 'CFMPA.Review.Walls.no_outpush' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3944/4496] Replayed Lean_Code.Proofs.Bridge
+warning: Lean_Code/Proofs/Bridge.lean:26:0: automatically included section variable(s) unused in theorem `CFMPA.length_coordinates`:
+  [Fintype T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [3954/4496] Replayed Lean_Code.Proofs.B175.Final
+info: Lean_Code/Proofs/B175/Final.lean:47:0: 'CFMPA.B175.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3971/4496] Replayed Lean_Code.Interfaces.Walls
+info: Lean_Code/Interfaces/Walls.lean:114:0: 'CFMPA.Review.Walls.permute' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3974/4496] Replayed Lean_Code.Proofs.Sharp.Developed
+warning: Lean_Code/Proofs/Sharp/Developed.lean:17:0: automatically included section variable(s) unused in theorem `CFMPA.Development.bd_closed`:
+  [CompactSpace Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: Lean_Code/Proofs/Sharp/Developed.lean:73:0: 'CFMPA.Development.developed' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3983/4496] Replayed Lean_Code.Proofs.Family.Recognize
+warning: Lean_Code/Proofs/Family/Recognize.lean:22:0: automatically included section variable(s) unused in theorem `CFMPA.Family.step_eq`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [3995/4496] Replayed Lean_Code.Proofs.Family.Projection
+info: Lean_Code/Proofs/Family/Projection.lean:56:0: 'CFMPA.Family.word_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4004/4496] Replayed Lean_Code.Proofs.Family.Gap
+warning: Lean_Code/Proofs/Family/Gap.lean:60:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ℹ [4011/4496] Replayed Lean_Code.Proofs.Family.Uniform
+info: Lean_Code/Proofs/Family/Uniform.lean:75:0: 'CFMPA.Family.uniform_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4021/4496] Replayed Lean_Code.Interfaces.Frontier
+info: Lean_Code/Interfaces/Frontier.lean:134:0: 'CFMPA.Review.Walls.frontier_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Frontier.lean:135:0: 'CFMPA.Review.Walls.permute_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4029/4496] Replayed Lean_Code.Proofs.Family.WeakBuild
+info: Lean_Code/Proofs/Family/WeakBuild.lean:77:0: 'CFMPA.Family.Weak.exists_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4049/4496] Replayed Lean_Code.Proofs.Termwise
+warning: Lean_Code/Proofs/Termwise.lean:18:0: automatically included section variable(s) unused in theorem `CFMPA.Series.W_bound`:
+  [Fintype T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [4119/4496] Replayed Lean_Code.Proofs.Hessian.Spacing
+warning: Lean_Code/Proofs/Hessian/Spacing.lean:43:48: unused variable `hc`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ℹ [4133/4496] Replayed Lean_Code.Interfaces.SeamSign
+info: Lean_Code/Interfaces/SeamSign.lean:66:0: 'CFMPA.Review.Germs.seam_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4134/4496] Replayed Lean_Code.Interfaces.LocalOrientation
+info: Lean_Code/Interfaces/LocalOrientation.lean:122:0: 'CFMPA.Review.Germs.mid_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/LocalOrientation.lean:123:0: 'CFMPA.Review.Germs.slot_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/LocalOrientation.lean:124:0: 'CFMPA.Review.Germs.noReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4135/4496] Replayed Lean_Code.Interfaces.Expected
+info: Lean_Code/Interfaces/Expected.lean:69:0: 'CFMPA.Review.measured_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Expected.lean:70:0: 'CFMPA.Review.expected_implies_unique_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4136/4496] Replayed Lean_Code.Interfaces.External
+info: Lean_Code/Interfaces/External.lean:72:0: 'CFMPA.Review.Germs.center_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/External.lean:73:0: 'CFMPA.Review.Germs.of_euclidean_orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/External.lean:74:0: 'CFMPA.Review.Germs.external_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4137/4496] Replayed Lean_Code.Interfaces.Branch
+info: Lean_Code/Interfaces/Branch.lean:127:0: 'CFMPA.Review.Branch.cover_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4138/4496] Replayed Lean_Code.Interfaces.BranchAxis
+info: Lean_Code/Interfaces/BranchAxis.lean:147:0: 'CFMPA.Review.Branch.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4139/4496] Replayed Lean_Code.Interfaces.BranchLift
+info: Lean_Code/Interfaces/BranchLift.lean:137:0: 'CFMPA.Review.Branch.agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4143/4496] Replayed Lean_Code.Interfaces.Manifold
+info: Lean_Code/Interfaces/Manifold.lean:84:0: 'CFMPA.Review.Branch.noReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Manifold.lean:85:0: 'CFMPA.Review.manifold_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4145/4496] Replayed Lean_Code.Interfaces.Locality
+info: Lean_Code/Interfaces/Locality.lean:105:0: 'CFMPA.Volume.Series.w_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Locality.lean:106:0: 'CFMPA.Volume.Series.w_valences' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Locality.lean:107:0: 'CFMPA.Volume.Series.w_eqOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4157/4496] Replayed Lean_Code.Interfaces.Free
+info: Lean_Code/Interfaces/Free.lean:86:0: 'CFMPA.Review.Branch.isCovering' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4159/4496] Replayed Lean_Code.Proofs.Family.Chamber
+info: Lean_Code/Proofs/Family/Chamber.lean:175:0: 'CFMPA.Descent.Marking.Chamber.of_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4168/4496] Replayed Lean_Code.Interfaces.LiftPiece
+info: Lean_Code/Interfaces/LiftPiece.lean:61:0: 'CFMPA.Kojima.lift_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/LiftPiece.lean:62:0: 'CFMPA.Kojima.lift_piece_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4181/4496] Replayed Lean_Code.Interfaces.TargetChamber
+info: Lean_Code/Interfaces/TargetChamber.lean:85:0: 'CFMPA.Descent.Marking.MetricTarget.original_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4216/4496] Replayed Lean_Code.Interfaces.Displace
+info: Lean_Code/Interfaces/Displace.lean:114:0: 'CFMPA.Quant.Axis.actual_displace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4231/4496] Replayed Lean_Code.Proofs.Volume.SevenAnnulus
+info: Lean_Code/Proofs/Volume/SevenAnnulus.lean:41:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+ℹ [4232/4496] Replayed Lean_Code.Proofs.RadialMass
+info: Lean_Code/Proofs/RadialMass.lean:55:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+ℹ [4238/4496] Replayed Lean_Code.Interfaces.DiskMoves
+info: Lean_Code/Interfaces/DiskMoves.lean:39:0: 'CFMPA.Quant.Physical.Tower.Address.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4252/4496] Replayed Lean_Code.Interfaces.DiskCap
+info: Lean_Code/Interfaces/DiskCap.lean:57:0: 'CFMPA.Quant.Physical.Tower.marked_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/DiskCap.lean:58:0: 'CFMPA.Quant.Physical.Tower.MarkedTurn.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4253/4496] Replayed Lean_Code.Interfaces.DisplaceActual
+info: Lean_Code/Interfaces/DisplaceActual.lean:62:0: 'CFMPA.Quant.Physical.Tower.marked_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4263/4496] Replayed Lean_Code.Proofs.Cover.RadialLinear
+warning: Lean_Code/Proofs/Cover/RadialLinear.lean:136:4: 'change (∑ x : X 1, if (ticket s b u j : X 1) = x then coeff u j * f x else 0) = _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ℹ [4269/4496] Replayed Lean_Code.Interfaces.AnnulusFinal
+info: Lean_Code/Interfaces/AnnulusFinal.lean:22:0: 'CFMPA.Quant.Physical.Tower.turnbound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4270/4496] Replayed Lean_Code.Interfaces.AnnulusWitness
+info: Lean_Code/Interfaces/AnnulusWitness.lean:62:0: 'CFMPA.Quant.Physical.Tower.annulus_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4274/4496] Replayed Lean_Code.Interfaces.TargetAngle
+info: Lean_Code/Interfaces/TargetAngle.lean:78:0: 'CFMPA.Descent.Marking.MetricTarget.turns_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4275/4496] Replayed Lean_Code.Interfaces.TransferTree
+info: Lean_Code/Interfaces/TransferTree.lean:107:0: 'CFMPA.Quant.Axis.Poles.pushed_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4280/4496] Replayed Lean_Code.Interfaces.TargetTree
+info: Lean_Code/Interfaces/TargetTree.lean:84:0: 'CFMPA.Quant.Axis.Poles.target_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4281/4496] Replayed Lean_Code.Interfaces.TargetTurn
+info: Lean_Code/Interfaces/TargetTurn.lean:75:0: 'CFMPA.Descent.Marking.MetricTarget.target_turns' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4282/4496] Replayed Lean_Code.Interfaces.Unsigned
+info: Lean_Code/Interfaces/Unsigned.lean:85:0: 'CFMPA.Descent.Marking.MetricTarget.one_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4283/4496] Replayed Lean_Code.Interfaces.TargetWinding
+info: Lean_Code/Interfaces/TargetWinding.lean:58:0: 'CFMPA.Descent.Marking.MetricTarget.target_winding' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4284/4496] Replayed Lean_Code.Interfaces.Marked
+info: Lean_Code/Interfaces/Marked.lean:58:0: 'CFMPA.Review.noReturn_of_presentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Marked.lean:59:0: 'CFMPA.Review.marked_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4286/4496] Replayed Lean_Code.Proofs.ChartTarget
+warning: Lean_Code/Proofs/ChartTarget.lean:15:0: automatically included section variable(s) unused in theorem `CFMPA.Descent.Marking.rim_nonempty`:
+  [Fintype T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Lean_Code/Proofs/ChartTarget.lean:21:0: automatically included section variable(s) unused in theorem `CFMPA.Descent.Marking.chart_noReturn`:
+  [Nonempty T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Lean_Code/Proofs/ChartTarget.lean:28:0: automatically included section variable(s) unused in theorem `CFMPA.Descent.Marking.chart_connected`:
+  [Fintype T]
+  [Nonempty T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype T] [Nonempty T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [4291/4496] Replayed Lean_Code.Proofs.Family.ObserverLoop
+info: Lean_Code/Proofs/Family/ObserverLoop.lean:118:0: 'CFMPA.Quant.Axis.Poles.actual_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Proofs/Family/ObserverLoop.lean:119:0: 'CFMPA.Quant.Axis.Poles.viewed_winding' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4292/4496] Replayed Lean_Code.Proofs.Family.ObserverHomotopy
+info: Lean_Code/Proofs/Family/ObserverHomotopy.lean:95:0: 'CFMPA.Quant.Axis.Poles.observer_homotopy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4308/4496] Replayed Lean_Code.Proofs.Cover.AngularLower
+info: Lean_Code/Proofs/Cover/AngularLower.lean:27:0: 'CFMPA.Quant.Physical.Tower.angular_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4338/4496] Replayed Lean_Code.Proofs.Family.ObserverDisk
+info: Lean_Code/Proofs/Family/ObserverDisk.lean:135:0: 'CFMPA.Quant.Axis.Poles.wall_disk_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4353/4496] Replayed Lean_Code.Proofs.Cover.Original
+info: Lean_Code/Proofs/Cover/Original.lean:59:0: 'CFMPA.Quant.Physical.Tower.original_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4402/4496] Replayed Lean_Code.Proofs.Family.Valid
+warning: Lean_Code/Proofs/Family/Valid.lean:45:0: automatically included section variable(s) unused in theorem `CFMPA.Descent.Link.ker_rank`:
+  [Fintype T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: Lean_Code/Proofs/Family/Valid.lean:69:0: 'CFMPA.Descent.Link.valid_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4422/4496] Replayed Lean_Code.Proofs.Family.ConeCoords
+warning: Lean_Code/Proofs/Family/ConeCoords.lean:56:51: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Lean_Code/Proofs/Family/ConeCoords.lean:63:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Lean_Code/Proofs/Family/ConeCoords.lean:63:47: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Lean_Code/Proofs/Family/ConeCoords.lean:67:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Lean_Code/Proofs/Family/ConeCoords.lean:67:47: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Lean_Code/Proofs/Family/ConeCoords.lean:79:79: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [4424/4496] Replayed Lean_Code.Proofs.Volume.FanRay
+warning: Lean_Code/Proofs/Volume/FanRay.lean:24:92: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Lean_Code/Proofs/Volume/FanRay.lean:42:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Lean_Code/Proofs/Volume/FanRay.lean:49:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Lean_Code/Proofs/Volume/FanRay.lean:49:60: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ℹ [4430/4496] Replayed Lean_Code.Proofs.Family.Counts
+info: Lean_Code/Proofs/Family/Counts.lean:68:0: 'CFMPA.Family.fiber_refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4431/4496] Replayed Lean_Code.Proofs.Family.Homeo
+info: Lean_Code/Proofs/Family/Homeo.lean:96:0: 'CFMPA.Family.b_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Proofs/Family/Homeo.lean:97:0: 'CFMPA.Family.b_order_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Proofs/Family/Homeo.lean:98:0: 'CFMPA.Family.b_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4433/4496] Replayed Lean_Code.Proofs.Family.Orientation
+info: Lean_Code/Proofs/Family/Orientation.lean:98:0: 'CFMPA.Family.Oriented.orientation_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4445/4496] Replayed Lean_Code.Interfaces.Sheets
+info: Lean_Code/Interfaces/Sheets.lean:88:0: 'CFMPA.Review.hasSheets' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4446/4496] Replayed Lean_Code.Interfaces.Transit
+info: Lean_Code/Interfaces/Transit.lean:94:0: 'CFMPA.Review.Sheets.project_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4447/4496] Replayed Lean_Code.Interfaces.Pullback
+info: Lean_Code/Interfaces/Pullback.lean:75:0: 'CFMPA.Review.pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Pullback.lean:76:0: 'CFMPA.Review.pullback_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Pullback.lean:77:0: 'CFMPA.Review.complexity_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4449/4496] Replayed Lean_Code.Proofs.Family.Manuscript
+info: Lean_Code/Proofs/Family/Manuscript.lean:131:0: 'CFMPA.Family.thm_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4508/4645] Replayed Lean_Code.Proofs.Family.TurnLift
+info: Lean_Code/Proofs/Family/TurnLift.lean:59:0: 'CFMPA.Quant.Axis.Poles.turn_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4524/4645] Replayed Lean_Code.Proofs.SecondVariation
+warning: Lean_Code/Proofs/SecondVariation.lean:14:0: automatically included section variable(s) unused in theorem `CFMPA.Global.hess_positive`:
+  [Fintype (Edge P)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype (Edge P)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [4573/4645] Replayed Lean_Code.Interfaces.SmallAngle
+warning: Lean_Code/Interfaces/SmallAngle.lean:88:57: unused variable `hf`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: Lean_Code/Interfaces/SmallAngle.lean:129:0: 'CFMPA.Review.angle_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4606/4645] Replayed Lean_Code.Proofs.Sharp.Expanded
+info: Lean_Code/Proofs/Sharp/Expanded.lean:41:0: 'CFMPA.Sharp.sharp_expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4609/4645] Replayed Lean_Code.Proofs.UniformCycle
+warning: Lean_Code/Proofs/UniformCycle.lean:54:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Lean_Code/Proofs/UniformCycle.lean:84:46: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Lean_Code/Proofs/UniformCycle.lean:88:46: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Lean_Code/Proofs/UniformCycle.lean:103:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ℹ [4622/4645] Replayed Lean_Code.Interfaces.Circuit
+info: Lean_Code/Interfaces/Circuit.lean:89:0: 'CFMPA.Review.Circuit.exists_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Circuit.lean:90:0: 'CFMPA.Review.Circuit.fixesEnds_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4623/4645] Replayed Lean_Code.Interfaces.Affine
+info: Lean_Code/Interfaces/Affine.lean:101:0: 'CFMPA.Review.FaceData.unique' depends on axioms: [propext, Quot.sound]
+info: Lean_Code/Interfaces/Affine.lean:102:0: 'CFMPA.Review.FaceData.affine_on_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Affine.lean:103:0: 'CFMPA.Review.FaceData.affine_omitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Affine.lean:104:0: 'CFMPA.Review.FaceData.realizable_of_expected' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4624/4645] Replayed Lean_Code.Interfaces.ChartTurns
+info: Lean_Code/Interfaces/ChartTurns.lean:91:0: 'CFMPA.Descent.Marking.chart_turns' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4625/4645] Replayed Lean_Code.Interfaces.CycleAdapter
+info: Lean_Code/Interfaces/CycleAdapter.lean:80:0: 'CFMPA.Quant.Physical.Cycle.cyclic_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4626/4645] Replayed Lean_Code.Interfaces.CyclicSetup
+info: Lean_Code/Interfaces/CyclicSetup.lean:68:0: 'CFMPA.Quant.Physical.Cycle.cyclic_setup' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4627/4645] Replayed Lean_Code.Interfaces.CyclicUpper
+info: Lean_Code/Interfaces/CyclicUpper.lean:27:0: 'CFMPA.Quant.Physical.Cycle.cyclic_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4628/4645] Replayed Lean_Code.Interfaces.Hyperboloid
+info: Lean_Code/Interfaces/Hyperboloid.lean:139:0: 'CFMPA.Review.Hyperboloid.polar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Hyperboloid.lean:140:0: 'CFMPA.Review.Hyperboloid.compact_solid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Hyperboloid.lean:141:0: 'CFMPA.Review.Hyperboloid.metric_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4629/4645] Replayed Lean_Code.Interfaces.LocalPolynomial
+info: Lean_Code/Interfaces/LocalPolynomial.lean:37:0: 'CFMPA.Volume.Series.local_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4630/4645] Replayed Lean_Code.Interfaces.Measure
+info: Lean_Code/Interfaces/Measure.lean:95:0: 'CFMPA.Review.Volume.measure_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Measure.lean:96:0: 'CFMPA.Review.Volume.total_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4631/4645] Replayed Lean_Code.Interfaces.Seams
+warning: Lean_Code/Interfaces/Seams.lean:26:31: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: Lean_Code/Interfaces/Seams.lean:113:0: 'CFMPA.Review.Volume.skeleton_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Seams.lean:114:0: 'CFMPA.Review.Volume.boundary_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4632/4645] Replayed Lean_Code.Interfaces.MeasureChart
+info: Lean_Code/Interfaces/MeasureChart.lean:90:0: 'CFMPA.Review.Volume.image_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/MeasureChart.lean:91:0: 'CFMPA.Review.Volume.local_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4633/4645] Replayed Lean_Code.Interfaces.VerifiedWords
+info: Lean_Code/Interfaces/VerifiedWords.lean:65:0: 'CFMPA.Review.Words.literal' depends on axioms: [propext]
+info: Lean_Code/Interfaces/VerifiedWords.lean:66:0: 'CFMPA.Review.Words.manifold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedWords.lean:67:0: 'CFMPA.Review.Words.minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedWords.lean:68:0: 'CFMPA.Review.Words.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedWords.lean:69:0: 'CFMPA.Review.Words.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedWords.lean:70:0: 'CFMPA.Review.Words.shapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedWords.lean:71:0: 'CFMPA.Review.Words.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedWords.lean:72:0: 'CFMPA.Kojima.WordSpace.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedWords.lean:73:0: 'CFMPA.Family.V_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedWords.lean:74:0: 'CFMPA.Family.V_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedWords.lean:75:0: 'CFMPA.Family.Oriented.action' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedWords.lean:76:0: 'CFMPA.Family.Two.ex_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedWords.lean:77:0: 'CFMPA.Family.b_order_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedWords.lean:78:0: 'CFMPA.Kojima.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedWords.lean:79:0: 'CFMPA.Kojima.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4634/4645] Replayed Lean_Code.Interfaces.SixWords
+info: Lean_Code/Interfaces/SixWords.lean:46:0: 'CFMPA.Review.Words.six_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/SixWords.lean:47:0: 'CFMPA.Review.Words.six_spaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/SixWords.lean:48:0: 'CFMPA.Review.Words.six_cores' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4635/4645] Replayed Lean_Code.Interfaces.Verified
+info: Lean_Code/Interfaces/Verified.lean:76:0: 'CFMPA.Review.Verified.measured_quant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Verified.lean:77:0: 'CFMPA.Review.Verified.volume_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Verified.lean:78:0: 'CFMPA.Review.Verified.connected_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Verified.lean:79:0: 'CFMPA.disagreement_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/Verified.lean:80:0: 'CFMPA.disagreement_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4636/4645] Replayed Lean_Code.Interfaces.VerifiedSurface
+info: Lean_Code/Interfaces/VerifiedSurface.lean:60:0: 'CFMPA.Review.Surface.turn_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedSurface.lean:61:0: 'CFMPA.Sharp.lemma72_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedSurface.lean:62:0: 'CFMPA.Sharp.euler_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lean_Code/Interfaces/VerifiedSurface.lean:63:0: 'CFMPA.Development.uniform_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4637/4645] Replayed Lean_Code.Interfaces.Witness175
+info: Lean_Code/Interfaces/Witness175.lean:54:0: 'CFMPA.Review.Witness.example_175' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4639/4645] Replayed Lean_Code.OriginalPaths
+info: Lean_Code/OriginalPaths.lean:93:0: 'FinalTest.original_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4644/4645] Replayed Showcase_WithProofs
+info: Showcase_WithProofs.lean:21:0: 'SharpValence.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Showcase_WithProofs.lean:22:0: 'SharpValence.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4645 jobs).
