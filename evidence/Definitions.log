@@ -1,0 +1,163 @@
+def CFMP7.Spec.degree : {T : Type} → (P : CFMP7.Realization.Pairing T) → [Fintype T] → CFMP7.Spec.Edge P → ℕ :=
+fun {T} P [Fintype T] e => (CFMP7.Spec.slots P e).card
+'CFMP7.Spec.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CFMP7.Spec.Seven : {T : Type} → CFMP7.Realization.Pairing T → [Fintype T] → Prop :=
+fun {T} P [Fintype T] => ∀ (e : CFMP7.Spec.Edge P), 7 ≤ CFMP7.Spec.degree P e
+'CFMP7.Spec.Seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure CFMP7.Spec.Closed {T : Type} (P : CFMP7.Realization.Pairing T) [Fintype T] (X : CFMP7.Spec.Edge P → ℝ) : Prop
+number of parameters: 4
+fields:
+  CFMP7.Spec.Closed.pos : ∀ (e : CFMP7.Spec.Edge P), 1 < X e
+  CFMP7.Spec.Closed.ordinary : ∀ (t : T),
+      CFMP7.Realization.Ordinary (CFMP7.Realization.gramOf (CFMP7.Spec.edgeMap P) X ⋯ t)
+  CFMP7.Spec.Closed.angles : ∀ (s : CFMP7.Spec.SlotAt T), CFMP7.Spec.dihedral P X s ∈ Set.Ioo 0 Real.pi
+  CFMP7.Spec.Closed.turns : ∀ (e : CFMP7.Spec.Edge P),
+      ∑ s ∈ CFMP7.Spec.slots P e, CFMP7.Spec.dihedral P X s = 2 * Real.pi
+constructor:
+  CFMP7.Spec.Closed.mk {T : Type} {P : CFMP7.Realization.Pairing T} [Fintype T] {X : CFMP7.Spec.Edge P → ℝ}
+    (pos : ∀ (e : CFMP7.Spec.Edge P), 1 < X e)
+    (ordinary : ∀ (t : T), CFMP7.Realization.Ordinary (CFMP7.Realization.gramOf (CFMP7.Spec.edgeMap P) X pos t))
+    (angles : ∀ (s : CFMP7.Spec.SlotAt T), CFMP7.Spec.dihedral P X s ∈ Set.Ioo 0 Real.pi)
+    (turns : ∀ (e : CFMP7.Spec.Edge P), ∑ s ∈ CFMP7.Spec.slots P e, CFMP7.Spec.dihedral P X s = 2 * Real.pi) :
+    CFMP7.Spec.Closed P X
+'CFMP7.Spec.Closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CFMP7.Spec.Atlas : {T : Type} →
+  {P : CFMP7.Realization.Pairing T} → {G : T → CFMP7.Realization.Gram} → CFMP7.Realization.Compatible P G → Prop :=
+fun {T} {P} {G} p =>
+  ∃ m,
+    CFMP7.Spec.metricTopology m = inferInstance ∧
+      CFMP7.Spec.LocalPieces p m ∧
+        CompleteSpace (CFMP7.Realization.Glued p) ∧
+          CFMP7.Spec.FiniteVolume (CFMP7.Realization.Glued p) ∧
+            ∀ (x : CFMP7.Realization.Glued p), CFMP7.Spec.LocalChart (CFMP7.Spec.boundary p) x
+'CFMP7.Spec.Atlas' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CFMP7.Spec.Marked : {T : Type} →
+  {P : CFMP7.Realization.Pairing T} → {G : T → CFMP7.Realization.Gram} → CFMP7.Realization.Compatible P G → Prop :=
+fun {T} {P} {G} p =>
+  (∀ (t : T), IsCompact {x | CFMP7.Realization.Block (G t) x}) ∧
+    (∀ (t : T) (i : CFMP7.Realization.Idx) (x y : CFMP7.Realization.Face (G t) i),
+        CFMP7.Realization.distCosh (G (P.mate t i)) ↑(⋯.faceEquiv x) ↑(⋯.faceEquiv y) =
+          CFMP7.Realization.distCosh (G t) ↑x ↑y) ∧
+      ∃ h,
+        ∀ (x : CFMP7.Realization.Pieces G),
+          h (Quot.mk (CFMP7.Realization.Seam p) x) =
+            Quot.mk (CFMP7.Realization.Seam ⋯) (CFMP7.Kernel.overall G (fun x => CFMP7.Kernel.standard) x)
+'CFMP7.Spec.Marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CFMP7.Spec.LocalChart : {X : Type} → [MetricSpace X] → Set X → X → Prop :=
+fun {X} [MetricSpace X] bd x =>
+  ∃ r φ,
+    0 < r ∧
+      φ x = ![1, 0, 0, 0] ∧
+        Set.BijOn φ (Metric.ball x r) (CFMP7.Spec.modelBall (x ∈ bd) r) ∧
+          (∀ y ∈ Metric.ball x r, y ∈ bd ↔ x ∈ bd ∧ φ y 3 = 0) ∧
+            ∀ y ∈ Metric.ball x r, ∀ z ∈ Metric.ball x r, Real.cosh (dist y z) = -CFMP7.Spec.lorentz (φ y) (φ z)
+'CFMP7.Spec.LocalChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CFMP7.Realization.Ordinary : CFMP7.Realization.Gram → Prop :=
+fun A =>
+  0 <
+    CFMP7.Gram.delta (CFMP7.Realization.edge A 0 1) (CFMP7.Realization.edge A 0 2) (CFMP7.Realization.edge A 0 3)
+      (CFMP7.Realization.edge A 1 2) (CFMP7.Realization.edge A 1 3) (CFMP7.Realization.edge A 2 3)
+'CFMP7.Realization.Ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CFMPA.Geometry : {T : Type} → [Fintype T] → (P : CFMP7.Realization.Pairing T) → (CFMP7.Spec.Edge P → ℝ) → Prop :=
+fun {T} [Fintype T] P L =>
+  (∀ (e : CFMP7.Spec.Edge P), 0 < L e) ∧
+    ∃ (h : CFMP7.Spec.Closed P (Real.cosh ∘ L)),
+      have p := ⋯;
+      CFMP7.Spec.Marked p ∧ CFMP7.Spec.Atlas p
+'CFMPA.Geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CFMPA.Equations : {T : Type} → [Fintype T] → (P : CFMP7.Realization.Pairing T) → (CFMP7.Spec.Edge P → ℝ) → Prop :=
+fun {T} [Fintype T] P L =>
+  (∀ (e : CFMP7.Spec.Edge P), 0 < L e) ∧
+    ∀ (e : CFMP7.Spec.Edge P), ∑ s ∈ CFMP7.Spec.slots P e, CFMP7.Spec.dihedral P (Real.cosh ∘ L) s = 2 * Real.pi
+'CFMPA.Equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CFMPA.Review.NoReturn : {T : Type} → CFMP7.Realization.Pairing T → Prop :=
+fun {T} P =>
+  ∀ (t : T) (j k : CFMP7.Realization.Idx), j ≠ k → ¬Relation.EqvGen (CFMPA.Review.Cross P) (t, j, k) (t, k, j)
+'CFMPA.Review.NoReturn' depends on axioms: [Quot.sound]
+def CFMPA.Review.Measured : {T : Type} →
+  [Fintype T] → (P : CFMP7.Realization.Pairing T) → (CFMP7.Spec.Edge P → ℝ) → Prop :=
+fun {T} [Fintype T] P L =>
+  (∀ (e : CFMP7.Spec.Edge P), 0 < L e) ∧
+    ∃ (h : ∀ (e : CFMP7.Spec.Edge P), 1 < Real.cosh (L e)),
+      let G := CFMP7.Realization.gramOf (CFMP7.Spec.edgeMap P) (fun e => Real.cosh (L e)) h;
+      have p := ⋯;
+      (∀ (t : T), CFMP7.Realization.Ordinary (G t)) ∧
+        (∀ (t : T) (i j : CFMP7.Realization.Idx),
+            i ≠ j →
+              CFMP7.Realization.distCosh (G t) (CFMP7.Realization.corner (G t) i j)
+                  (CFMP7.Realization.corner (G t) j i) =
+                Real.cosh (L (CFMP7.Spec.read P (t, CFMP7.Glue.index i j)))) ∧
+          (∀ (s : CFMP7.Spec.SlotAt T), CFMP7.Spec.dihedral P (fun e => Real.cosh (L e)) s ∈ Set.Ioo 0 Real.pi) ∧
+            (∀ (e : CFMP7.Spec.Edge P),
+                ∑ s with CFMP7.Spec.read P s = e, CFMP7.Spec.dihedral P (fun e => Real.cosh (L e)) s = 2 * Real.pi) ∧
+              (∀ (t : T), IsCompact {x | CFMP7.Realization.Block (G t) x}) ∧
+                (∀ (t : T) (i : CFMP7.Realization.Idx) (x y : CFMP7.Realization.Face (G t) i),
+                    CFMP7.Realization.distCosh (G (P.mate t i)) ↑(⋯.faceEquiv x) ↑(⋯.faceEquiv y) =
+                      CFMP7.Realization.distCosh (G t) ↑x ↑y) ∧
+                  (∃ h_1,
+                      ∀ (x : CFMP7.Realization.Pieces G),
+                        h_1 (Quot.mk (CFMP7.Realization.Seam p) x) =
+                          Quot.mk (CFMP7.Realization.Seam ⋯)
+                            (CFMP7.Kernel.overall G (fun x => CFMP7.Kernel.standard) x)) ∧
+                    ∃ m,
+                      CFMP7.Spec.metricTopology m = inferInstance ∧
+                        CFMP7.Spec.LocalPieces p m ∧
+                          CompleteSpace (CFMP7.Realization.Glued p) ∧
+                            CFMP7.Spec.FiniteVolume (CFMP7.Realization.Glued p) ∧
+                              ∀ (x : CFMP7.Realization.Glued p), CFMP7.Spec.LocalChart (CFMP7.Spec.boundary p) x
+'CFMPA.Review.Measured' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CFMPA.Review.Expected : Prop :=
+∀ (T : Type) [inst : Fintype T] [Nonempty T] (P : CFMP7.Realization.Pairing T),
+  (∀ (t : T) (j k : CFMP7.Realization.Idx), j ≠ k → ¬Relation.EqvGen (CFMPA.Review.Cross P) (t, j, k) (t, k, j)) →
+    (∀ (e : CFMP7.Spec.Edge P), 7 ≤ {s | CFMP7.Spec.read P s = e}.card) →
+      ∃ L,
+        CFMPA.Review.Measured P L ∧
+          ∀ (L' : CFMP7.Spec.Edge P → ℝ),
+            (∀ (e : CFMP7.Spec.Edge P), 0 < L' e) →
+              (∀ (e : CFMP7.Spec.Edge P),
+                  ∑ s with CFMP7.Spec.read P s = e, CFMP7.Spec.dihedral P (fun a => Real.cosh (L' a)) s = 2 * Real.pi) →
+                L' = L
+'CFMPA.Review.Expected' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CFMPA.Sharp.OrientedManifold : {T : Type} → CFMP7.Realization.Pairing T → Prop :=
+fun {T} Q =>
+  CFMP7.Spec.FaceSigns Q ∧
+    CompactSpace (CFMP7.Kernel.FixedCore Q) ∧
+      T2Space (CFMP7.Kernel.FixedCore Q) ∧
+        SecondCountableTopology (CFMP7.Kernel.FixedCore Q) ∧
+          ConnectedSpace (CFMP7.Kernel.FixedCore Q) ∧
+            (∀ (x : CFMP7.Realization.Glued ⋯), CFMPA.Sharp.LocalHalfSpace (CFMP7.Spec.boundary ⋯) x) ∧
+              IsConnected (CFMP7.Spec.boundary ⋯)
+'CFMPA.Sharp.OrientedManifold' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CFMPA.physical : {T : Type} → [Fintype T] → (P : CFMP7.Realization.Pairing T) → (CFMP7.Spec.Edge P → ℝ) → ℝ :=
+fun {T} [Fintype T] P L => ∑ t, CFMPA.Density.blockVolume (CFMPA.Global.pull P L t)
+'CFMPA.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CFMPA.Cover.Truncated.componentEquiv : {U : Type} →
+  [inst : Fintype U] →
+    {A : CFMP7.Flags.Pairing U} →
+      (s : CFMPA.Cover.Layers.Series A) → ↑(CFMPA.Cover.Truncated.vertices s) ≃ ↑(Set.range connectedComponent) :=
+fun {U} [Fintype U] {A} s =>
+  let f := fun v => ⟨CFMPA.Cover.Truncated.cap s ↑v, ⋯⟩;
+  Equiv.ofBijective f ⋯
+'CFMPA.Cover.Truncated.componentEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CFMPA.Descent.Marking.Intrinsic.{u_3} : (X : Type u_3) → [MetricSpace X] → Prop :=
+fun X [MetricSpace X] =>
+  ∀ (x y : X) (ε : ℝ), 0 < ε → ∃ γ, ∀ (a b : ↑unitInterval), a ≤ b → dist (γ a) (γ b) ≤ (dist x y + ε) * (↑b - ↑a)
+'CFMPA.Descent.Marking.Intrinsic' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CFMPA.Descent.Marking.MetricTarget.RealTurn : {W J : Type} →
+  {n : W → CFMP7.Spec.V4} → (J → CFMP7.Descent.Rigidity.Tile n) → J → Equiv.Perm CFMP7.Realization.Idx → ℝ → Prop :=
+fun {W J} {n} t j a ω =>
+  have v := (t j).label ∘ ⇑a;
+  ∃ p γ, p.Walk t (v 2) (v 3) γ ∧ CFMP7.Winding.variation ⇑γ = ω
+'CFMPA.Descent.Marking.MetricTarget.RealTurn' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CFMPA.Kojima.ActualCanonical : {T : Type} →
+  {P : CFMP7.Realization.Pairing T} → {A : T → CFMP7.Realization.Gram} → CFMP7.Realization.Compatible P A → Prop :=
+fun {T} {P} {A} c =>
+  ∃ d,
+    CFMP7.Spec.metricTopology d = inferInstance ∧
+      ∃ W n p, ∃ (g : CFMPA.Kojima.Chamber c d n p), CFMPA.Kojima.Decomposes n ⋯ g.tile
+'CFMPA.Kojima.ActualCanonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CFMPA.Complexity.complexity : {T : Type} → CFMP7.Realization.Pairing T → ℕ :=
+fun {T} P => sInf (CFMPA.Complexity.sizes P)
+'CFMPA.Complexity.complexity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FinalTest.raw_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FinalTest.original_angle' depends on axioms: [propext, Classical.choice, Quot.sound]

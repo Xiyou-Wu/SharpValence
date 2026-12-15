@@ -1,0 +1,482 @@
+⚠ [3132/3346] Replayed CFMP7.Flow.Star
+warning: CFMP7/Flow/Star.lean:29:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3183/3346] Replayed CFMP7.Flow.Routing
+warning: CFMP7/Flow/Routing.lean:81:62: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3389/3755] Replayed CFMP7.Assembly.Descent
+warning: CFMP7/Assembly/Descent.lean:11:0: automatically included section variable(s) unused in theorem `CFMP7.Assembly.ordinary_of_delta`:
+  [Fintype T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3407/3755] Replayed CFMP7.Assembly.Rigid
+warning: CFMP7/Assembly/Rigid.lean:61:0: automatically included section variable(s) unused in theorem `CFMP7.Assembly.develops`:
+  [Fintype T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3442/3755] Replayed CFMP7.Flow.LocalCharges
+warning: CFMP7/Flow/LocalCharges.lean:77:0: automatically included section variable(s) unused in theorem `CFMP7.Flow.Schedule.Binary.charges`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3454/3755] Replayed CFMP7.Winding.ShellEuler
+warning: CFMP7/Winding/ShellEuler.lean:125:29: This simp argument is unused:
+  and_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [̵a̵n̵d̵_̵a̵s̵s̵o̵c̵,̵a̵n̵d̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵a̵n̵d̵_̵c̵o̵m̵m̵,̵n̵e̵_̵c̵o̵m̵m̵]̵[̲a̲n̲d̲_̲a̲s̲s̲o̲c̲,̲ ̲a̲n̲d̲_̲c̲o̲m̲m̲,̲ ̲n̲e̲_̲c̲o̲m̲m̲]̲ at ho
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CFMP7/Winding/ShellEuler.lean:125:52: This simp argument is unused:
+  ne_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [and_assoc, ̲and_left_comm, ̲and_comm,̵n̵e̵_̵c̵o̵m̵m̵] at ho
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3471/3755] Replayed CFMP7.Flow.LinkFlat
+warning: CFMP7/Flow/LinkFlat.lean:89:28: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [raised,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CFMP7/Flow/LinkFlat.lean:93:28: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [̵r̵a̵i̵s̵e̵d̵,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵a̵b̵s̵_̵s̵u̵b̵_̵c̵o̵m̵m̵[̲r̲a̲i̲s̲e̲d̲,̲ ̲a̲b̲s̲_̲s̲u̲b̲_̲c̲o̲m̲m̲ (d i) (d j)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3515/3755] Replayed CFMP7.Geometry.DevelopFaith
+warning: CFMP7/Geometry/DevelopFaith.lean:78:53: unused variable `hu`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3599/3855] Replayed CFMP7.Descent.Round
+warning: CFMP7/Descent/Round.lean:14:5: unused variable `hx`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3636/3855] Replayed CFMP7.Flow.WaveChords
+warning: CFMP7/Flow/WaveChords.lean:63:19: unused variable `hl`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3642/3855] Replayed CFMP7.Flow.SingleStepProjection
+warning: CFMP7/Flow/SingleStepProjection.lean:56:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3700/4046] Replayed CFMP7.Flow.SingleStepSeed
+warning: CFMP7/Flow/SingleStepSeed.lean:51:0: automatically included section variable(s) unused in theorem `CFMP7.Flow.Wave.Start.line`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [3731/4046] Replayed CFMPA.B175.Data
+info: CFMPA/B175/Data.lean:81:0: 'CFMPA.B175.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3733/4046] Replayed CFMPA.B175.Degree
+info: CFMPA/B175/Degree.lean:16:0: 'CFMPA.B175.checkDegree_ok' depends on axioms: [propext, Quot.sound]
+ℹ [3735/4046] Replayed CFMPA.B175.Left
+info: CFMPA/B175/Left.lean:58:0: 'CFMPA.B175.checkLeft_ok' depends on axioms: [propext, Quot.sound]
+ℹ [3736/4046] Replayed CFMPA.B175.Right
+info: CFMPA/B175/Right.lean:163:0: 'CFMPA.B175.checkRight_ok' depends on axioms: [propext, Quot.sound]
+ℹ [3737/4046] Replayed CFMPA.B175.Tree
+info: CFMPA/B175/Tree.lean:58:0: 'CFMPA.B175.checkTree_ok' depends on axioms: [propext, Quot.sound]
+ℹ [3738/4046] Replayed CFMPA.B175.Tag
+info: CFMPA/B175/Tag.lean:106:0: 'CFMPA.B175.checkTag_ok' depends on axioms: [propext, Quot.sound]
+ℹ [3739/4046] Replayed CFMPA.B175.Edges
+info: CFMPA/B175/Edges.lean:95:0: 'CFMPA.B175.weight_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CFMPA/B175/Edges.lean:96:0: 'CFMPA.B175.degree_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CFMPA/B175/Edges.lean:97:0: 'CFMPA.B175.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CFMPA/B175/Edges.lean:98:0: 'CFMPA.B175.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CFMPA/B175/Edges.lean:99:0: 'CFMPA.B175.regular_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CFMPA/B175/Edges.lean:100:0: 'CFMPA.B175.sum_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3760/4046] Replayed Review.Ends
+info: Review/Ends.lean:85:0: 'CFMPA.Review.noReturn_iff_coherent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/Ends.lean:86:0: 'CFMPA.Review.noReturn_iff_two_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3778/4046] Replayed Review.NineMono
+info: Review/NineMono.lean:102:0: 'CFMPA.Review.Nine.raise_to_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3779/4046] Replayed CFMPA.Sharp.NineTrig
+warning: CFMPA/Sharp/NineTrig.lean:15:22: `Set.left_mem_Ici` has been deprecated: Use `Set.self_mem_Ici` instead
+ℹ [3780/4046] Replayed Review.Nine
+info: Review/Nine.lean:121:0: 'CFMPA.Review.Nine.spoke' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3800/4046] Replayed CFMPA.Sharp.ModelSpace
+warning: CFMPA/Sharp/ModelSpace.lean:15:6: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3825/4046] Replayed CFMPA.Family.Lengths
+warning: CFMPA/Family/Lengths.lean:11:0: automatically included section variable(s) unused in theorem `CFMPA.Family.lengths_at`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CFMPA/Family/Lengths.lean:23:0: automatically included section variable(s) unused in theorem `CFMPA.Family.lengths_pos`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [3827/4046] Replayed Review.NoPush
+info: Review/NoPush.lean:83:0: 'CFMPA.Review.Walls.no_outpush' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3848/4511] Replayed CFMP7.Descent.WallStep
+warning: CFMP7/Descent/WallStep.lean:72:0: automatically included section variable(s) unused in theorem `CFMP7.Assembly.Lifts.MarkedCarpets.closed`:
+  [Nonempty T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3888/4511] Replayed CFMPA.AnnulusPaths
+warning: CFMPA/AnnulusPaths.lean:62:23: This simp argument is unused:
+  sum_add_distrib
+
+Hint: Omit it from the simp argument list.
+  simp only [← m̵u̵l̵_̵s̵u̵m̵,̵s̵u̵m̵_̵a̵d̵d̵_̵d̵i̵s̵t̵r̵i̵b̵,̵s̵u̵m̵_̵s̵u̵b̵_̵d̵i̵s̵t̵r̵i̵b̵,̵c̵o̵u̵n̵t̵_̵s̵u̵m̵]̵m̲u̲l̲_̲s̲u̲m̲,̲ ̲s̲u̲m̲_̲s̲u̲b̲_̲d̲i̲s̲t̲r̲i̲b̲,̲ ̲c̲o̲u̲n̲t̲_̲s̲u̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CFMPA/AnnulusPaths.lean:65:0: automatically included section variable(s) unused in theorem `CFMPA.Annulus.Flow.lam_sum`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [3899/4511] Replayed CFMPA.B175.Cert.Residual
+info: CFMPA/B175/Cert/Residual.lean:21:0: 'CFMPA.B175.Cert.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3912/4511] Replayed CFMPA.Hessian.Trial
+warning: CFMPA/Hessian/Trial.lean:74:4: 'change cosh (minus (diag t) i) = cosh (minus (diag t) 0)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ℹ [3947/4511] Replayed Review.SeamSign
+info: Review/SeamSign.lean:66:0: 'CFMPA.Review.Germs.seam_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3948/4511] Replayed Review.LocalOrientation
+info: Review/LocalOrientation.lean:122:0: 'CFMPA.Review.Germs.mid_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/LocalOrientation.lean:123:0: 'CFMPA.Review.Germs.slot_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/LocalOrientation.lean:124:0: 'CFMPA.Review.Germs.noReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3949/4511] Replayed Review.Expected
+info: Review/Expected.lean:69:0: 'CFMPA.Review.measured_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/Expected.lean:70:0: 'CFMPA.Review.expected_implies_unique_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3971/4511] Replayed CFMPA.Volume.SevenAnnulus
+info: CFMPA/Volume/SevenAnnulus.lean:41:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [4024/4643] Replayed CFMP7.Flow.PanelChartSafe
+warning: CFMP7/Flow/PanelChartSafe.lean:50:80: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CFMP7/Flow/PanelChartSafe.lean:51:80: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [4033/4643] Replayed CFMPA.Bridge
+warning: CFMPA/Bridge.lean:26:0: automatically included section variable(s) unused in theorem `CFMPA.length_coordinates`:
+  [Fintype T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [4073/4643] Replayed CFMPA.RadialMass
+info: CFMPA/RadialMass.lean:55:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [4133/4643] Replayed CFMPA.Family.ConeCoords
+warning: CFMPA/Family/ConeCoords.lean:56:51: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CFMPA/Family/ConeCoords.lean:63:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CFMPA/Family/ConeCoords.lean:63:47: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CFMPA/Family/ConeCoords.lean:67:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CFMPA/Family/ConeCoords.lean:67:47: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CFMPA/Family/ConeCoords.lean:79:79: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [4135/4643] Replayed CFMPA.Volume.FanRay
+warning: CFMPA/Volume/FanRay.lean:24:92: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CFMPA/Volume/FanRay.lean:42:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CFMPA/Volume/FanRay.lean:49:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CFMPA/Volume/FanRay.lean:49:60: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [4212/4643] Replayed CFMPA.UniformCycle
+warning: CFMPA/UniformCycle.lean:54:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CFMPA/UniformCycle.lean:84:46: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CFMPA/UniformCycle.lean:88:46: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CFMPA/UniformCycle.lean:103:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ℹ [4216/4643] Replayed Review.Circuit
+info: Review/Circuit.lean:89:0: 'CFMPA.Review.Circuit.exists_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/Circuit.lean:90:0: 'CFMPA.Review.Circuit.fixesEnds_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4217/4643] Replayed Review.Affine
+info: Review/Affine.lean:101:0: 'CFMPA.Review.FaceData.unique' depends on axioms: [propext, Quot.sound]
+info: Review/Affine.lean:102:0: 'CFMPA.Review.FaceData.affine_on_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/Affine.lean:103:0: 'CFMPA.Review.FaceData.affine_omitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/Affine.lean:104:0: 'CFMPA.Review.FaceData.realizable_of_expected' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4218/4643] Replayed Review.Hyperboloid
+info: Review/Hyperboloid.lean:139:0: 'CFMPA.Review.Hyperboloid.polar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/Hyperboloid.lean:140:0: 'CFMPA.Review.Hyperboloid.compact_solid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/Hyperboloid.lean:141:0: 'CFMPA.Review.Hyperboloid.metric_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4222/4643] Replayed CFMPA.B175.Final
+info: CFMPA/B175/Final.lean:47:0: 'CFMPA.B175.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4235/4643] Replayed CFMPA.Family.Recognize
+warning: CFMPA/Family/Recognize.lean:22:0: automatically included section variable(s) unused in theorem `CFMPA.Family.step_eq`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [4248/4643] Replayed CFMPA.Family.Gap
+warning: CFMPA/Family/Gap.lean:60:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [4264/4643] Replayed CFMPA.Termwise
+warning: CFMPA/Termwise.lean:18:0: automatically included section variable(s) unused in theorem `CFMPA.Series.W_bound`:
+  [Fintype T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [4309/4643] Replayed CFMPA.Hessian.Spacing
+warning: CFMPA/Hessian/Spacing.lean:43:48: unused variable `hc`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ℹ [4320/4643] Replayed Review.External
+info: Review/External.lean:72:0: 'CFMPA.Review.Germs.center_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/External.lean:73:0: 'CFMPA.Review.Germs.of_euclidean_orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/External.lean:74:0: 'CFMPA.Review.Germs.external_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4321/4643] Replayed Review.Branch
+info: Review/Branch.lean:127:0: 'CFMPA.Review.Branch.cover_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4322/4643] Replayed Review.BranchAxis
+info: Review/BranchAxis.lean:147:0: 'CFMPA.Review.Branch.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4323/4643] Replayed Review.BranchLift
+info: Review/BranchLift.lean:137:0: 'CFMPA.Review.Branch.agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4324/4643] Replayed Review.Manifold
+info: Review/Manifold.lean:84:0: 'CFMPA.Review.Branch.noReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/Manifold.lean:85:0: 'CFMPA.Review.manifold_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4325/4643] Replayed Review.Locality
+info: Review/Locality.lean:105:0: 'CFMPA.Volume.Series.w_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/Locality.lean:106:0: 'CFMPA.Volume.Series.w_valences' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/Locality.lean:107:0: 'CFMPA.Volume.Series.w_eqOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4329/4643] Replayed Review.Free
+info: Review/Free.lean:86:0: 'CFMPA.Review.Branch.isCovering' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4344/4643] Replayed Review.Displace
+info: Review/Displace.lean:114:0: 'CFMPA.Quant.Axis.actual_displace' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4351/4643] Replayed CFMPA.Cover.RadialLinear
+warning: CFMPA/Cover/RadialLinear.lean:136:4: 'change (∑ x : X 1, if (ticket s b u j : X 1) = x then coeff u j * f x else 0) = _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ℹ [4363/4643] Replayed Review.Marked
+info: Review/Marked.lean:58:0: 'CFMPA.Review.noReturn_of_presentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/Marked.lean:59:0: 'CFMPA.Review.marked_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4368/4643] Replayed CFMPA.Family.ObserverLoop
+info: CFMPA/Family/ObserverLoop.lean:118:0: 'CFMPA.Quant.Axis.Poles.actual_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CFMPA/Family/ObserverLoop.lean:119:0: 'CFMPA.Quant.Axis.Poles.viewed_winding' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4385/4643] Replayed CFMPA.Family.Valid
+warning: CFMPA/Family/Valid.lean:45:0: automatically included section variable(s) unused in theorem `CFMPA.Descent.Link.ker_rank`:
+  [Fintype T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: CFMPA/Family/Valid.lean:69:0: 'CFMPA.Descent.Link.valid_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4396/4643] Replayed Review.Sheets
+info: Review/Sheets.lean:88:0: 'CFMPA.Review.hasSheets' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4397/4643] Replayed Review.Transit
+info: Review/Transit.lean:94:0: 'CFMPA.Review.Sheets.project_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4423/4643] Replayed Review.SmallAngle
+warning: Review/SmallAngle.lean:88:57: unused variable `hf`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: Review/SmallAngle.lean:129:0: 'CFMPA.Review.angle_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4426/4643] Replayed CFMPA.Sharp.Expanded
+info: CFMPA/Sharp/Expanded.lean:41:0: 'CFMPA.Sharp.sharp_expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4436/4643] Replayed Review.LocalPolynomial
+info: Review/LocalPolynomial.lean:37:0: 'CFMPA.Volume.Series.local_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4437/4643] Replayed Review.Witness175
+info: Review/Witness175.lean:54:0: 'CFMPA.Review.Witness.example_175' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4439/4643] Replayed Review.Walls
+info: Review/Walls.lean:114:0: 'CFMPA.Review.Walls.permute' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4442/4643] Replayed CFMPA.Sharp.Developed
+warning: CFMPA/Sharp/Developed.lean:17:0: automatically included section variable(s) unused in theorem `CFMPA.Development.bd_closed`:
+  [CompactSpace Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: CFMPA/Sharp/Developed.lean:73:0: 'CFMPA.Development.developed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4453/4643] Replayed CFMPA.Family.Projection
+info: CFMPA/Family/Projection.lean:56:0: 'CFMPA.Family.word_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4457/4643] Replayed CFMPA.Family.Uniform
+info: CFMPA/Family/Uniform.lean:75:0: 'CFMPA.Family.uniform_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4466/4643] Replayed Review.Frontier
+info: Review/Frontier.lean:134:0: 'CFMPA.Review.Walls.frontier_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/Frontier.lean:135:0: 'CFMPA.Review.Walls.permute_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4474/4643] Replayed CFMPA.Family.WeakBuild
+info: CFMPA/Family/WeakBuild.lean:77:0: 'CFMPA.Family.Weak.exists_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4489/4643] Replayed CFMPA.Family.Chamber
+info: CFMPA/Family/Chamber.lean:175:0: 'CFMPA.Descent.Marking.Chamber.of_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4494/4643] Replayed Review.LiftPiece
+info: Review/LiftPiece.lean:61:0: 'CFMPA.Kojima.lift_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/LiftPiece.lean:62:0: 'CFMPA.Kojima.lift_piece_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4507/4643] Replayed Review.TargetChamber
+info: Review/TargetChamber.lean:85:0: 'CFMPA.Descent.Marking.MetricTarget.original_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4512/4643] Replayed Review.DiskMoves
+info: Review/DiskMoves.lean:39:0: 'CFMPA.Quant.Physical.Tower.Address.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4514/4643] Replayed Review.DiskCap
+info: Review/DiskCap.lean:57:0: 'CFMPA.Quant.Physical.Tower.marked_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/DiskCap.lean:58:0: 'CFMPA.Quant.Physical.Tower.MarkedTurn.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4515/4643] Replayed Review.DisplaceActual
+info: Review/DisplaceActual.lean:62:0: 'CFMPA.Quant.Physical.Tower.marked_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4516/4643] Replayed Review.AnnulusFinal
+info: Review/AnnulusFinal.lean:22:0: 'CFMPA.Quant.Physical.Tower.turnbound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4517/4643] Replayed Review.AnnulusWitness
+info: Review/AnnulusWitness.lean:62:0: 'CFMPA.Quant.Physical.Tower.annulus_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4518/4643] Replayed Review.TargetAngle
+info: Review/TargetAngle.lean:78:0: 'CFMPA.Descent.Marking.MetricTarget.turns_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4519/4643] Replayed Review.TransferTree
+info: Review/TransferTree.lean:107:0: 'CFMPA.Quant.Axis.Poles.pushed_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4520/4643] Replayed Review.TargetTree
+info: Review/TargetTree.lean:84:0: 'CFMPA.Quant.Axis.Poles.target_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4521/4643] Replayed Review.TargetTurn
+info: Review/TargetTurn.lean:75:0: 'CFMPA.Descent.Marking.MetricTarget.target_turns' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4522/4643] Replayed Review.Unsigned
+info: Review/Unsigned.lean:85:0: 'CFMPA.Descent.Marking.MetricTarget.one_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4523/4643] Replayed Review.TargetWinding
+info: Review/TargetWinding.lean:58:0: 'CFMPA.Descent.Marking.MetricTarget.target_winding' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4524/4643] Replayed CFMPA.ChartTarget
+warning: CFMPA/ChartTarget.lean:15:0: automatically included section variable(s) unused in theorem `CFMPA.Descent.Marking.rim_nonempty`:
+  [Fintype T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CFMPA/ChartTarget.lean:21:0: automatically included section variable(s) unused in theorem `CFMPA.Descent.Marking.chart_noReturn`:
+  [Nonempty T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CFMPA/ChartTarget.lean:28:0: automatically included section variable(s) unused in theorem `CFMPA.Descent.Marking.chart_connected`:
+  [Fintype T]
+  [Nonempty T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype T] [Nonempty T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [4525/4643] Replayed CFMPA.Family.ObserverHomotopy
+info: CFMPA/Family/ObserverHomotopy.lean:95:0: 'CFMPA.Quant.Axis.Poles.observer_homotopy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4536/4643] Replayed CFMPA.Cover.AngularLower
+info: CFMPA/Cover/AngularLower.lean:27:0: 'CFMPA.Quant.Physical.Tower.angular_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4544/4643] Replayed CFMPA.Family.ObserverDisk
+info: CFMPA/Family/ObserverDisk.lean:135:0: 'CFMPA.Quant.Axis.Poles.wall_disk_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4555/4643] Replayed CFMPA.Cover.Original
+info: CFMPA/Cover/Original.lean:59:0: 'CFMPA.Quant.Physical.Tower.original_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4566/4643] Replayed CFMPA.Family.Counts
+info: CFMPA/Family/Counts.lean:68:0: 'CFMPA.Family.fiber_refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4567/4643] Replayed CFMPA.Family.Homeo
+info: CFMPA/Family/Homeo.lean:96:0: 'CFMPA.Family.b_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CFMPA/Family/Homeo.lean:97:0: 'CFMPA.Family.b_order_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CFMPA/Family/Homeo.lean:98:0: 'CFMPA.Family.b_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4569/4643] Replayed CFMPA.Family.Orientation
+info: CFMPA/Family/Orientation.lean:98:0: 'CFMPA.Family.Oriented.orientation_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4574/4643] Replayed Review.Pullback
+info: Review/Pullback.lean:75:0: 'CFMPA.Review.pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/Pullback.lean:76:0: 'CFMPA.Review.pullback_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/Pullback.lean:77:0: 'CFMPA.Review.complexity_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4576/4643] Replayed CFMPA.Family.Manuscript
+info: CFMPA/Family/Manuscript.lean:131:0: 'CFMPA.Family.thm_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4591/4643] Replayed CFMPA.Family.TurnLift
+info: CFMPA/Family/TurnLift.lean:59:0: 'CFMPA.Quant.Axis.Poles.turn_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4594/4643] Replayed CFMPA.SecondVariation
+warning: CFMPA/SecondVariation.lean:14:0: automatically included section variable(s) unused in theorem `CFMPA.Global.hess_positive`:
+  [Fintype (Edge P)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype (Edge P)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [4627/4643] Replayed Review.ChartTurns
+info: Review/ChartTurns.lean:91:0: 'CFMPA.Descent.Marking.chart_turns' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4628/4643] Replayed Review.CycleAdapter
+info: Review/CycleAdapter.lean:80:0: 'CFMPA.Quant.Physical.Cycle.cyclic_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4629/4643] Replayed Review.CyclicSetup
+info: Review/CyclicSetup.lean:68:0: 'CFMPA.Quant.Physical.Cycle.cyclic_setup' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4630/4643] Replayed Review.CyclicUpper
+info: Review/CyclicUpper.lean:27:0: 'CFMPA.Quant.Physical.Cycle.cyclic_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4631/4643] Replayed Review.Measure
+info: Review/Measure.lean:95:0: 'CFMPA.Review.Volume.measure_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/Measure.lean:96:0: 'CFMPA.Review.Volume.total_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4632/4643] Replayed Review.Seams
+warning: Review/Seams.lean:26:31: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: Review/Seams.lean:113:0: 'CFMPA.Review.Volume.skeleton_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/Seams.lean:114:0: 'CFMPA.Review.Volume.boundary_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4633/4643] Replayed Review.MeasureChart
+info: Review/MeasureChart.lean:90:0: 'CFMPA.Review.Volume.image_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/MeasureChart.lean:91:0: 'CFMPA.Review.Volume.local_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4634/4643] Replayed Review.VerifiedWords
+info: Review/VerifiedWords.lean:65:0: 'CFMPA.Review.Words.literal' depends on axioms: [propext]
+info: Review/VerifiedWords.lean:66:0: 'CFMPA.Review.Words.manifold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/VerifiedWords.lean:67:0: 'CFMPA.Review.Words.minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/VerifiedWords.lean:68:0: 'CFMPA.Review.Words.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/VerifiedWords.lean:69:0: 'CFMPA.Review.Words.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/VerifiedWords.lean:70:0: 'CFMPA.Review.Words.shapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/VerifiedWords.lean:71:0: 'CFMPA.Review.Words.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/VerifiedWords.lean:72:0: 'CFMPA.Kojima.WordSpace.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/VerifiedWords.lean:73:0: 'CFMPA.Family.V_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/VerifiedWords.lean:74:0: 'CFMPA.Family.V_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/VerifiedWords.lean:75:0: 'CFMPA.Family.Oriented.action' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/VerifiedWords.lean:76:0: 'CFMPA.Family.Two.ex_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/VerifiedWords.lean:77:0: 'CFMPA.Family.b_order_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/VerifiedWords.lean:78:0: 'CFMPA.Kojima.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/VerifiedWords.lean:79:0: 'CFMPA.Kojima.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4635/4643] Replayed Review.SixWords
+info: Review/SixWords.lean:46:0: 'CFMPA.Review.Words.six_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/SixWords.lean:47:0: 'CFMPA.Review.Words.six_spaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/SixWords.lean:48:0: 'CFMPA.Review.Words.six_cores' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4636/4643] Replayed Review.Verified
+info: Review/Verified.lean:76:0: 'CFMPA.Review.Verified.measured_quant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/Verified.lean:77:0: 'CFMPA.Review.Verified.volume_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/Verified.lean:78:0: 'CFMPA.Review.Verified.connected_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/Verified.lean:79:0: 'CFMPA.disagreement_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/Verified.lean:80:0: 'CFMPA.disagreement_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4637/4643] Replayed Review.VerifiedSurface
+info: Review/VerifiedSurface.lean:60:0: 'CFMPA.Review.Surface.turn_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/VerifiedSurface.lean:61:0: 'CFMPA.Sharp.lemma72_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/VerifiedSurface.lean:62:0: 'CFMPA.Sharp.euler_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Review/VerifiedSurface.lean:63:0: 'CFMPA.Development.uniform_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4642/4643] Replayed RawAcceptance
+info: RawAcceptance.lean:93:0: 'FinalTest.original_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4643 jobs).

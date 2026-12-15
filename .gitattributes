@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Preserve the exact bytes covered by the release hashes.
+*.lean -text
+evidence/** -text
